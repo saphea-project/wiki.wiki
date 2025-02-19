@@ -1,5 +1,5 @@
 ---
-title: "{title}"
+title: "Guideline How To Assess Geothermal Potential"
 ---
 
 ## Introduction
