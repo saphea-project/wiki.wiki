@@ -1,5 +1,5 @@
 ---
-title: "{title}"
+title: "CM: District Heating Supply"
 ---
 
 ## Introduction
