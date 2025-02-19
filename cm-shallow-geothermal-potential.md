@@ -1,4 +1,8 @@
-<h1>CM Shallow geothermal potential</h1>
+---
+title: "CM Shallow geothermal potential"
+---
+
+## Introduction
 
 ## Table of Contents
 * [In a glance](#in-a-glance)
