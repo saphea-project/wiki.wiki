@@ -1,5 +1,5 @@
 ---
-title: "{title}"
+title: "Single Market Uptake Hub"
 ---
 
 ## Introduction
