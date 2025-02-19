@@ -1,5 +1,5 @@
 ---
-title: "CM Shallow geothermal potential"
+title: "CM: Shallow geothermal potential"
 ---
 
 ## Introduction
