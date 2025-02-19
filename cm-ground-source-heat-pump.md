@@ -1,5 +1,5 @@
 ---
-title: "{title}"
+title: "Ground-Source Heat Pump"
 ---
 
 ## Introduction
