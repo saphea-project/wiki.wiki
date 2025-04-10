@@ -12,9 +12,32 @@ SAPHEA aims to change this by supporting the wider adoption of multivalent heati
 
 Through hands-on training, scenario development, and region-specific roadmaps, stakeholders will be empowered to take full advantage of their geological and socio-economic contexts. SAPHEA also fosters a vibrant community of public and private actors, ensuring knowledge exchange and collaboration beyond the project’s lifetime.
 
+Check out the website by clicking [here](https://www.saphea.eu/).
+
 **[Go To Top](#top)**
 
 ## SAPHEA Tool
+
+The SAPHEA Toolbox is a digital decision-support tool designed to accelerate the adoption of geothermal energy in multivalent district heating and cooling (geoHC) networks across Europe. It brings together data, evaluation routines, and planning tools into one easy-to-use platform.
+
+### What can it do?
+
+- Assess potential for geothermal heating and cooling in different regions
+- Evaluate options using both techno-economic and socio-economic criteria
+- Support planning with scenario development tools
+- Import and process spatial data, from pan-European to local level
+- Connect existing open-source tools, such as Hotmaps, EnerMaps, and TUW-Geophires
+
+### Who is it for?
+
+The toolbox is tailored for:
+
+- Local authorities and municipalities
+- Energy utilities and planners
+- Community service providers
+- Researchers and consultants
+
+Users will also benefit from training materials and hands-on guidance, helping them make informed decisions aligned with their region’s unique geological and social context.
 
 **[Go To Top](#top)**
 
