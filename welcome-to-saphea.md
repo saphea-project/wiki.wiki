@@ -81,7 +81,8 @@ This page was written by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 **[Go To Top](#top)**
 
 ## License
-Copyright © 2024-2025: Aadit Malla
+
+Copyright © 2025: Ardak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
