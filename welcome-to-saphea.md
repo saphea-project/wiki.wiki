@@ -39,6 +39,12 @@ The toolbox is tailored for:
 
 Users will also benefit from training materials and hands-on guidance, helping them make informed decisions aligned with their region’s unique geological and social context.
 
+
+***Figure The SAPHEA Tool***
+<a name="fig-saphea-tool"></a>
+![SAPHEA Tool]()
+
+
 **[Go To Top](#top)**
 
 ## SAPHEA Wiki
