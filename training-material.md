@@ -34,6 +34,4 @@ Write your content here
 
 ## Acknowledgement
 
-Write your content here
-
-**[Go To Top](#top)**
+We would like to convey our deepest appreciation to the HORIZON Europe Actions [SAPHEA Project](https://www.saphea.eu/) (Grant Agreement number 101075510), which co-funded the present investigation.
