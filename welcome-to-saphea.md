@@ -22,19 +22,20 @@ Through hands-on training, scenario development, and region-specific roadmaps, s
 
 The SAPHEA Wiki hosts the documentation, guidance and manual of the SAPHEAtoolbox. It consists of the following main parts:
 
-[SAPHEA Tool Overview and User Guide](https://coollife-project.github.io/wiki/key-capabilities/)
-[Calculation Modules of the SAPHEA Tool](https://coollife-project.github.io/wiki/cm-space-cooling-demand/)
-[How to Apply the SAPHEA Tool](https://coollife-project.github.io/wiki/welcome-page-introduction-to-the-coollife-project/use-cases-for-different-target-groups-see-user-stories-in-t53.md)
-[Learning Center](https://coollife-project.github.io/wiki/learning-center/)
+[SAPHEA Tool Overview and User Guide]()
+[Calculation Modules of the SAPHEA Tool]()
+[How to Apply the SAPHEA Tool]()
+[Learning Center]()
+
 These sections are accessible in all Wiki pages in the sidebar.
 
-[CoolLIFE Tool Overview and User Guide](https://coollife-project.github.io/wiki/key-capabilities/) walks the user through the interface of the toolbox, covering all general aspects related to the user experience, such as navigating different sections, layer selection, retrieving indicators, and using data upload and export functionalities.
+[SAPHEA Tool Overview and User Guide]() 
 
-[Calculation Modules of the CoolLIFE Tool](https://coollife-project.github.io/wiki/cm-space-cooling-demand/) offer an in-depth explanation of the concepts and methodologies behind the calculation processes. Alongside methodological explanations, examples and test runs for each module help users understand the input parameters and interpret the output results.
+[Calculation Modules of the SAPHEA Tool]() 
 
-[How to Apply the SAPHEA Tool](https://coollife-project.github.io/wiki/welcome-page-introduction-to-the-coollife-project/user-story-1-sc-integration-in-the-energy-efficiency-sector.md) showcases use cases for different target groups and serves as a guideline for performing cooling analyses and planning, including Comprehensive Assessments, NECPs, and local strategies.
+[How to Apply the SAPHEA Tool]() 
 
-[Learning Centre](https://coollife-project.github.io/wiki/learning-center/) introduces the user the full training material of the project.
+[Learning Centre]() introduces the user the full training material of the project.
 
 **[Go To Top](#top)**
 
