@@ -12,7 +12,7 @@ title: "Welcome to SAPHEA!"
 
 ## How To Cite
 
-Aadit Malla, Mostafa Fallahnejad, in CoolLIFE-Wiki, CM Space Cooling Demand
+Ardak Akhatova in SAPHEA-Wiki, Welcome to SAPHEA
 
 **[Go To Top](#top)**
 
