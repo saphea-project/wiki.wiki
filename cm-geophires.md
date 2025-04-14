@@ -1,5 +1,5 @@
 ---
-title: "CM: Geophyres"
+title: "CM: Geophires"
 ---
 
 ## Introduction
