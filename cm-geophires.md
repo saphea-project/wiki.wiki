@@ -92,6 +92,8 @@ Within the SAPHEA platform, key performance indicators (KPIs) are presented to o
 - **Plant outlet pressure in kPa**:  
   The pressure of the geothermal fluid as it exits the surface plant, relevant for system design and safety considerations.
 
+**[Go To Top](#top)**
+
 ### Additional Output Files
 
 Beyond the platform indicators, the module generates supplementary output files that provide detailed information for further analysis:
@@ -118,21 +120,29 @@ These reports encompass detailed information such as:
 
 **[Go To Top](#top)**
 
+## Repository of the calculation module
+
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/saphea/saphea_geophires).
+
+**[Go To Top](#top)**
+
 ## How To Cite
 
-Write your content here
+Ali Kök, in SAPHEA-Wiki, CM SAPHEA GEOPHRIES.
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-Write your content here
+This page is written by Ali Kök [EEG-TU Wien](https://eeg.tuwien.ac.at/).
+
+This page is reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
 **[Go To Top](#top)**
 
 ## License
 
-Copyright © 2025: Ardak Akhatova
+Copyright © 2025: Ali Kök
 
 Creative Commons Attribution 4.0 International License
 
