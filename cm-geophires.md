@@ -21,38 +21,41 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 ## Inputs of the CM
 
 ### Inputs
-| **Input Parameter**             | **Unit** | **Default Value** | **Description**                                                                 |
-|---------------------------------|----------|-------------------|---------------------------------------------------------------------------------|
-| Reservoir Depth                 | km       | 3.0               | Depth of the geothermal reservoir.                                              |
-| Gradient                        | °C/km    | 30.0              | Temperature gradient with depth in the hydrothermal reservoir.                  |
-| Number of Production Wells      | -        | 2                 | Number of identical production wells.                                           |
-| Number of Injection Wells       | -        | 1                 | Number of identical injection wells.                                            |
-| Production Flow Rate per Well   | kg/s     | 110.0             | Geofluid flow rate per production well.                                         |
-| Injection Temperature           | °C       | 60.0              | Constant geofluid injection temperature at injection wellhead.                  |
+| **Input Name**                      | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                             |
+|------------------------------------|----------|-------------|--------:|--------:|------------------------------------------------------------------------------|
+| Reservoir Depth                    | km       | 3           |   1.5   |    5.0  | Depth of the reservoir.                                                     |
+| Gradient                           | degC/km  | 30          |   0.0   |  500.0  | Temperature gradient with depth in the hydrothermal reservoir.              |
+| Number of Production Wells         |          | 1           |   1.0   |   20.0  | Number of (identical) production wells.                                     |
+| Number of Injection Wells          |          | 1           |   1.0   |   20.0  | Number of (identical) injection wells.                                      |
+| Production Flow Rate per Well      | kg/s     | 50          |   1.0   |  500.0  | Geofluid flow rate per production well.                                     |
+| Injection Temperature              | degC     | 40          |   0.0   |  200.0  | Constant geofluid injection temperature at injection wellhead.              |
+
 
 ### Basic Inputs
-| **Input Parameter**             | **Unit** | **Default Value** | **Description**                                                                 |
-|---------------------------------|----------|-------------------|---------------------------------------------------------------------------------|
-| Productivity Index              | kg/s/bar | 10.0              | Ratio of production well flow rate over inflow pressure drop.                   |
-| Injectivity Index               | kg/s/bar | 10.0              | Ratio of injection well flow rate over outflow pressure drop.                   |
-| Surface Temperature             | °C       | 15.0              | Surface temperature used for calculating bottom-hole temperature.               |
-| End-Use Efficiency Factor       | -        | 0.9               | Constant thermal efficiency of the direct-use application.                      |
-| Utilization Factor              | -        | 0.9               | Ratio of the time the plant is running in normal production in a 1-year period. |
-| Plant Lifetime                  | years    | 30                | Lifetime of the geothermal plant.                                               |
-| EUR to USD Exchange Rate        | -        | 1.1               | Conversion rate from EUR to USD.                                                |
-| Discount Rate                   | -        | 0.08              | Discount rate used for LCOH calculation.                                        |
+| **Input Name**              | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                                 |
+|----------------------------|----------|-------------|--------:|--------:|----------------------------------------------------------------------------------|
+| Productivity Index         | kg/s/bar | 10          |   0.0   |   10.0  | Ratio of production well flow rate over inflow pressure drop.                   |
+| Injectivity Index          | kg/s/bar | 10          |   0.01  | 1000.0  | Ratio of injection well flow rate over outflow pressure drop.                   |
+| Surface Temperature        | degC     | 10          | -50.0   |   50.0  | Surface temperature used for calculating bottom-hole temperature.               |
+| End-Use Efficiency Factor  |          | 0.9         |   0.1   |    1.0  | Constant thermal efficiency of the direct-use application.                      |
+| Utilization Factor         |          | 0.6         |   0.1   |    1.0  | Ratio of the time the plant is running in normal production in a year.          |
+| Plant Lifetime             | years    | 30          |   1.0   |  100.0  | Lifetime of the geothermal plant.                                               |
+| EUR to USD Exchange Rate   |          | 1.09        |   0.1   |   10.0  | Conversion rate from EUR to USD.                                                |
+| Discount Rate              |          | 0.04        |   0.0   |    1.0  | Discount rate used for LCOH calculation.                                        |
+
 
 ### Advanced Inputs
-| **Input Parameter**                                   | **Unit** | **Default Value** | **Description**                                                                 |
-|-------------------------------------------------------|----------|-------------------|---------------------------------------------------------------------------------|
-| Reservoir Stimulation Capital Cost Adjustment Factor  | -        | 1.0               | Multiplier for built-in reservoir stimulation capital cost correlation.         |
-| Surface Plant Capital Cost Adjustment Factor          | -        | 1.0               | Multiplier for built-in surface plant capital cost correlation.                 |
-| Field Gathering System Capital Cost Adjustment Factor | -        | 1.0               | Multiplier for built-in field gathering system capital cost correlation.        |
-| Exploration Capital Cost Adjustment Factor            | -        | 1.0               | Multiplier for built-in exploration capital cost correlation.                   |
-| Wellfield O&M Cost Adjustment Factor                  | -        | 1.0               | Multiplier for built-in wellfield O&M cost correlation.                         |
-| Surface Plant O&M Cost Adjustment Factor              | -        | 1.0               | Multiplier for built-in surface plant O&M cost correlation.                     |
-| Water Cost Adjustment Factor                          | -        | 1.0               | Multiplier for built-in make-up water cost correlation.                         |
-| Electricity Rate                                      | EUR/kWh  | 0.1               | Price of electricity to calculate pumping costs.                                |
+| **Input Name**                               | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                               |
+|---------------------------------------------|----------|-------------|--------:|--------:|--------------------------------------------------------------------------------|
+| Reservoir Stimulation CapEx Factor          |          | 1           |   0.0   |   10.0  | Multiplier for reservoir stimulation capital cost correlation.                |
+| Surface Plant CapEx Factor                  |          | 1           |   0.0   |   10.0  | Multiplier for surface plant capital cost correlation.                        |
+| Field Gathering System CapEx Factor         |          | 1           |   0.0   |   10.0  | Multiplier for field gathering system capital cost correlation.               |
+| Exploration CapEx Factor                    |          | 1           |   0.0   |   10.0  | Multiplier for exploration capital cost correlation.                          |
+| Wellfield O&M Cost Adjustment Factor        |          | 1           |   0.0   |   10.0  | Multiplier for wellfield operation & maintenance cost correlation.            |
+| Surface Plant O&M Cost Adjustment Factor    |          | 1           |   0.0   |   10.0  | Multiplier for surface plant operation & maintenance cost correlation.        |
+| Water Cost Adjustment Factor                |          | 1           |   0.0   |   10.0  | Multiplier for make-up water cost correlation.                                |
+| Electricity Rate                            | EUR/kWh  | 0.1         |   0.01  |   10.0  | Price of electricity to calculate pumping costs.                              |
+
 
 **[Go To Top](#top)**
 
