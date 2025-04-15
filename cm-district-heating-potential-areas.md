@@ -132,8 +132,6 @@ Total number of coherent areas | 1 |  
 ![image](https://github.com/user-attachments/assets/f754c0da-be54-4712-8229-81a1beb1471f)
 
 
-
-
 **[Go To Top](#top)**
 
 ## References
@@ -146,18 +144,20 @@ Total number of coherent areas | 1 |  
 
 ## How To Cite
 
-Mostafa Fallahnejad, in CITIWATTS-Wiki, CM District heating potential economic assessment
+Mostafa Fallahnejad, in SAPHEA-Wiki, CM District Heating Potential Economic Assessment
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-This page was written by Mostafa Fallahnejad ([e-think Energy Research](https://www.e-think.ac.at/mostafa-fallahnejad/))
+This page was written by Mostafa Fallahnejad ([e-think Energy Research](https://www.e-think.ac.at/mostafa-fallahnejad/)).
+
+This page was reviewed by Ardak Akhatova ([e-think Energy Research](https://www.e-think.ac.at)).
 
 **[Go To Top](#top)**
 
 ## License
-Copyright © 2024-2025: Mostafa Fallahnejad
+Copyright © 2025: Mostafa Fallahnejad
 
 Creative Commons Attribution 4.0 International License
 
