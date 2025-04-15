@@ -5,57 +5,58 @@ title: "User Interface & Navigation"
 
 ## Introduction
 
-This page provides instructions on how to access the CoolLIFE Tool and introduces its GIS-based interface. It guides users through the initial disclaimer page and offers an overview of the tool’s navigation structure, including key components like the Map Viewer, Toolbars, and interactive features.
+This page explains how to access the SAPHEA Tool and presents its GIS-based interface. It walks users through the initial disclaimer screen and outlines the tool’s navigation, highlighting main elements such as the Map Viewer, toolbars, and interactive functions.
 
 **[Go To Top](#top)**
 
 
 ## Accessing the Tool
 
-You can access the CoolLIFE Tool via the following link: 👉 [https://tool.coollifeproject.eu](https://tool.coollifeproject.eu)
+You can access the SAPHEA Tool at the following link: 👉 [https://saphea.hevs.ch/map](https://saphea.hevs.ch/map)
 
-The CoolLIFE GUI features a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, you’ll first encounter the disclaimer page (see [Figure Initial page of the CoolLIFE Tool](#fig-initial-page)), which provides:
+​The SAPHEA Tool's homepage provides access to a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, users encounter a disclaimer page that includes:​
 
 - A disclaimer message
 - Information on supported browsers
 - An overview of the CoolLIFE project objectives
-- Links to the CoolLIFE project website and relevant data repositories
+- Links to the CoolLIFE project website and relevant data repositories​
 
 To proceed, simply press 'GO TO APP' icon.
 <a name="fig-initial-page"></a>
 ![Figure 1](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure1_disclaimer.png)
 
-***Figure Initial page of the CoolLIFE Tool displaying the disclaimer and supported browser information.***
-
+***Figure Initial page of the SAPHEA Tool displaying the disclaimer and supported browser information.***
 
 **[Go To Top](#top)**
 
 
 ## Interface Layout and Navigation
 
-Once the disclaimer is closed, the main map interface appears, displaying:
+Once the disclaimer is accepted, the main SAPHEA interface opens, presenting a GIS-based environment focused on spatial analysis of sustainable cooling (SC) demand across the EU-27.
 
-- The satellite map of EU-27 countries
-- Boundaries for regional reference (with NUTS0 being the default selection).
+The initial view displays:
 
-This map serves as the starting point for all analyses. You can zoom, pan, and explore different regions to visualize SC demand at various spatial levels. 
+- A satellite map covering the EU-27 region
+- Regional boundaries for reference, with NUTS0 selected by default
 
-The user interface is immediately divided into three distinct sections:
+This map acts as the foundation for all further analysis. Users can zoom, pan, and explore various territories to assess SC demand at multiple spatial scales.
+
+The interface is organised into three main sections:
 
 1. **Map Viewer and Right Toolbar**
 
-    - **Map Viewer** a GIS-based interface for visualizing spatial data, overlaying data layers, and performing interactive analyses. 
-    - [**Right Toolbar**](#Right-Toolbar) provides tools for selecting spatial areas, switching basemap styles, and controlling zoom levels for interactive map navigation.
+    - **Map Viewer**: A central GIS interface that enables users to visualise spatial datasets, overlay multiple data layers, and carry out interactive exploration.
+    - [**Right Toolbar**](#Right-Toolbar): Offers tools for area selection, switching basemap styles, and adjusting zoom settings to support map navigation.
 
-2. [**LeftToolbar**](#Left-Toolbar): contains the main operations of the tool, including layer selection, retrieving indicators, and running calculations.
+2. [**LeftToolbar**](#Left-Toolbar): Hosts core functionalities such as layer selection, accessing indicators, and running computations relevant to the tool's analyses.
 
-3. [**Top Toolbar**](#Top-Toolbar): features tools for searching locations, recentering the map, accessing relevant resources, and managing user profiles with login options.
+3. [**Top Toolbar**](#Top-Toolbar): Includes utilities for location search, map recentring, accessing project-related resources, and managing user sessions (e.g. logging in).
 
 [**Figure User interface and layout of the toolbars**](#fig-interface-layout) below shows the user interface and the toolbars of the CoolLIFE Tool.
 
 ***Figure User interface and layout of the toolbars***
 <a name="fig-interface-layout"></a>
-![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2a_coolife_tool_layout.png)
+![SAPHEA Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2a_coolife_tool_layout.png)
 
 
 ### Right Toolbar
