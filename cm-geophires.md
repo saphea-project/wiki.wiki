@@ -21,7 +21,9 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 ## Inputs of the CM
 
 ### Inputs
+
 <a id="table-inputs"></a>
+
 | **Input Name**                      | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                             |
 |------------------------------------|----------|-------------|--------:|--------:|------------------------------------------------------------------------------|
 | Reservoir Depth                    | km       | 3           |   1.5   |    5.0  | Depth of the reservoir.                                                     |
@@ -33,7 +35,9 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 
 
 ### Basic Inputs
+
 <a id="table-basic-inputs"></a>
+
 | **Input Name**              | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                                 |
 |----------------------------|----------|-------------|--------:|--------:|----------------------------------------------------------------------------------|
 | Productivity Index         | kg/s/bar | 10          |   0.0   |   10.0  | Ratio of production well flow rate over inflow pressure drop.                   |
@@ -47,7 +51,9 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 
 
 ### Advanced Inputs
+
 <a id="table-advanced-inputs"></a>
+
 | **Input Name**                               | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                               |
 |---------------------------------------------|----------|-------------|--------:|--------:|--------------------------------------------------------------------------------|
 | Reservoir Stimulation CapEx Factor          |          | 1           |   0.0   |   10.0  | Multiplier for reservoir stimulation capital cost correlation.                |
@@ -59,7 +65,6 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 | Water Cost Adjustment Factor                |          | 1           |   0.0   |   10.0  | Multiplier for make-up water cost correlation.                                |
 | Electricity Rate                            | EUR/kWh  | 0.1         |   0.01  |   10.0  | Price of electricity to calculate pumping costs.                              |
 
-
 **[Go To Top](#top)**
 
 ## Outputs of the CM
@@ -69,6 +74,7 @@ Upon completion of a simulation, the SAPHEA GEOPHIRES module generates a compreh
 Within the SAPHEA platform, key performance indicators (KPIs) are presented to offer a quick overview of the simulation results:
 
 <a id="table-outputs"></a>
+
 | **Indicator**                             | **Unit**    | **Description**                                                                 |
 |-------------------------------------------|-------------|---------------------------------------------------------------------------------|
 | LCOH                                      | EUR/MWh_th | Levelized Cost of Heat, representing the average cost per megawatt-hour of thermal energy produced over the system's lifetime. |
