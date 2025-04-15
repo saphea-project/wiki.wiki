@@ -6,7 +6,7 @@ title: "Key Capabilities"
 
 This page outlines the core capabilities of the SAPHEA Tool.
 
-## Capabilities of the SAPHEATool
+## Capabilities of the SAPHEA Tool
 
 TBD
 
