@@ -149,7 +149,7 @@ The CMs that are currently available for use are listed below (See [Figure Calcu
     - [Shallow Geothermal Potential](cm-large-scale-geothermal-heat-pump.md)
 
 ***Figure Calculation Modules***
-<a name="fig-calc-modules></a>
+<a name="calc-modules"></a>
 ![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_calculation_modules.png)
 
 
