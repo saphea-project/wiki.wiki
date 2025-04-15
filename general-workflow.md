@@ -41,7 +41,7 @@ View Results on the map interface and in the Results pane on the right. The resu
 
 ***Figure Results - Indicators and Charts***
 <a name="fig-workflow-results-indicators-charts"></a>
-![cm_cooling_demand](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure13_results_indicators_charts.png)
+![cm_cooling_demand](https://github.com/saphea-project/wiki/raw/main/assets/saphea_cm_results_indicators_charts.png)
 
 
 **[Go To Top](#top)**
