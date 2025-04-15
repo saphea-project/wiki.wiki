@@ -26,13 +26,14 @@ The first two options will select working area that corresponds to administrativ
 
 3. **Enable the Layers Section**: Go to [Layer](core-functions.md#layers) Tab to visualize the relevant data. Choose from raster layers (e.g., cooling density, climate data). Check out the legend, view metadata, or download datasets for deeper analysis. Go back to the Tools tab and Load Results for viewing the numerical data. On the right side, you will see the Results pane with the information. You can export the indicators in excel file format.
 
-3. **Go to Calculation Modules Tab**: Navigate to the [Calculation Modules](cm-space-cooling-demand.md) tab to access the tool's analytical capabilities. Select from available modules and proceed to the detailed instructions on each CM documented in the respective page:
+3. **Go to Calculation Modules Tab**: Navigate to the [Calculation Modules](cm-district-heating-potential-areas.md) tab to access the tool's analytical capabilities. Select from available modules and proceed to the detailed instructions on each CM documented in the respective page:
 
-    - [Space Cooling Demand](cm-space-cooling-demand.md)
-    - [Economic Feasibility](cm-technologies-and-measures/.md)
-    - [Comfort Lifestyle and User Behaviour](cm-comfort-lifestyle-and-user-behaviour.md)
-    - [Technologies and Measures](cm-technologies-and-measures.md)
-    - [Demand-side management/demand-response](cm-demand-side-management-demand-response.md)
+    - [District Heating Potential Areas: User-Defined Thresholds](cm-district-heating-potential-areas.md)
+    - [District Heating Potential: Economic Assessment](cm-district-heating-economic-assessment.md)
+    - [District Heating Supply](cm-district-heating-supply.md)
+    - [Large-Scale Geothermal Heat Pump (LSGEOHP](cm-shallow-geothermal-potential.md)
+    - [SAPHEA Geophires](cm-geophires.md)
+    - [Shallow Geothermal Potential](cm-large-scale-geothermal-heat-pump.md)
 
 In general, you should insert the 'Session name', define the input parameters (i.e. INPUTS) and input layers, and 'RUN CM'. 
 
