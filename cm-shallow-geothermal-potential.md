@@ -1,5 +1,5 @@
 ---
-title: "CM: Large-Scale Shallow Geothermal Heat Pump (LSGEOHP)"
+title: "CM: Shallow Geothermal Potential"
 ---
 
 ## Introduction
