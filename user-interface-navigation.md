@@ -23,7 +23,7 @@ You can access the SAPHEA Tool at the following link: 👉 [https://saphea.hevs.
 
 To proceed, simply press 'GO TO APP' icon.
 <a name="fig-initial-page"></a>
-![Figure 1](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure1_disclaimer.png)
+![saphea_disclaimer](https://github.com/saphea-project/wiki/raw/gh-pages/assets/images/saphea_disclaimer.png)
 
 ***Figure Initial page of the SAPHEA Tool displaying the disclaimer and supported browser information.***
 
@@ -52,11 +52,11 @@ The interface is organised into three main sections:
 
 3. [**Top Toolbar**](#Top-Toolbar): Includes utilities for location search, map recentring, accessing project-related resources, and managing user sessions (e.g. logging in).
 
-[**Figure User interface and layout of the toolbars**](#fig-interface-layout) below shows the user interface and the toolbars of the CoolLIFE Tool.
+[**Figure User interface and layout of the toolbars**](#fig-interface-layout) below shows the user interface and the toolbars of the SAPHEA Tool.
 
 ***Figure User interface and layout of the toolbars***
 <a name="fig-interface-layout"></a>
-![SAPHEA Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2a_coolife_tool_layout.png)
+![SAPHEA Tool Layout](https://github.com/saphea-project/wiki/raw/gh-pages/assets/images/saphea_layout_annotated.png)
 
 
 ### Right Toolbar
