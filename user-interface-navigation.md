@@ -18,8 +18,8 @@ You can access the SAPHEA Tool at the following link: 👉 [https://saphea.hevs.
 
 - A disclaimer message
 - Information on supported browsers
-- An overview of the CoolLIFE project objectives
-- Links to the CoolLIFE project website and relevant data repositories​
+- An overview of the SAPHEA project objectives
+- Links to the SAPHEA project website and relevant data repositories​
 
 To proceed, simply press 'GO TO APP' icon.
 <a name="fig-initial-page"></a>
@@ -84,7 +84,7 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 
 ### Top Toolbar
 
-- **Project logo**: Link to the CoolLIFE website. 
+- **Project logo**: Link to the SAPHEA website. 
 - **Go to Place**: Zoom in to a specific region by typing the name. 
 - **Wiki**: Link to this Wiki.
 - **Survey**: Link to a survey regarding the tool. 
@@ -92,7 +92,7 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 
 The following **User Account Functionalities** are available in the Tool:
 
-- **Register**: You can create an account for the CoolLIFE website. After submitting the form, shown in [**Figure Registration form**](#fig-registration-form), you will receive an email for activating your account.
+- **Register**: You can create an account for the SAPHEA website. After submitting the form, shown in [**Figure Registration form**](#fig-registration-form), you will receive an email for activating your account.
 - **Sign In**: After registering and activating your account you should be able to sign in with your email and password (see [**Figure Sign in page**](#fig-sign-in-page) below).
 - **Recover**: If you ever forget your password you can recover it, as illustrated in [**Figure Reset password**](#fig-reset-password). You will receive an email like in  [**Figure Reset password email**](#fig-reset-password-email). Please be aware of setting a new password afterward. 
 
