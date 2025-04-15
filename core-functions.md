@@ -17,16 +17,16 @@ You can choose the territorial scale that you want to analyze (NUTS regions or h
 - Create a custom polygon region
 - Upload a GeoJSON object to use a custom area selection (Hectare only)
 
-[Figure Selection tool](#fig-selection-tool) shows the example of selecting a region by hectare using a square selection tool. After selecting a working area, the information about it is demonstrated on a sidebar at the left of your screen. 
+[Figure Selection tool](#fig-selection-tool) shows the example of selecting a region by hectare using a circle selection tool. After selecting a working area, the information about it is demonstrated on a sidebar at the left of your screen. 
 
 Two further functions are available on the ledt sidebar after selecting the working area:
 
 - **Load Results**: shows further information on a sidebar to the right of your screen. 
 - **Clear Zone**: deselects the previously selected regions.
 
-***Figure Selection tool - example of using square selection tool by hectare***
+***Figure Selection tool - example of using circle selection tool by hectare***
 <a name="fig-selection-tool"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
+![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_selection_hectare_circle.png)
 
 
 **[Go To Top](#top)**
@@ -48,11 +48,11 @@ There are two main categories of layers:
 
 ***Figure Raster layers***
 <a name="fig-raster-layers"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure9b_layers.png)
+![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_layers.png)
 
 ***Figure Calculation layers***
 <a name="fig-calc-tools"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure10_calculation_layer.png)
+![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_calculation_layer.png)
 
 Each layer comes with the following features ([Figure Layer features](#fig-layer-features)):
 
@@ -63,7 +63,7 @@ Each layer comes with the following features ([Figure Layer features](#fig-layer
 
 ***Figure Layer features***
 <a name="fig-layer-features"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure11a_layer_features.png)
+![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_layer_features_annotated.png)
 
 
 ### Buildings
@@ -85,17 +85,23 @@ The following data layers related to Buildings are available in the SAPHEA Tool:
 - Share of gross floor area - constructions between 1990 and 2000
 - Share of gross floor area - constructions between 2000 and 2014
 
+### Industry
+
+The following data layers related to Industry are available in the SAPHEA Tool:
+
+- Industrial Sites Emissions
+- Industria Sites Excess Heat
 
 ### R.E.S. Potential
 
 The following data layers related to RES Potential are available in the SAPHEA Tool:
 
-- Geothermal potential Heat Conductivity
+- Geothermal Potential Heat Conductivity
 
 
 ### Climate
 
-The following climate data layers are available in the SAPHEA Tool:
+The following Climate data layers are available in the SAPHEA Tool:
 
 - Average temperature
 - Cooling degree days
@@ -103,17 +109,30 @@ The following climate data layers are available in the SAPHEA Tool:
 - Solar radiation
 - Wind speed
 
-**[Go To Top](#top)**
+### Geothermal
 
+The following Geothermal data layers are available in the SAPHEA Tool:
+
+- Cities with District Heating
+- Cities with Geothermal District Heating
+- Heat Flow Density in Europe
+- Hot Sedimentary Aquifer Contour
+- Hot Sedimentary Aquifer Fill
+- Neogene Basins Contour
+- Neogene Basins Fill
+- Subsurface Temperature Isolines at 1000 m
+- Subsurface Temperature Isolines at 2000 m
+- Pan-European Temperature Distribution at 1000 m 
+- Pan-European Temperature Distribution at 2000 m 
+
+**[Go To Top](#top)**
 
 ## Calculation Modules
 
-One of the core functions of this Tool is to calculate and visualize different indicators important for cooling planning. The calculation modules are structured into four main thematic categories:
+One of the core functions of this Tool is to calculate and visualize different indicators important for cooling planning. The calculation modules are structured into two main thematic categories:
 
-1. District Heating/Cooling 
-2. Demand
-3. Policy
-4. Finance
+1. District Heating (DH) Potential 
+2. Geothermal Potential 
 
 The CMs that are currently available for use are listed below (See [Figure Calculation Modules](#fig-calc-modules)). Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
 
@@ -131,7 +150,7 @@ The CMs that are currently available for use are listed below (See [Figure Calcu
 
 ***Figure Calculation Modules***
 <a name="fig-calc-modules></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure12_calculation_modules.png)
+![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_calculation_modules.png)
 
 
 **[Go To Top](#top)**
@@ -145,9 +164,9 @@ Aadit Malla and Ardak Akhatova in CoolLIFE-Wiki, Core Functions.
 
 ## Authors And Reviewers
 
-This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/) and Ardak Akhatova [e-think](https://www.e-think.ac.at/).
+This page was written by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en).
+This page was reviewed by Giulia Conforto [e-think](https://www.e-think.ac.at/).
 
 **[Go To Top](#top)**
 
