@@ -42,7 +42,7 @@ Users will also benefit from training materials and hands-on guidance, helping t
 
 ***Figure The SAPHEA Tool***
 <a name="fig-saphea-tool"></a>
-![SAPHEA Tool]()
+![SAPHEA Tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_layout.png)
 
 
 **[Go To Top](#top)**
