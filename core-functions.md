@@ -4,7 +4,7 @@ title: "Core Functions"
 
 ## Introduction
 
-This page introduces the core tools and functionalities of the CoolLIFE Tool for region selection, layer management, calculation and data visualization. It explains how to select territories at different scales, upload custom regions, and manage spatial data through raster and vector layers. Additionally, it covers the tools for downloading datasets, viewing symbology, and accessing detailed information about each data layer.
+This page introduces the core tools and functionalities of the SAPHEA Tool for region selection, layer management, calculation and data visualization. It explains how to select territories at different scales, upload custom regions, and manage spatial data through raster and vector layers. Additionally, it covers the tools for downloading datasets, viewing symbology, and accessing detailed information about each data layer.
 
 **[Go To Top](#top)**
 
@@ -34,7 +34,7 @@ Two further functions are available on the ledt sidebar after selecting the work
 
 ## Layers
 
-By pressing the Layers button, a sidebar appears on the left side of the screen, displaying various types of layers available in the CoolLIFE Tool.
+By pressing the Layers button, a sidebar appears on the left side of the screen, displaying various types of layers available in the SAPHEA Tool.
 
 There are two main categories of layers:
 
@@ -68,7 +68,7 @@ Each layer comes with the following features ([Figure Layer features](#fig-layer
 
 ### Buildings
 
-The following data layers related to Buildings are available in the CoolLIFE Tool:
+The following data layers related to Buildings are available in the SAPHEA Tool:
  
 - Heat density total
 - Heat density residential sector
@@ -88,14 +88,14 @@ The following data layers related to Buildings are available in the CoolLIFE Too
 
 ### R.E.S. Potential
 
-The following data layers related to RES Potential are available in the CoolLIFE Tool:
+The following data layers related to RES Potential are available in the SAPHEA Tool:
 
 - Geothermal potential Heat Conductivity
 
 
 ### Climate
 
-The following climate data layers are available in the CoolLIFE Tool:
+The following climate data layers are available in the SAPHEA Tool:
 
 - Average temperature
 - Cooling degree days
@@ -117,30 +117,21 @@ One of the core functions of this Tool is to calculate and visualize different i
 
 The CMs that are currently available for use are listed below (See [Figure Calculation Modules](#fig-calc-modules)). Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
 
-1. District Heating/Cooling
+1. District Heating Potential
 
-    - District Cooling
+    - [District Heating Potential Areas: User-Defined Thresholds](cm-district-heating-potential-areas.md)
+    - [District Heating Potential: Economic Assessment](cm-district-heating-economic-assessment.md)
+    - [District Heating Supply](cm-district-heating-supply.md)
 
-2. Demand
+2. Geothermal Potential
 
-    - [Space Cooling Demand](cm-space-cooling-demand.md)
-    - [Economic Feasibility](cm-technologies-and-measures/.md)
-    - [Comfort Lifestyle and User Behaviour](cm-comfort-lifestyle-and-user-behaviour.md)
-    - [Technologies and Measures](cm-technologies-and-measures.md)
-    - [Demand-side management/demand-response](cm-demand-side-management-demand-response.md)
-
-3. Policy
-
-    - [Legal and regulatory layers](extra-legal-and-regulatory-aspects.md)
-
-4. Finance
-
-    - [Mapping of the financial instruments](extra-financial-instruments.md)
+    - [Large-Scale Geothermal Heat Pump (LSGEOHP](cm-shallow-geothermal-potential.md)
+    - [SAPHEA Geophires](cm-geophires.md)
+    - [Shallow Geothermal Potential](cm-large-scale-geothermal-heat-pump.md)
 
 ***Figure Calculation Modules***
 <a name="fig-calc-modules></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure12_calculation_modules.png)
-
 
 
 **[Go To Top](#top)**
