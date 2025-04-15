@@ -5,4 +5,3 @@
 
 - Read Wiki: https://saphea-project.github.io/wiki/welcome-to-saphea/
 - Edit Wiki: https://github.com/saphea-project/wiki/wiki
-welcome-to-saphea/
