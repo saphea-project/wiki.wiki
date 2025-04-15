@@ -1,5 +1,5 @@
 ---
-title: "CM: Ground-Source Heat Pump"
+title: "CM: Large-Scale Geothermal Heat Pump (LSGEOHP)"
 ---
 
 ## Introduction
