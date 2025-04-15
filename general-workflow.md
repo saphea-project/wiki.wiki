@@ -12,7 +12,7 @@ This section provides a general workflow to guide users through the essential st
 
 ## Workflow
 
-Follow these steps to effectively use the CoolLIFE Tool:
+Follow these steps to effectively use the SAPHEA Tool:
 
 1. **Define a Territorial Scale**: Begin by selecting the territorial scale that best fits your analysis. Options include:
 
@@ -48,7 +48,7 @@ View Results on the map interface and in the Results pane on the right. The resu
 
 ## How To Cite
 
-Aadit Malla and Ardak Akhatova, in CoolLIFE-Wiki, General Workflow
+Aadit Malla and Ardak Akhatova, in SAPHEA-Wiki, General Workflow
 
 **[Go To Top](#top)**
 
