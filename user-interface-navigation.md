@@ -23,7 +23,7 @@ You can access the SAPHEA Tool at the following link: 👉 [https://saphea.hevs.
 
 To proceed, simply press 'GO TO APP' icon.
 <a name="fig-initial-page"></a>
-![saphea_disclaimer](https://github.com/saphea-project/wiki/raw/gh-pages/assets/images/saphea_disclaimer.png)
+![saphea_disclaimer](https://github.com/saphea-project/wiki/raw/main/assets/saphea_disclaimer.png)
 
 ***Figure Initial page of the SAPHEA Tool displaying the disclaimer and supported browser information.***
 
@@ -56,7 +56,7 @@ The interface is organised into three main sections:
 
 ***Figure User interface and layout of the toolbars***
 <a name="fig-interface-layout"></a>
-![SAPHEA Tool Layout](https://github.com/saphea-project/wiki/raw/gh-pages/assets/images/saphea_layout_annotated.png)
+![SAPHEA Tool Layout](https://github.com/saphea-project/wiki/raw/main/assets/saphea_layout_annotated.png)
 
 
 ### Right Toolbar
