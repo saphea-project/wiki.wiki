@@ -21,6 +21,7 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 ## Inputs of the CM
 
 ### Inputs
+<a id="table-inputs"></a>
 | **Input Name**                      | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                             |
 |------------------------------------|----------|-------------|--------:|--------:|------------------------------------------------------------------------------|
 | Reservoir Depth                    | km       | 3           |   1.5   |    5.0  | Depth of the reservoir.                                                     |
@@ -32,6 +33,7 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 
 
 ### Basic Inputs
+<a id="table-basic-inputs"></a>
 | **Input Name**              | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                                 |
 |----------------------------|----------|-------------|--------:|--------:|----------------------------------------------------------------------------------|
 | Productivity Index         | kg/s/bar | 10          |   0.0   |   10.0  | Ratio of production well flow rate over inflow pressure drop.                   |
@@ -45,6 +47,7 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 
 
 ### Advanced Inputs
+<a id="table-advanced-inputs"></a>
 | **Input Name**                               | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                               |
 |---------------------------------------------|----------|-------------|--------:|--------:|--------------------------------------------------------------------------------|
 | Reservoir Stimulation CapEx Factor          |          | 1           |   0.0   |   10.0  | Multiplier for reservoir stimulation capital cost correlation.                |
@@ -67,7 +70,7 @@ Within the SAPHEA platform, key performance indicators (KPIs) are presented to o
 ### Platform Indicators
 
 Within the SAPHEA platform, key performance indicators (KPIs) are presented to offer a quick overview of the simulation results:
-
+<a id="table-outputs"></a>
 | **Indicator**                             | **Unit**    | **Description**                                                                 |
 |-------------------------------------------|-------------|---------------------------------------------------------------------------------|
 | LCOH                                      | EUR/MWh_th | Levelized Cost of Heat, representing the average cost per megawatt-hour of thermal energy produced over the system's lifetime. |
@@ -119,6 +122,38 @@ These reports encompass detailed information such as:
   Calculation of Levelised Cost of Heat.
 
 **[Go To Top](#top)**
+
+## Sample Run
+
+### Step 1: Select the region
+The current version of the SAPHEA GEOPHIRES CM does not retrieve data based on the selected region and solely works with the user-provided or default data. Therefore, the user can choose any region. In the upcoming production release, the surface temperatures will be retrieved from the respective layer based on the chosen region.
+
+Please note that CMs will be deactivated and displayed in red if no region is selected.
+
+***Figure CM - SAPHEA GEOPHIRES: Selection of the working region (LAU2)***
+<a name="fig-cm_geophires_lau_2"></a> 
+<img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_lau_2.png">
+
+### Step 2: Enter the input parameters
+After selecting the region, users should click on the "Calculation Modules" tab located in the left pane. Next, click on "CM - SAPHEA GEOPHIRES" to display the input options.
+
+The inputs are organized into several levels, ranging from the most basic to the most advanced. The first level of input parameters is referred to as "INPUTS," which consists of the fundamental input parameters. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Inputs](#table-inputs).
+
+***Figure CM - SAPHEA GEOPHIRES: Selection of input parameters***
+<a name="fig-cm_geophires_input"></a> 
+<img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_input.png">
+
+### Step 3: Enter the basic input parameters
+
+After scrolling down in the inputs section, users will find the "Basic Inputs" category. This section includes a combination of expert-level parameters, such as productivity and injectivity indexes, as well as operational parameters like end-use efficiency and lifetime. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Basic Inputs](#table-basic-inputs).
+
+***Figure CM - SAPHEA GEOPHIRES: Selection of basic input parameters***
+<a name="fig-cm_geophires_basic_input"></a> 
+<img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_basic_input.png">
+
+### Step 4: Enter the advanced input parameters
+
+After further scrolling down in the inputs section, the user will find the "ADVANCED INPUTS: (LEVEL 1)" category. This category mostly consists of cost adjustment factors. The aim of the cost adjustment factors is to allow the user to compare the cost breakdown calculated by the model with their actual cost (estimates) and provide cost adjustment factors to scale the specific cost components based on the comparison.
 
 ## Repository of the calculation module
 
