@@ -158,7 +158,7 @@ The CMs that are currently available for use are listed below (See [Figure Calcu
 
 ## How To Cite
 
-Aadit Malla and Ardak Akhatova in CoolLIFE-Wiki, Core Functions.
+Ardak Akhatova in SAPHEA-Wiki, Core Functions.
 
 **[Go To Top](#top)**
 
