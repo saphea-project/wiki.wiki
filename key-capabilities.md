@@ -13,7 +13,7 @@ TBD
 
 ## How To Cite
 
-Aadit Malla and Ardak Akhatova, in CoolLIFE-Wiki, Key Capabilities
+Ardak Akhatova, in SAPHEA-Wiki, Key Capabilities
 
 **[Go To Top](#top)**
 
