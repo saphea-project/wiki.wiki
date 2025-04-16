@@ -101,11 +101,12 @@ The default input values show the general conditions under which an area can be 
 
 ### Step 3: Name the run session 
 
-Assign a name to the run session. Optional: here, we chose "Test Run" (see [figure below](#figure-name-the-session)).
+Assign a name to the run session. Optional: here, we chose "Test Run" (see [figure below](#fig-name-session)).
 
-#### Figure - Name the Session
+*** Figure - Name the Session***
 
 <a name="fig-name-session"></a>
+
 ![image](https://github.com/user-attachments/assets/85285ee4-954a-4392-94a7-3ed7e60883e5)
 
 ### Step 4: Set the input parameters 
