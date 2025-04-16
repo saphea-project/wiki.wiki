@@ -25,7 +25,9 @@ Two further functions are available on the ledt sidebar after selecting the work
 - **Clear Zone**: deselects the previously selected regions.
 
 ***Figure Selection tool - example of using circle selection tool by hectare***
+
 <a name="fig-selection-tool"></a>
+
 ![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_selection_hectare_circle.png)
 
 
@@ -47,11 +49,14 @@ There are two main categories of layers:
 2.  **Calculation Module Layers** [Figure Calculation layer](#fig-calc-tools)) appear after running a calculation (in the Calclucation Module) and contain continuous data.
 
 ***Figure Raster layers***
+
 <a name="fig-raster-layers"></a>
+
 ![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_layers.png)
 
 ***Figure Calculation layers***
 <a name="fig-calc-tools"></a>
+
 ![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_calculation_layer.png)
 
 Each layer comes with the following features ([Figure Layer features](#fig-layer-features)):
@@ -62,7 +67,9 @@ Each layer comes with the following features ([Figure Layer features](#fig-layer
 - **Download Layer**: Enables downloading the specific data of the selected layer.
 
 ***Figure Layer features***
+
 <a name="fig-layer-features"></a>
+
 ![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_layer_features_annotated.png)
 
 
@@ -149,7 +156,9 @@ The CMs that are currently available for use are listed below (See [Figure Calcu
     - [Shallow Geothermal Potential](cm-large-scale-geothermal-heat-pump.md)
 
 ***Figure Calculation Modules***
-<a name="calc-modules"></a>
+
+<a name="fig-calc-modules"></a>
+
 ![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_calculation_modules.png)
 
 
