@@ -106,6 +106,7 @@ This iterative process continues until all specified conditions are satisfied.
 ***Figure - Overview of the DH area identification procedure*** ([Fallahnejad M. (2024)](https://doi.org/10.34726/hss.2024.125102))
 
 <a name="fig-dh-id-procedure"></a>
+
 ![image](https://github.com/user-attachments/assets/07896788-59ba-470b-9a67-f1efd1f9fc11)
 
 The **GitHub repository of this Calculation Module** can be accessed from [here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_economic_assessment).
@@ -119,6 +120,7 @@ To run the calculation module, select the city of **Offenbach am Main** in Germa
 ***Figure - Select the working region***
 
 <a name="fig-select-region"></a>
+
 ![image](https://github.com/user-attachments/assets/4f991c10-4499-4cc9-8a04-01289a9d543a)
 
 Go the to calculation module tab and select the CM "district heating potential economic assessment with temperature levels". Below you find the list of the input parameters that you can enter. As input layers, we use the default layers. However, it is possible to use your own layers from the user account if you have such layers. Furthermore, it is possible to use CM "Scale heat and cool density maps" or CM "Demand projection" to calculate future heat demand densities. 
@@ -163,6 +165,7 @@ Total number of coherent areas | 1 |  
 ***Figure - The results of the CM run***
 
 <a name="fig-results"></a>
+
 ![image](https://github.com/user-attachments/assets/f754c0da-be54-4712-8229-81a1beb1471f)
 
 
@@ -178,6 +181,7 @@ Mostafa Fallahnejad, in SAPHEA-Wiki, CM District heating potential economic asse
 
 This page was written by Mostafa Fallahnejad ([e-think Energy Research](https://www.e-think.ac.at/mostafa-fallahnejad/)).
 This page is reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
+
 **[Go To Top](#top)**
 
 ## License
