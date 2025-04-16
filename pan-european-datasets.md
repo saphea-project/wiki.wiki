@@ -65,20 +65,21 @@ Stakeholders can access the datasets and tools through the SAPHEA Market Uptake 
 
 ## How To Cite
 
-Write your content here
+Jacques Brives, in SAPHEA-Wiki, Pan‐European dataset accessible for Geothermal Energy planning.
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-Write your content here
+This page is written by Jacques Brives [GeoSphere Austria](https://www.geosphere.at).
+
+This page is reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
 **[Go To Top](#top)**
 
-
 ## License
 
-Copyright © 2025: Ardak Akhatova
+Copyright © 2025: Ali Kök
 
 Creative Commons Attribution 4.0 International License
 
