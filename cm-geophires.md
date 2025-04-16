@@ -19,9 +19,9 @@ This module is designed to make geothermal project assessment more accessible, t
 
 ## Input
 
-This section describes the input parameters and layers of the CM. 
+This section describes the inputs, including basic and advanced input parameters of the CM. 
 
-### Input parameters
+### Inputs
 
 <a id="table-inputs"></a>
 
