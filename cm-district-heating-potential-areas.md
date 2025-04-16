@@ -51,6 +51,23 @@ The tool accepts either:
     - Coordinate Reference System (CRS): EPSG:3035
     - Units: MWh/ha (annual heat demand density)
 
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Parameter | Unit | Description
+-- | -- | --
+Minimum heat demand in each hectare | MWh/ha/year | Threshold for heat demand per cell to be considered for DH area
+Minimum heat demand in a DH area | GWh/year | Minimum total demand for a group of cells (coherent area) to qualify as a DH area
+Heat density map | – | Raster layer containing heat demand values
+• Format | – | .tif
+• Resolution | – | 1 hectare
+• Coordinate Reference System (CRS) | – | EPSG:3035
+• Units | – | MWh/ha
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 ## Output
 
 Upon running the module, users receive both visual and numerical results detailing DH suitability within the selected region.
@@ -172,3 +189,4 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 We would like to convey our deepest appreciation to the HORIZON Europe Actions [SAPHEA Project](https://www.saphea.eu/) (Grant Agreement number 101075510), which co-funded the present investigation.
 
 **[Go To Top](#top)**
+
