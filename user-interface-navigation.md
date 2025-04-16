@@ -22,10 +22,13 @@ You can access the SAPHEA Tool at the following link: 👉 [https://saphea.hevs.
 - Links to the SAPHEA project website and relevant data repositories​
 
 To proceed, simply press 'GO TO APP' icon.
-<a name="fig-initial-page"></a>
-![saphea_disclaimer](https://github.com/saphea-project/wiki/raw/main/assets/saphea_disclaimer.png)
 
-***Figure Initial page of the SAPHEA Tool displaying the disclaimer and supported browser information.***
+***Figure - Initial page of the SAPHEA Tool displaying the disclaimer and supported browser information***
+
+<a name="fig-saphea-disclaimer"></a> 
+
+<img src="https://github.com/saphea-project/wiki/raw/main/assets/saphea_disclaimer.png">
+
 
 **[Go To Top](#top)**
 
@@ -52,11 +55,12 @@ The interface is organised into three main sections:
 
 3. [**Top Toolbar**](#Top-Toolbar): Includes utilities for location search, map recentring, accessing project-related resources, and managing user sessions (e.g. logging in).
 
-[**Figure User interface and layout of the toolbars**](#fig-interface-layout) below shows the user interface and the toolbars of the SAPHEA Tool.
+[**Figure - User interface and layout of the toolbars**](#fig-interface-layout) below shows the user interface and the toolbars of the SAPHEA Tool.
 
-***Figure User interface and layout of the toolbars***
+***Figure - User interface and layout of the toolbars***
+
 <a name="fig-interface-layout"></a>
-![SAPHEA Tool Layout](https://github.com/saphea-project/wiki/raw/main/assets/saphea_layout_annotated.png)
+<img src="https://github.com/saphea-project/wiki/raw/main/assets/saphea_layout_annotated.png">
 
 
 ### Right Toolbar
@@ -76,10 +80,10 @@ The following features are included here:
 
 Upon selecting a respective icon on the Left Toolbar, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features (see [Figure Left side panel](#fig-left-panel)).
 
-<a name="fig-left-panel"></a>
-![left_panel](https://github.com/saphea-project/wiki/raw/main/assets/saphea_left_panel.png)
-
 ***Figure Left side panel***
+
+<a name="fig-left-panel"></a>
+<img src="https://github.com/saphea-project/wiki/raw/main/assets/saphea_left_panel.png">
 
 
 ### Top Toolbar
@@ -97,22 +101,27 @@ The following **User Account Functionalities** are available in the Tool:
 - **Recover**: If you ever forget your password you can recover it, as illustrated in [**Figure Reset password**](#fig-reset-password). You will receive an email like in  [**Figure Reset password email**](#fig-reset-password-email). Please be aware of setting a new password afterward. 
 
 ***Figure Registration form***
+
 <a name="fig-registration-form"></a>
+
 ![register](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure4_register.png) 
 
 ***Figure Sign in page***
 
 <a name="fig-sign-in-page"></a>
+
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure5_login.png" alt="login" width="70%">
 
 ***Figure Reset password***
 
 <a name="fig-reset-password"></a>
+
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure6_reset_password.png" alt="reset_password" width="70%">
 
 ***Figure Reset password email***
 
 <a name="fig-reset-password-email"></a>
+
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure7_reset_password_email.png" alt="reset_password_email" width="70%">
 
 
