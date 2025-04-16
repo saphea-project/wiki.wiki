@@ -89,11 +89,12 @@ Potential DH areas – Delivered as a shapefile containing calculated indicators
 
 This section provides a brief overview of the methodology used in the calculation module. For a detailed explanation, including the mathematical formulations, please refer to the open-access [journal article](https://doi.org/10.1016/j.apenergy.2023.122154) that describes the full methodology.
 
-The goal of the module is to identify regions where district heating (DH) systems can be implemented without exceeding a user-defined average heat distribution cost (in EUR/MWh). The process is outlined in the [Figure - Overview of the DH area identification procedure](https://github.com/user-attachments/assets/07896788-59ba-470b-9a67-f1efd1f9fc11) 
+The goal of the module is to identify regions where district heating (DH) systems can be implemented without exceeding a user-defined average heat distribution cost (in EUR/MWh). The process is outlined in the [Figure - Overview of the DH area identification procedure](#fig-dh-id-procedure) 
 
 The aim of the calculation module is to find regions in which DH systems can be built without exceeding a user-defined average heat distribution costs in EUR/MWh. The procedure is illustrated in the following flowchart [[2](https://citiwatts.github.io/wiki/heat-cm-district-heating-potential-economic-assessment/#references)]. The procedure starts with removing all hectare cells with low annual heat demand. Subsequently, coherent areas are identified, and the average heat distribution cost in each coherent area is calculated and compared with the predefined cost ceiling. If the condition is fulfilled, the coherent area is saved and the calculation continues for the remaining areas with higher pixel threshold (+10 MWh for each loop). If conditions on annual grid expansion are defined as well, it will be checked once DH areas are identified. In case the condition is not fulfilled, the whole calculation is repeated with a higher pixel threshold. The calculation continues until all requirements are fulfilled.
 
 ***Figure - Overview of the DH area identification procedure***
+<a name="fig-dh-id-procedure"></a>
 ![image](https://github.com/user-attachments/assets/07896788-59ba-470b-9a67-f1efd1f9fc11)
 
 **Ref.:** [[2](https://citiwatts.github.io/wiki/heat-cm-district-heating-potential-economic-assessment/#references)]
