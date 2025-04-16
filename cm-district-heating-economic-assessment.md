@@ -103,7 +103,7 @@ The methodology proceeds as follows:
 
 This iterative process continues until all specified conditions are satisfied.
 
-***Figure - Overview of the DH area identification procedure***
+***Figure - Overview of the DH area identification procedure*** ([Fallahnejad M. (2024)](https://doi.org/10.34726/hss.2024.125102))
 
 <a name="fig-dh-id-procedure"></a>
 ![image](https://github.com/user-attachments/assets/07896788-59ba-470b-9a67-f1efd1f9fc11)
@@ -114,12 +114,11 @@ The **GitHub repository of this Calculation Module** can be accessed from [here]
 
 ## Sample Run
 
-To run the calculation module, select the city of **Offenbach am Main** in Germany. Use the navigation bar to quickly zoom into the city. Use the boundary selection at the LAU2 level.
+To run the calculation module, select the city of **Offenbach am Main** in Germany. Use the navigation bar to quickly zoom into the city (see [the figure below](#fig-select-region)). Use the boundary selection at the LAU2 level.
 
-***Figure - Running the Calculation Module***
+***Figure - Select the working region ***
 
-<a name="fig-dh-id-procedure"></a>
-
+<a name="fig-select-region"></a>
 ![image](https://github.com/user-attachments/assets/4f991c10-4499-4cc9-8a04-01289a9d543a)
 
 Go the to calculation module tab and select the CM "district heating potential economic assessment with temperature levels". Below you find the list of the input parameters that you can enter. As input layers, we use the default layers. However, it is possible to use your own layers from the user account if you have such layers. Furthermore, it is possible to use CM "Scale heat and cool density maps" or CM "Demand projection" to calculate future heat demand densities. 
