@@ -1,5 +1,5 @@
 ---
-title: "Geothermal Pan-European Datasets"
+title: "Pan‐European dataset accessible for Geothermal Energy planning"
 ---
 
 ## Overview
