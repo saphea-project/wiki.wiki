@@ -101,28 +101,31 @@ The default input values show the general conditions under which an area can be 
 
 ### Step 3: Name the run session 
 
-Assign a name to the run session. Optional: here, we chose "Test Run".
+Assign a name to the run session. Optional: here, we chose "Test Run" (see [figure below](#fig-name-session)).
+
+***Figure - Name the Session***
+
+<a name="fig-name-session"></a>
+![image](https://github.com/user-attachments/assets/85285ee4-954a-4392-94a7-3ed7e60883e5)
 
 ### Step 4: Set the input parameters 
 
-Here, default values were used (see [figure below](#fig-set-input)).
+Here, default values were used (see [figure below](#fig-set-input)). 
+
+***Figure - Run the CM***
 
 <a name="fig-set-input"></a>
-![image](https://github.com/user-attachments/assets/85285ee4-954a-4392-94a7-3ed7e60883e5)
+![image](https://github.com/user-attachments/assets/1e25aed7-29a4-4c32-87f2-f221e27279f7)
 
 ### Step 5: Run the CM
 
 - Press the button "RUN CM" on the bottom left.
 - Wait until the process is finished.
 
-[figure below](#fig-run-cm)
-
-<a name="fig-run-cm"></a>
-![image](https://github.com/user-attachments/assets/1e25aed7-29a4-4c32-87f2-f221e27279f7)
-
 ### Step 6: Retrieve the Results
 
 Two diagrams are generated. The first shows the DH potential in each DH area. The corresponding labels can be found on the map, too. The second diagram illustrates the total DH potential in comparison with the total heat demand in the selected area (see [figure below](#fig-show-results)).
+***Figure - Show the Results***
 
 <a name="fig-show-results"></a>
 ![image](https://github.com/user-attachments/assets/f1b03271-ab82-440c-8abf-34014c2023f7)
