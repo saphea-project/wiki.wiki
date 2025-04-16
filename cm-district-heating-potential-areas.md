@@ -55,18 +55,19 @@ The tool accepts either:
 
 Upon running the module, users receive both visual and numerical results detailing DH suitability within the selected region.
 
-### Output Layers
-
-- District heating (DH) areas
-
-Provided in both raster and shapefile formats.
-
 ### Output Indicators
 
 - DH potential in each identified DH area [GWh/year]
 - Total heat demand in the selected zone [GWh]
 - Total DH potential in the selected zone [GWh]
 - Potential DH share of the total heat demand in the selected zone [%]
+
+
+### Output Layers
+
+- District heating (DH) areas
+
+Provided in both raster and shapefile formats.
 
 **[Go To Top](#top)**
 
