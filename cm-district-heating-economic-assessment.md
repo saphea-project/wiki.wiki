@@ -91,24 +91,34 @@ This section provides a brief overview of the methodology used in the calculatio
 
 The goal of the module is to identify regions where district heating (DH) systems can be implemented without exceeding a user-defined average heat distribution cost (in EUR/MWh). The process is outlined in the [figure below](#fig-dh-id-procedure).
 
-The aim of the calculation module is to find regions in which DH systems can be built without exceeding a user-defined average heat distribution costs in EUR/MWh. The procedure is illustrated in the following flowchart [[2](https://citiwatts.github.io/wiki/heat-cm-district-heating-potential-economic-assessment/#references)]. The procedure starts with removing all hectare cells with low annual heat demand. Subsequently, coherent areas are identified, and the average heat distribution cost in each coherent area is calculated and compared with the predefined cost ceiling. If the condition is fulfilled, the coherent area is saved and the calculation continues for the remaining areas with higher pixel threshold (+10 MWh for each loop). If conditions on annual grid expansion are defined as well, it will be checked once DH areas are identified. In case the condition is not fulfilled, the whole calculation is repeated with a higher pixel threshold. The calculation continues until all requirements are fulfilled.
+The methodology proceeds as follows:
+
+1. All 1-hectare cells with annual heat demand below a minimum threshold are excluded.
+2. The remaining cells are grouped into coherent areas.
+3. For each coherent area, the average heat distribution cost is calculated.
+4. If the cost is below the specified ceiling, the area is retained.
+5. The pixel threshold is then increased by 10 MWh, and the process repeats for the remaining areas.
+6. If constraints on annual grid expansion are defined, these are checked after identifying potential DH areas.
+7. If expansion limits are not met, the calculation is restarted with a higher threshold.
+
+This iterative process continues until all specified conditions are satisfied.
 
 ***Figure - Overview of the DH area identification procedure***
 
 <a name="fig-dh-id-procedure"></a>
 ![image](https://github.com/user-attachments/assets/07896788-59ba-470b-9a67-f1efd1f9fc11)
 
-
-**[Go To Top](#top)**
-
-## GitHub Repository Of This Calculation Module
-[Here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_economic_assessment) you get the bleeding-edge development for this calculation module.
+The **GitHub repository of this Calculation Module** can be accessed from [here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_economic_assessment).
 
 **[Go To Top](#top)**
 
 ## Sample Run
+
 To run the calculation module, select the city of **Offenbach am Main** in Germany. Use the navigation bar to quickly zoom into the city. Use the boundary selection at the LAU2 level.
 
+***Figure - Running the Calculation Module***
+
+<a name="fig-dh-id-procedure"></a>
 
 ![image](https://github.com/user-attachments/assets/4f991c10-4499-4cc9-8a04-01289a9d543a)
 
