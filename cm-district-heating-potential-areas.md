@@ -2,82 +2,87 @@
 title: "CM: District Heating Potential Areas: User-Defined Thresholds"
 ---
 
-This calculation module is designed to identify areas suitable for district heating (DH) based on user-specified heat demand thresholds. It offers a flexible and data-driven approach to estimating DH potential within a selected region.
+## Introduction 
 
-The module operates by applying two key threshold values:
+This calculation module  identifies potential district heating (DH) zones within a selected region using two key thresholds:
 
-- Minimum heat demand per hectare, and
-- Minimum total heat demand within a DH area.
+1. Minimum heat demand per hectare, and
+2. Minimum total heat demand within a DH area.
 
-Only the zones meeting both conditions are identified as potential DH areas. These zones are then analysed to calculate the total heat demand they contain, which is presented as the DH potential.
+Areas that meet both criteria are classified as potential DH zones, and the corresponding heat demand is reported as DH potential through various indicators.
 
-Accurate assessment of DH feasibility requires more than just identifying areas with high heat demand density. For instance, a high average density might result from a small number of large consumers, while low density could mask pockets of viable demand. This module addresses such challenges by balancing localized demand levels with overall area characteristics.
+Heat demand plays a critical role in assessing the viability of DH systems. While low heat demand areas may not justify the infrastructure investment, areas with seemingly high average demand may only reflect a few large consumers. Conversely, areas with low average demand might contain pockets with viable potential. This module aims to strike a balance by evaluating both overall density and local distribution within the region.
 
-Heat demand data is sourced from a GIS input layer. Users can choose to work with the default Hotmaps heat density map—provided in raster format at a resolution of 1 hectare (MWh/ha) with CRS ETRS89 / LAEA Europe – EPSG 3035—or upload their own custom data layers.
+The analysis is based on heat demand densities provided in a GIS input layer. Users may either upload their own datasets or use the [default heat density map provided by the Hotmaps database](https://gitlab.com/hotmaps/heat/heat_tot_curr_density). The default map is in raster format with a 1-hectare resolution and uses the ETRS89 / LAEA Europe – EPSG 3035 coordinate reference system. Each cell represents heat demand in MWh per hectare.
 
-The tool outputs:
+As outputs, the module provides:
 
-- A GIS layer highlighting potential DH areas,
+- One GIS layer illustrating potential DH areas,
 - Three numerical indicators, and
-- Two visual diagrams.
+- Two diagrams summarising key results.
 
-These results are accessible in the RESULTS section of the toolbox, where users can interact with the map to explore DH potential at different spatial scales.
-
-## In A Glance
-This calculation module calculates district heating potential within the selected region using 2 threshold values: 1) Minimum heat demand in each hectare, 2) Minimum heat demand in a DH area. Areas within the selected region, which fulfill these conditions are returned as DH areas. Furthermore, the heat demand in these regions are return in form of indicators as DH potential.
+These outputs are accessible in the RESULTS section of the toolbox. By clicking on a selected area in the map interface, users can view detailed DH potential values. Additional indicators and visual charts are available in the INDICATORS / GRAPHICS window. For further information on how to interpret the results, see the section on the [Sample Run](#sample-run).
 
 **[Go To Top](#top)**
 
-## Introduction
-The heat demand plays an important role in the determination of potential district heating (DH) areas. For example, the implementation of district heating in areas with low heat demand is not economically viable. On the other hand, defining any area with high heat demand density as a potential DH area can also be inaccurate. A high heat demand density in an area could be due to the presence of a few consumers with a very high heat demand within that area. On the contrary, a low average heat demand density could be a sign of zones with a very low heat demand within the selected area. The aim of the calculation module "CM - DISTRICT HEATING POTENTIAL AREA: USER-DEFINED THRESHOLD" is to provide a reasonable balance between heat demand density in an area and its constituting zones.
+## Input
 
-The "CM - DISTRICT HEATING POTENTIAL AREA: USER-DEFINED THRESHOLD" determines the DH areas and their corresponding DH potential based on heat demand densities. The heat demand densities are obtained from an input GIS layer. The Hotmaps toolbox and database provides a [default heat density map](https://gitlab.com/hotmaps/heat/heat_tot_curr_density) that can be used in this calculation module. The Hotmaps heat density map is in raster format and has a resolution of one hectare and Coordinate Reference System (CRS) of "ETRS89 / LAEA Europe - EPSG 3035". The cells in the map show the heat densities in MWh/ha. Besides this default map also maps generated by the user can be uploaded to the toolbox and used in this CM.
+This calculation module requires a combination of user-defined threshold parameters and a geospatial input layer to identify potential district heating (DH) areas.
 
-As output, one GIS layer, three indicators and two diagrams are presented. These outputs are explained in detail in the section [Sample Run](https://citiwatts.github.io/wiki/heat-cm-district-heating-potential-areas-user-defined-thresholds/#sample-run). The output layer demonstrates the potential DH areas. By clicking on each area on the map, a window pops up and the DH potential corresponding to that area is shown. Within the INDICATORS / GRAPHICS windows in the RESULTS section of the toolbox, relevant indicators and charts regarding DH potential within the selected zone and potentials in sub-zones are illustrated.
+### Input Parameters
 
+- Minimum heat demand in each hectare
+    - Unit: MWh/ha/year
+    - Range: 0.1 – 10,000,000
+- Minimum heat demand in a DH area
+    - Unit: GWh/year
+    - Range: 0.1 – 10,000,000
 
-**[Go To Top](#top)**
+### Input Layer
 
-## Inputs And Outputs
-The input parameters and layers, as well as output layers and parameters, are as follows.
+- Heat density map
 
-**Input layers and parameters are:**
+The tool accepts either:
 
-* Minimum heat demand in each hectare [MWh/ha/a]: a value between 0.1 and  10000000
-* Minimum heat demand in a DH area [GWh/year]: a value between 0.1 and  10000000
-* Heat density map: a default map is provided in the toolbox; own uploaded maps can also be used in the CM
+- The default map provided in the toolbox, or
+- User-uploaded maps with the following specifications:
+    - Raster format (.tif)
+    - 1-hectare resolution
+    - Coordinate Reference System (CRS): EPSG:3035
+    - Units: MWh/ha (annual heat demand density)
 
- * in raster format (*.tif)
- * with 1-hectare resolution
- * CRS of EPSG:3035
- * demand densities in MWh/ha
+## Output
 
+Upon running the module, users receive both visual and numerical results detailing DH suitability within the selected region.
 
-**Output layers and parameters are:**
+### Output Layers
 
-* DH areas in raster and shapefile formats
-* DH potential in each DH area [GWh/year]
-* Total heat demand in GWh within the selected zone
-* Total district heating potential in GWh within the selected zone
-* Potential share of district heating from total demand in selected zone
+- District heating (DH) areas
+
+Provided in both raster and shapefile formats.
+
+### Output Indicators
+
+- DH potential in each identified DH area [GWh/year]
+- Total heat demand in the selected zone [GWh]
+- Total DH potential in the selected zone [GWh]
+- Potential DH share of the total heat demand in the selected zone [%]
 
 
 **[Go To Top](#top)**
 
 ## Method
-The potential for DH in a specific region can be defined by the overall heat demand and its spatial allocation. In the Hotmaps toolbox, the heat demand is represented in the form of a raster map. In order to properly define potential DH areas, both the heat demand in each cell and also in an area should reach a certain level. As a starting point, the Hotmaps toolbox suggests default values for these two parameters. However, depending on the distribution of heat demand and also the local conditions, the Hotmaps user can modify these values.
 
-The determination of DH areas is done in two steps:
+The potential for district heating (DH) in a given area depends on both the total heat demand and how that demand is distributed spatially. In the Hotmaps toolbox, heat demand is visualised as a raster map. To accurately identify suitable DH areas, it's important that both the heat demand per individual cell and the total demand across an area exceed certain thresholds. The toolbox provides default values for these thresholds, but users can adjust them based on local heat distribution patterns and specific regional conditions.
 
-In the first step, all the cells with heat demand below the input parameter "Minimum heat demand in hectare" are filtered. By eliminating these cells from the map, we obtain groups of cells that are attached to each other. Each set of these attached cells constitute small zones that here, are referred to as “coherent areas”. In the second steps, the total heat demand in each coherent area is calculated. For each coherent area, if the total heat demand is higher than the input parameter "Minimum heat demand in a DH area", it is considered as a potential DH area.
+The identification of DH areas is carried out in two main steps:
 
-Finally, for the DH areas, the potential is calculated and presented in the form of a GIS layer, which can be seen in the toolbox.
+1. **Cell Filtering**: Cells with heat demand below the user-defined threshold for "Minimum heat demand per hectare" are excluded. The remaining cells are then grouped into clusters of adjacent cells, referred to as coherent areas.
+2. **Area Selection**: The total heat demand is calculated for each coherent area. If an area’s total demand exceeds the threshold for "Minimum heat demand in a DH area", it is flagged as a potential DH area.
 
+The final output is a GIS layer highlighting these potential DH zones, which can be viewed directly in the Hotmaps toolbox.
 
-**[Go To Top](#top)**
-
-## GitHub Repository Of This Calculation Module
-[Here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_potential) you get the bleeding-edge development for this calculation module.
+The GitHub repository of this Calculation Module can be accessed [here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_potential).
 
 **[Go To Top](#top)**
 
@@ -85,42 +90,55 @@ Finally, for the DH areas, the potential is calculated and presented in the form
 
 To run the calculation module, follow the next steps:
 
-* First, use the "Go To Place" bar to navigate to Aalborg and select the city.
+### Step 1: Use the "Go To Place" bar to navigate to Aalborg and select the city.
 
+### Step 2: Proceed to the Calculation Module. 
 
-* Click on the "CALCULATION MODULES" tab.
-
-* Click on the "CM-DISTRICT HEATING POTENTIAL AREAS: USER-DEFINED THRESHOLDS" button.
-
+- Click on the "CALCULATION MODULES" tab.
+- Click on the "CM-DISTRICT HEATING POTENTIAL AREAS: USER-DEFINED THRESHOLDS" button.
 
 The default input values show the general conditions under which an area can be considered as a potential DH area. These values should be regarded as starting point only. You may need to set values below or above the default values in the toolbox considering additional local conditions. Therefore, the user should adapt these values to find the best combination of thresholds for his or her case study.
 
+### Step 3: Name the run session 
 
-* Assign a name to the run session (optional - here, we chose "Test Run") and set the input parameters (here, default values were used).
+Assign a name to the run session. Optional: here, we chose "Test Run".
 
+### Step 4: Set the input parameters 
+
+Here, default values were used (see [figure below](#fig-set-input)).
+
+<a name="fig-set-input"></a>
 ![image](https://github.com/user-attachments/assets/85285ee4-954a-4392-94a7-3ed7e60883e5)
 
+### Step 5: Run the CM
 
-* Press the button "RUN CM" on the bottom left.
+- Press the button "RUN CM" on the bottom left.
+- Wait until the process is finished.
 
-* Wait until the process is finished.
+[figure below](#fig-run-cm)
 
+<a name="fig-run-cm"></a>
 ![image](https://github.com/user-attachments/assets/1e25aed7-29a4-4c32-87f2-f221e27279f7)
 
-Additionally, also two diagrams are generated. The first shows the DH potential in each DH area. The corresponding labels can be found on the map, too. The second diagram illustrates the total DH potential in comparison with the total heat demand in the selected area.
+### Step 6: Retrieve the Results
 
+Two diagrams are generated. The first shows the DH potential in each DH area. The corresponding labels can be found on the map, too. The second diagram illustrates the total DH potential in comparison with the total heat demand in the selected area (see [figure below](#fig-show-results)).
+
+<a name="fig-show-results"></a>
 ![image](https://github.com/user-attachments/assets/f1b03271-ab82-440c-8abf-34014c2023f7)
 
 
 **[Go To Top](#top)**
 
 ## References
-Contents of this Wiki page has been partially extracted from [Hotmaps Wiki](https://wiki.hotmaps.eu/en/CM-District-heating-potential-areas-user-defined-thresholds)
+
+Contents of this Wiki page has been partially extracted from [Hotmaps Wiki](https://wiki.hotmaps.eu/en/CM-District-heating-potential-areas-user-defined-thresholds).
 
 **[Go To Top](#top)**
 
 ## How To Cite
-Mostafa Fallahnejad, in citiwatts-Wiki, CM-District-heating-potential-areas: user-defined-thresholds (April 2025)
+
+Mostafa Fallahnejad, in SAPHEA-Wiki, CM-District-heating-potential-areas: user-defined-thresholds (April 2025).
 
 **[Go To Top](#top)**
 
@@ -129,7 +147,8 @@ This page was written by Mostafa Fallahnejad ([e-think](https://www.e-think.ac.a
 This page is reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
 ## License
-Copyright © 2024-2025: Mostafa Fallahnejad
+
+Copyright © 2025: Mostafa Fallahnejad
 
 Creative Commons Attribution 4.0 International License
 
@@ -139,6 +158,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
+**[Go To Top](#top)**
 
 ## Acknowledgement
 
