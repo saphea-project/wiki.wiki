@@ -116,7 +116,7 @@ The **GitHub repository of this Calculation Module** can be accessed from [here]
 
 To run the calculation module, select the city of **Offenbach am Main** in Germany. Use the navigation bar to quickly zoom into the city (see [the figure below](#fig-select-region)). Use the boundary selection at the LAU2 level.
 
-***Figure - Select the working region ***
+***Figure - Select the working region***
 
 <a name="fig-select-region"></a>
 ![image](https://github.com/user-attachments/assets/4f991c10-4499-4cc9-8a04-01289a9d543a)
@@ -141,8 +141,7 @@ Existing trench length. Accurate value is required if annual additional trench l
 Use country-specific construction cost values? If not, provide them separately under the   BASIC INPUTS. | - | Yes
 
 
-Run the calculation module and wait until the calculation is over. Below you find the list of the indicators and identified DH areas.
-
+Run the calculation module and wait until the calculation is over. Below you find the list of the indicators and identified DH areas. See [figure below](#fig-results) for the results.
 
 indicator | value | unit
 -- | -- | --
@@ -161,25 +160,17 @@ Total distribution pipe trench length | 301.03 | km
 Total service pipe trench length | 270.45 | km
 Total number of coherent areas | 1 |  
 
+***Figure - The results of the CM run***
 
+<a name="fig-results"></a>
 ![image](https://github.com/user-attachments/assets/f754c0da-be54-4712-8229-81a1beb1471f)
 
-
-
-
-**[Go To Top](#top)**
-
-## References
-
-[1] Fallahnejad M, Kranzl L, Haas R, Hummel M, Müller A, García LS, et al. District heating potential in the EU-27: Evaluating the impacts of heat demand reduction and market share growth. Applied Energy 2024;353:122154. https://doi.org/10.1016/j.apenergy.2023.122154.
-
-[2] Fallahnejad, M. (2024). Economic assessment of district heating grid infrastructure [Dissertation, Technische Universität Wien]. reposiTUm. https://doi.org/10.34726/hss.2024.125102
 
 **[Go To Top](#top)**
 
 ## How To Cite
 
-Mostafa Fallahnejad, in CITIWATTS-Wiki, CM District heating potential economic assessment
+Mostafa Fallahnejad, in SAPHEA-Wiki, CM District heating potential economic assessment
 
 **[Go To Top](#top)**
 
