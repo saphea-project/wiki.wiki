@@ -31,12 +31,10 @@ This calculation module requires a combination of user-defined threshold paramet
 
 ### Input Parameters
 
-- Minimum heat demand in each hectare
-    - Unit: MWh/ha/year
-    - Range: 0.1 – 10,000,000
-- Minimum heat demand in a DH area
-    - Unit: GWh/year
-    - Range: 0.1 – 10,000,000
+Parameter | Unit | Description
+-- | -- | --
+Minimum heat demand in each hectare | MWh/ha/year | Threshold for heat demand per cell to be considered for DH area
+Minimum heat demand in a DH area | GWh/year | Minimum total demand for a group of cells (coherent area) to qualify as a DH area
 
 ### Input Layer
 
@@ -51,17 +49,7 @@ The tool accepts either:
     - Coordinate Reference System (CRS): EPSG:3035
     - Units: MWh/ha (annual heat demand density)
 
-
-
-Parameter | Unit | Description
--- | -- | --
-Minimum heat demand in each hectare | MWh/ha/year | Threshold for heat demand per cell to be considered for DH area
-Minimum heat demand in a DH area | GWh/year | Minimum total demand for a group of cells (coherent area) to qualify as a DH area
-Heat density map | – | Raster layer containing heat demand values
-• Format | – | .tif
-• Resolution | – | 1 hectare
-• Coordinate Reference System (CRS) | – | EPSG:3035
-• Units | – | MWh/ha
+**[Go To Top](#top)**
 
 ## Output
 
@@ -79,7 +67,6 @@ Provided in both raster and shapefile formats.
 - Total heat demand in the selected zone [GWh]
 - Total DH potential in the selected zone [GWh]
 - Potential DH share of the total heat demand in the selected zone [%]
-
 
 **[Go To Top](#top)**
 
