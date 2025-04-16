@@ -6,6 +6,14 @@ title: "Pan‐European dataset accessible for Geothermal Energy planning"
 
 Geothermal energy presents a sustainable solution for heating and cooling (H&C) across Europe. To facilitate its integration, comprehensive and harmonised geoscientific datasets are essential. The SAPHEA project has been reviewing, gathering and disseminating such datasets, aiming to support stakeholders in strategic planning and investment decisions.
 
+**Please just replace the link and figure titles***
+
+***Figure ADD_NAME***
+
+<a name="fig-ADD_NAME"></a> 
+
+<img src="ADD LINK HERE">
+
 **[Go To Top](#top)**
 
 
