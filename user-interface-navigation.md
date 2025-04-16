@@ -21,7 +21,7 @@ You can access the SAPHEA Tool at the following link: 👉 [https://saphea.hevs.
 - An overview of the SAPHEA project objectives
 - Links to the SAPHEA project website and relevant data repositories​
 
-To proceed, simply press 'GO TO APP' icon.
+To proceed, simply press 'GO TO APP' icon (see [Figure - Initial page of the SAPHEA Tool](#fig-saphea-disclaimer)).
 
 ***Figure - Initial page of the SAPHEA Tool displaying the disclaimer and supported browser information***
 
