@@ -3,68 +3,87 @@ title: "CM: District Heating Economic Assessment"
 ---
 
 
-## In A Glance
-With this calculation module, you can determine potential district heating (DH) areas based on a simplified assessment of the heat distribution costs. Main inputs to the module are heat demand and gross floor area density maps, development of heat demand and market shares in DH areas, depreciation time, interest rate and a cost ceiling for the heat distribution costs. Outputs of the model are among all, DH areas, heat distribution costs and trench length.
-
-
-**[Go To Top](#top)**
-
 ## Introduction
-This calculation module uses a heat density map (HDM) of the base and target years and the gross floor area density map of the base year to propose a GIS-based method for determining potential DH areas with a specific focus on district heating (DH) grid costs. In the toolbox, user has the option to use default data set provided by the toolbox, namely [heat demand density map](https://gitlab.com/hotmaps/heat/heat_tot_curr_density) and the [gross floor area density map](https://gitlab.com/hotmaps/gfa_tot_curr_density), or use own layers of the same types that are uploaded to the personal citiwatts account. The DH areas are determined by performing sensitivity analyses on the HDM under consideration of the predefined heat distribution cost ceiling. The outputs are GIS layers that illustrate areas that are potentially suitable for the construction of DH with indicators belonging to each coherent area. The calculation module can be used to study the impact of parameters like grid cost ceiling and market share on the potential and expansion of the DH grids.
+
+This calculation module enables users to identify potential district heating (DH) areas through a GIS-based method focused on estimating heat distribution costs. The core functionality is based on heat demand and gross floor area density maps, available for both base and target years.
+
+Users can either rely on the default datasets provided by the toolbox—such as the [heat demand density map](https://gitlab.com/hotmaps/heat/heat_tot_curr_density) and the [gross floor area density map](https://gitlab.com/hotmaps/gfa_tot_curr_density)—or upload their own layers via their account.
+
+The tool estimates DH potential by conducting sensitivity analyses on heat demand densities under user-defined conditions, such as grid cost ceiling, depreciation time, market shares in DH areas, and interest rate. Based on these inputs, the tool generates GIS layers that indicate areas suitable for DH development, accompanied by key output indicators such as heat distribution costs, trench length, and potential DH zones.
+
+This module supports planners and analysts in evaluating how various assumptions impact the feasibility and expansion of district heating networks.
 
 **[Go To Top](#top)**
 
-## Inputs And Outputs
-The input layers and parameters, as well as output layers and parameters for the CM, are as follows:
+## Inputs
 
-**Input parameters and layers are:**
+The module requires a combination of user-defined parameters and geospatial input layers. These inputs guide the calculation of district heating potential and associated costs.
 
-* Input Parameters
-  * Country - Construction cost constant and coefficient: Default values
-  * First year of investment
-  * Last year of investment
-  * Current DH market share in DH areas [%]
-  * Expected DH market share in DH areas at the end of the investment period [%]
-  * Min. heat demand to be supplied to DH areas by DH system at the end of the investment period [GWh]
-  * Min. heat demand in each hectare of DH areas at the target year. Change if it's absolutely necessary. [MWh]
-  * DH grid cost ceiling - Avg. DH grid cost in a DH area may not exceed this value [EUR/MWh]
-  * Depreciation time [years]
-  * Discount rate [%]
-  * Max. allowed trench length constructed additionally per year [km/year]
-  * Existing trench length. Accurate value is required if annual additional trench length should be limited. [km]
-  * Use country-specific construction cost values? If not, provide them separately under the BASIC INPUTS.
-  * Construction cost constant [EUR/m]
-  * Construction cost coefficient [EUR/m²]
+### Input Parameters
 
-* Input layers:
+- Country – Default construction cost constant and coefficient
+- First year of investment
+- Last year of investment
+- Current DH market share in DH areas [%]
+- Expected DH market share in DH areas at the end of the investment period [%]
+- Minimum heat demand to be supplied to DH areas by DH system at the end of the investment period [GWh]
+- Minimum heat demand in each hectare of DH areas at the target year [MWh]
+- DH grid cost ceiling [EUR/MWh]
+- Depreciation time [years]
+- Discount rate [%]
+- Maximum allowed trench length constructed additionally per year [km/year]
+- Existing trench length [km] – Required if annual trench expansion is limited
+- Use country-specific construction cost values? – If not, provide:
+- Construction cost constant [EUR/m]
+- Construction cost coefficient [EUR/m²]
 
-  * Heat density map of the base and target years as well as the gross floor area density map of the base year: default maps are provided in the toolbox; own uploaded maps can also be used in the CM
-    * in raster format (*.tif)
-    * with 1-hectare resolution
-    * demand densities in MWh/(ha*a) and gross floor area densities in m2/ha
+### Input Layers
 
+- Heat density map (base and target years)
+- Gross floor area density map (base year)
 
-**Output indicators and layers are:**
+Default maps provided in the toolbox or user-uploaded datasets. Custom, uploaded maps can also be used in the CM: 
 
-* Output indicators:
-  * Total demand in the selected region in the first year of investment [GWh]
-  * Total demand in the selected region in the last year of investment [GWh]
-  * Total DH potential in the selected region in the first year of investment [GWh]
-  * Total DH potential in the selected region in the last year of investment [GWh]
-  * Absolute DH grid costs at the start year (YYYY) [Mio. EUR]
-  * DH grid costs per unit of energy [EUR/MWh]
-  * DH distribution pipe costs per unit of energy [EUR/MWh]
-  * DH service pipe costs per unit of energy [EUR/MWh]
-  * DH distribution pipe costs per meter of trench [EUR/m]
-  * DH service pipe costs per meter of trench [EUR/m]
-  * Total distribution pipe trench length [km]
-  * Total service pipe trench length [km]
-  * Total number of coherent areas
+- in raster format (*.tif)
+- with 1-hectare resolution
+- with units: MWh/(ha·a) for heat demand, m²/ha for gross floor area density
 
-* Output layer:
-  * Potential DH areas - Shapefile: containing indicators for each identified coherent area
+## Outputs
+
+The module generates several key indicators and one output layer to visualise potential district heating zones and evaluate cost-effectiveness.
+
+### Output Indicators
+Total heat demand in the selected region:
+
+- First year of investment [GWh]
+- Last year of investment [GWh]
+
+Total DH potential in the selected region:
+
+- First year of investment [GWh]
+- Last year of investment [GWh]
+
+Cost-related indicators:
+
+- Absolute DH grid costs at the start year [Mio. EUR]
+- DH grid costs per unit of energy [EUR/MWh]
+- DH distribution pipe costs per unit of energy [EUR/MWh]
+- DH service pipe costs per unit of energy [EUR/MWh]
+- DH distribution pipe costs per meter of trench [EUR/m]
+- DH service pipe costs per meter of trench [EUR/m]
+
+Infrastructure indicators:
+
+- Total distribution pipe trench length [km]
+- Total service pipe trench length [km]
+- Total number of coherent DH areas
+
+### Output Layer
+
+Potential DH areas – Delivered as a shapefile containing calculated indicators for each coherent area.
 
 **[Go To Top](#top)**
+
 
 ## Method
 
