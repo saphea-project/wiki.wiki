@@ -176,8 +176,8 @@ Mostafa Fallahnejad, in SAPHEA-Wiki, CM District heating potential economic asse
 
 ## Authors And Reviewers
 
-This page was written by Mostafa Fallahnejad ([e-think Energy Research](https://www.e-think.ac.at/mostafa-fallahnejad/))
-
+This page was written by Mostafa Fallahnejad ([e-think Energy Research](https://www.e-think.ac.at/mostafa-fallahnejad/)).
+This page is reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 **[Go To Top](#top)**
 
 ## License
