@@ -55,6 +55,7 @@ There are two main categories of layers:
 ![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_layers.png)
 
 ***Figure Calculation layers***
+
 <a name="fig-calc-tools"></a>
 
 ![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_calculation_layer.png)
