@@ -185,7 +185,7 @@ This page is reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 **[Go To Top](#top)**
 
 ## License
-Copyright © 2024-2025: Mostafa Fallahnejad
+Copyright © 2025: Mostafa Fallahnejad
 
 Creative Commons Attribution 4.0 International License
 
