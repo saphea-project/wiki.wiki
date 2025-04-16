@@ -423,7 +423,9 @@ The current version of the SAPHEA GEOPHIRES CM does not retrieve data based on t
 Please note that CMs will be deactivated and displayed in red if no region is selected.
 
 ***Figure CM - SAPHEA GEOPHIRES: Selection of the working region (LAU2)***
+
 <a name="fig-cm_geophires_lau_2"></a> 
+
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_lau_2.png">
 
 ### Step 2: Enter the input parameters
@@ -432,7 +434,9 @@ After selecting the region, users should click on the "Calculation Modules" tab 
 The inputs are organized into several levels, ranging from the most basic to the most advanced. The first level of input parameters is referred to as "INPUTS," which consists of the fundamental input parameters. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Inputs](#table-inputs).
 
 ***Figure CM - SAPHEA GEOPHIRES: Selection of the input parameters***
+
 <a name="fig-cm_geophires_input"></a> 
+
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_input.png">
 
 ### Step 3: Enter the basic input parameters
@@ -440,7 +444,9 @@ The inputs are organized into several levels, ranging from the most basic to the
 After scrolling down in the inputs section, users will find the "Basic Inputs" category. This section includes a combination of expert-level parameters, such as productivity and injectivity indexes, as well as operational parameters like end-use efficiency and lifetime. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Basic Inputs](#table-basic-inputs).
 
 ***Figure CM - SAPHEA GEOPHIRES: Selection of the basic input parameters***
+
 <a name="fig-cm_geophires_basic_input"></a> 
+
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_basic_input.png">
 
 ### Step 4: Enter the advanced input parameters
@@ -448,25 +454,32 @@ After scrolling down in the inputs section, users will find the "Basic Inputs" c
 After further scrolling down in the inputs section, the user will find the "ADVANCED INPUTS: (LEVEL 1)" category. This section includes primarily cost adjustment factors. These parameters allow users to scale specific cost components — such as drilling, surface plant installation, or operation and maintenance — based on their own estimates or real-world cost data. By adjusting these factors, users can align the model's default cost function with their own cost structure, improving the accuracy and relevance of the results. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Advanced Inputs](#table-advanced-inputs).
 
 ***Figure CM - SAPHEA GEOPHIRES: Selection of the advanced input parameters***
+
 <a name="fig-cm_geophires_advanced_input"></a> 
+
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_advanced_input.png">
 
 ### Step 5: Run the CM and retrieve the results
 Users can start the calculation by scrolling down to the bottom of the inputs section and clicking on the "RUN CM" button. The calculation should take only a few seconds. Then, a results tab will appear on the right-hand side of the screen. In this tab, the main indicators are displayed to offer a quick overview of the simulation results. The full list of indicators alongside their units and descriptions are available in [Table: Platform Indicators](#table-outputs).
 
 ***Figure CM - SAPHEA GEOPHIRES: Indicators displayed on the platform***
+
 <a name="fig-cm_geophires_indicators"></a> 
+
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_indicators.png">
 
 The users also have the option to export results. The buttons to export results are located at the bottom of the results section.
 There are two methods available for exporting the results:
+
 1. Exporting indicators
    - By clicking the "EXPORT INDICATORS" button, users can export a CSV file consisting of the indicators displayed in the results section.
 2. Exporting detailed results
    - By clicking the "EXPORT EXTRA FILES" button, users can download a ZIP file that contains four output files: two in XLSX format and two in TXT format. Both the XLSX and TXT files contain the same data. The TXT files are convenient for displaying results in a single tab, while the XLSX files are organized into multiple tabs, making it easy to copy and paste data for further analysis.
 
 ***Figure CM - SAPHEA GEOPHIRES: Exporting results***
+
 <a name="fig-cm_geophires_export_indicators"></a> 
+
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_export_indicators.png">
 
 ## Repository of the calculation module
