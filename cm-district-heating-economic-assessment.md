@@ -89,7 +89,7 @@ Potential DH areas – Delivered as a shapefile containing calculated indicators
 
 This section provides a brief overview of the methodology used in the calculation module. For a detailed explanation, including the mathematical formulations, please refer to the open-access [journal article](https://doi.org/10.1016/j.apenergy.2023.122154) that describes the full methodology.
 
-The goal of the module is to identify regions where district heating (DH) systems can be implemented without exceeding a user-defined average heat distribution cost (in EUR/MWh). The process is outlined in the [figure below](#fig-dh-id-procedure).
+The goal of the module is to identify regions where district heating (DH) systems can be implemented without exceeding a user-defined average heat distribution cost (in EUR/MWh). The process is outlined in [Figure - Overview of the DH area identification procedure](#fig-dh-id-procedure).
 
 The methodology proceeds as follows:
 
@@ -115,7 +115,7 @@ The **GitHub repository of this Calculation Module** can be accessed from [here]
 
 ## Sample Run
 
-To run the calculation module, select the city of **Offenbach am Main** in Germany. Use the navigation bar to quickly zoom into the city (see [the figure below](#fig-select-region)). Use the boundary selection at the LAU2 level.
+To run the calculation module, select the city of **Offenbach am Main** in Germany. Use the navigation bar to quickly zoom into the city (see [Figure - Select the working region](#fig-select-region)). Use the boundary selection at the LAU2 level.
 
 ***Figure - Select the working region***
 
@@ -143,7 +143,7 @@ Existing trench length. Accurate value is required if annual <br>additional tren
 Use country-specific construction cost values? If not, provide <br>them separately under the   BASIC INPUTS. | - | Yes
 
 
-Run the calculation module and wait until the calculation is over. Below you find the list of the indicators and identified DH areas. See [figure below](#fig-results) for the visualization of results in the SAPHEA Tool.
+Run the calculation module and wait until the calculation is over. Below you find the list of the indicators and identified DH areas. See [Figure - The results of the CM run](#fig-results) for the visualization of results in the SAPHEA Tool.
 
 **indicator** | **value** | **unit**
 -- | -- | --
