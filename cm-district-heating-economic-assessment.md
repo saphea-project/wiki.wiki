@@ -124,7 +124,7 @@ To run the calculation module, select the city of **Offenbach am Main** in Germa
 Go the to calculation module tab and select the CM "district heating potential economic assessment with temperature levels". Below you find the list of the input parameters that you can enter. As input layers, we use the default layers. However, it is possible to use your own layers from the user account if you have such layers. Furthermore, it is possible to use CM "Scale heat and cool density maps" or CM "Demand projection" to calculate future heat demand densities. 
 
 
-Parameter | Unit | Value
+**Parameter** | **Unit** | **Value**
 -- | -- | --
 Country - Construction cost constant and coefficient | - | DE: (349, 4273)
 First year of investment | - | 2025
@@ -141,9 +141,9 @@ Existing trench length. Accurate value is required if annual additional trench l
 Use country-specific construction cost values? If not, provide them separately under the   BASIC INPUTS. | - | Yes
 
 
-Run the calculation module and wait until the calculation is over. Below you find the list of the indicators and identified DH areas. See [figure below](#fig-results) for the results.
+Run the calculation module and wait until the calculation is over. Below you find the list of the indicators and identified DH areas. See [figure below](#fig-results) for the visualization of results in the SAPHEA Tool.
 
-indicator | value | unit
+**indicator** | **value** | **unit**
 -- | -- | --
 Country | DE | DE
 Total demand in selected region in the   first year of investment | 982.41 | GWh
