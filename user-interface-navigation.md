@@ -60,6 +60,7 @@ The interface is organised into three main sections:
 ***Figure - User interface and layout of the toolbars***
 
 <a name="fig-interface-layout"></a>
+
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/saphea_layout_annotated.png">
 
 
@@ -83,6 +84,7 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 ***Figure Left side panel***
 
 <a name="fig-left-panel"></a>
+
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/saphea_left_panel.png">
 
 
