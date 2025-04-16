@@ -24,46 +24,239 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 
 <a id="table-inputs"></a>
 
-| **Input Name**                      | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                             |
-|------------------------------------|----------|-------------|--------:|--------:|------------------------------------------------------------------------------|
-| Reservoir Depth                    | km       | 3           |   1.5   |    5.0  | Depth of the reservoir.                                                     |
-| Gradient                           | degC/km  | 30          |   0.0   |  500.0  | Temperature gradient with depth in the hydrothermal reservoir.              |
-| Number of Production Wells         |          | 1           |   1.0   |   20.0  | Number of (identical) production wells.                                     |
-| Number of Injection Wells          |          | 1           |   1.0   |   20.0  | Number of (identical) injection wells.                                      |
-| Production Flow Rate per Well      | kg/s     | 50          |   1.0   |  500.0  | Geofluid flow rate per production well.                                     |
-| Injection Temperature              | degC     | 40          |   0.0   |  200.0  | Constant geofluid injection temperature at injection wellhead.              |
+<table>
+  <thead>
+    <tr>
+      <th><strong>Input Name</strong></th>
+      <th><strong>Unit</strong></th>
+      <th><strong>Default Value</strong></th>
+      <th><strong>Min Value</strong></th>
+      <th><strong>Max Value</strong></th>
+      <th><strong>Description</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Reservoir Depth</td>
+      <td>km</td>
+      <td>3</td>
+      <td>1.5</td>
+      <td>5.0</td>
+      <td>Depth of the reservoir.</td>
+    </tr>
+    <tr>
+      <td>Gradient</td>
+      <td>degC/km</td>
+      <td>30</td>
+      <td>0.0</td>
+      <td>500.0</td>
+      <td>Temperature gradient with depth in the hydrothermal reservoir.</td>
+    </tr>
+    <tr>
+      <td>Number of Production Wells</td>
+      <td></td>
+      <td>1</td>
+      <td>1.0</td>
+      <td>20.0</td>
+      <td>Number of (identical) production wells.</td>
+    </tr>
+    <tr>
+      <td>Number of Injection Wells</td>
+      <td></td>
+      <td>1</td>
+      <td>1.0</td>
+      <td>20.0</td>
+      <td>Number of (identical) injection wells.</td>
+    </tr>
+    <tr>
+      <td>Production Flow Rate per Well</td>
+      <td>kg/s</td>
+      <td>50</td>
+      <td>1.0</td>
+      <td>500.0</td>
+      <td>Geofluid flow rate per production well.</td>
+    </tr>
+    <tr>
+      <td>Injection Temperature</td>
+      <td>degC</td>
+      <td>40</td>
+      <td>0.0</td>
+      <td>200.0</td>
+      <td>Constant geofluid injection temperature at injection wellhead.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 
 ### Basic Inputs
 
 <a id="table-basic-inputs"></a>
 
-| **Input Name**              | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                                 |
-|----------------------------|----------|-------------|--------:|--------:|----------------------------------------------------------------------------------|
-| Productivity Index         | kg/s/bar | 10          |   0.0   |   10.0  | Ratio of production well flow rate over inflow pressure drop.                   |
-| Injectivity Index          | kg/s/bar | 10          |   0.01  | 1000.0  | Ratio of injection well flow rate over outflow pressure drop.                   |
-| Surface Temperature        | degC     | 10          | -50.0   |   50.0  | Surface temperature used for calculating bottom-hole temperature.               |
-| End-Use Efficiency Factor  |          | 0.9         |   0.1   |    1.0  | Constant thermal efficiency of the direct-use application.                      |
-| Utilization Factor         |          | 0.6         |   0.1   |    1.0  | Ratio of the time the plant is running in normal production in a year.          |
-| Plant Lifetime             | years    | 30          |   1.0   |  100.0  | Lifetime of the geothermal plant.                                               |
-| EUR to USD Exchange Rate   |          | 1.09        |   0.1   |   10.0  | Conversion rate from EUR to USD.                                                |
-| Discount Rate              |          | 0.04        |   0.0   |    1.0  | Discount rate used for LCOH calculation.                                        |
+<table>
+  <thead>
+    <tr>
+      <th><strong>Input Name</strong></th>
+      <th><strong>Unit</strong></th>
+      <th><strong>Default Value</strong></th>
+      <th><strong>Min Value</strong></th>
+      <th><strong>Max Value</strong></th>
+      <th><strong>Description</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Productivity Index</td>
+      <td>kg/s/bar</td>
+      <td>10</td>
+      <td>0.0</td>
+      <td>10.0</td>
+      <td>Ratio of production well flow rate over inflow pressure drop.</td>
+    </tr>
+    <tr>
+      <td>Injectivity Index</td>
+      <td>kg/s/bar</td>
+      <td>10</td>
+      <td>0.01</td>
+      <td>1000.0</td>
+      <td>Ratio of injection well flow rate over outflow pressure drop.</td>
+    </tr>
+    <tr>
+      <td>Surface Temperature</td>
+      <td>degC</td>
+      <td>10</td>
+      <td>-50.0</td>
+      <td>50.0</td>
+      <td>Surface temperature used for calculating bottom-hole temperature.</td>
+    </tr>
+    <tr>
+      <td>End-Use Efficiency Factor</td>
+      <td></td>
+      <td>0.9</td>
+      <td>0.1</td>
+      <td>1.0</td>
+      <td>Constant thermal efficiency of the direct-use application.</td>
+    </tr>
+    <tr>
+      <td>Utilization Factor</td>
+      <td></td>
+      <td>0.6</td>
+      <td>0.1</td>
+      <td>1.0</td>
+      <td>Ratio of the time the plant is running in normal production in a year.</td>
+    </tr>
+    <tr>
+      <td>Plant Lifetime</td>
+      <td>years</td>
+      <td>30</td>
+      <td>1.0</td>
+      <td>100.0</td>
+      <td>Lifetime of the geothermal plant.</td>
+    </tr>
+    <tr>
+      <td>EUR to USD Exchange Rate</td>
+      <td></td>
+      <td>1.09</td>
+      <td>0.1</td>
+      <td>10.0</td>
+      <td>Conversion rate from EUR to USD.</td>
+    </tr>
+    <tr>
+      <td>Discount Rate</td>
+      <td></td>
+      <td>0.04</td>
+      <td>0.0</td>
+      <td>1.0</td>
+      <td>Discount rate used for LCOH calculation.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 
 ### Advanced Inputs
 
 <a id="table-advanced-inputs"></a>
 
-| **Input Name**                               | **Unit** | **Default Value** | **Min Value** | **Max Value** | **Description**                                                               |
-|---------------------------------------------|----------|-------------|--------:|--------:|--------------------------------------------------------------------------------|
-| Reservoir Stimulation CapEx Factor          |          | 1           |   0.0   |   10.0  | Multiplier for reservoir stimulation capital cost correlation.                |
-| Surface Plant CapEx Factor                  |          | 1           |   0.0   |   10.0  | Multiplier for surface plant capital cost correlation.                        |
-| Field Gathering System CapEx Factor         |          | 1           |   0.0   |   10.0  | Multiplier for field gathering system capital cost correlation.               |
-| Exploration CapEx Factor                    |          | 1           |   0.0   |   10.0  | Multiplier for exploration capital cost correlation.                          |
-| Wellfield O&M Cost Adjustment Factor        |          | 1           |   0.0   |   10.0  | Multiplier for wellfield operation & maintenance cost correlation.            |
-| Surface Plant O&M Cost Adjustment Factor    |          | 1           |   0.0   |   10.0  | Multiplier for surface plant operation & maintenance cost correlation.        |
-| Water Cost Adjustment Factor                |          | 1           |   0.0   |   10.0  | Multiplier for make-up water cost correlation.                                |
-| Electricity Rate                            | EUR/kWh  | 0.1         |   0.01  |   10.0  | Price of electricity to calculate pumping costs.                              |
+<table>
+  <thead>
+    <tr>
+      <th><strong>Input Name</strong></th>
+      <th><strong>Unit</strong></th>
+      <th><strong>Default Value</strong></th>
+      <th><strong>Min Value</strong></th>
+      <th><strong>Max Value</strong></th>
+      <th><strong>Description</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Reservoir Stimulation CapEx Factor</td>
+      <td></td>
+      <td>1</td>
+      <td>0.0</td>
+      <td>10.0</td>
+      <td>Multiplier for reservoir stimulation capital cost correlation.</td>
+    </tr>
+    <tr>
+      <td>Surface Plant CapEx Factor</td>
+      <td></td>
+      <td>1</td>
+      <td>0.0</td>
+      <td>10.0</td>
+      <td>Multiplier for surface plant capital cost correlation.</td>
+    </tr>
+    <tr>
+      <td>Field Gathering System CapEx Factor</td>
+      <td></td>
+      <td>1</td>
+      <td>0.0</td>
+      <td>10.0</td>
+      <td>Multiplier for field gathering system capital cost correlation.</td>
+    </tr>
+    <tr>
+      <td>Exploration CapEx Factor</td>
+      <td></td>
+      <td>1</td>
+      <td>0.0</td>
+      <td>10.0</td>
+      <td>Multiplier for exploration capital cost correlation.</td>
+    </tr>
+    <tr>
+      <td>Wellfield O&M Cost Adjustment Factor</td>
+      <td></td>
+      <td>1</td>
+      <td>0.0</td>
+      <td>10.0</td>
+      <td>Multiplier for wellfield operation &amp; maintenance cost correlation.</td>
+    </tr>
+    <tr>
+      <td>Surface Plant O&M Cost Adjustment Factor</td>
+      <td></td>
+      <td>1</td>
+      <td>0.0</td>
+      <td>10.0</td>
+      <td>Multiplier for surface plant operation &amp; maintenance cost correlation.</td>
+    </tr>
+    <tr>
+      <td>Water Cost Adjustment Factor</td>
+      <td></td>
+      <td>1</td>
+      <td>0.0</td>
+      <td>10.0</td>
+      <td>Multiplier for make-up water cost correlation.</td>
+    </tr>
+    <tr>
+      <td>Electricity Rate</td>
+      <td>EUR/kWh</td>
+      <td>0.1</td>
+      <td>0.01</td>
+      <td>10.0</td>
+      <td>Price of electricity to calculate pumping costs.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **[Go To Top](#top)**
 
@@ -75,29 +268,123 @@ Within the SAPHEA platform, key performance indicators (KPIs) are presented to o
 
 <a id="table-outputs"></a>
 
-| **Indicator**                             | **Unit**    | **Description**                                                                 |
-|-------------------------------------------|-------------|---------------------------------------------------------------------------------|
-| LCOH                                      | EUR/MWh_th | Levelized Cost of Heat, representing the average cost per megawatt-hour of thermal energy produced over the system's lifetime. |
-| Drilling and Completion Costs             | MEUR        | Total capital expenditure associated with drilling and completing all production and injection wells. |
-| Drilling and Completion Costs per Well    | MEUR        | Average cost for drilling and completing a single well, providing insight into individual well investments. |
-| Stimulation Costs                         | MEUR        | Costs related to enhancing the permeability of the reservoir, typically through hydraulic stimulation techniques. |
-| Surface Power Plant Costs                 | MEUR        | Capital costs for constructing the surface facilities required for energy conversion and distribution. |
-| Field Gathering System Costs              | MEUR        | Expenses associated with the network of pipelines and equipment that transport geothermal fluids between wells and the surface plant. |
-| Total Surface Equipment Costs             | MEUR        | Aggregate costs encompassing all surface installations, including the power plant and gathering systems. |
-| Exploration Costs                         | MEUR        | Investments made in geological surveys, drilling exploratory wells, and other activities to assess the geothermal resource. |
-| Total Capital Costs                       | MEUR        | The sum of all upfront investments required to develop the geothermal project, combining drilling, stimulation, surface equipment, and exploration costs. |
-| Wellfield O&M Costs                       | MEUR/yr     | Annual operation and maintenance expenses for the wellfield, including routine inspections, repairs, and monitoring. |
-| Surface Plant O&M Costs                   | MEUR/yr     | Yearly costs for operating and maintaining the surface power plant facilities. |
-| Make-Up Water O&M Costs                   | MEUR/yr     | Operational costs associated with sourcing and managing additional water required to compensate for losses in the system. |
-| Average Annual Pumping Costs              | MEUR/yr     | Yearly expenses for the energy consumed by pumps to circulate geothermal fluids through the system. |
-| Total Operating and Maintenance Costs     | MEUR/yr     | Combined annual O&M costs, providing a comprehensive view of the recurring expenses of the geothermal operation. |
-| Bottom-Hole Temperature                   | °C          | The temperature at the bottom of the production wells, indicating the quality of the thermal resource. |
-| Average Production Well Temperature Drop  | °C          | The average decrease in temperature of the geothermal fluid as it travels from the reservoir to the surface, affecting energy conversion efficiency. |
-| Average Pumping Power                     | MW_e        | Mean electrical power required to operate the pumps, reflecting the energy input needed for fluid circulation. |
-| Plant Outlet Pressure                     | kPa         | The pressure of the geothermal fluid as it exits the surface plant, relevant for system design and safety considerations. |
-| Production Wellhead Pressure              | kPa         | Pressure measured at the top of the production wells, important for monitoring well performance. |
-| Average Injection Well Pump Pressure Drop | kPa         | Average pressure loss encountered by the fluid as it is injected back into the reservoir, influencing pump sizing and energy requirements. |
-| Average Production Well Pump Pressure Drop| kPa         | Average pressure decrease experienced by the fluid as it is lifted from the reservoir to the surface, affecting pump performance and energy consumption. |
+<table>
+  <thead>
+    <tr>
+      <th><strong>Indicator</strong></th>
+      <th><strong>Unit</strong></th>
+      <th><strong>Description</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LCOH</td>
+      <td>EUR/MWh_th</td>
+      <td>Levelized Cost of Heat, representing the average cost per megawatt-hour of thermal energy produced over the system's lifetime.</td>
+    </tr>
+    <tr>
+      <td>Drilling and Completion Costs</td>
+      <td>MEUR</td>
+      <td>Total capital expenditure associated with drilling and completing all production and injection wells.</td>
+    </tr>
+    <tr>
+      <td>Drilling and Completion Costs per Well</td>
+      <td>MEUR</td>
+      <td>Average cost for drilling and completing a single well, providing insight into individual well investments.</td>
+    </tr>
+    <tr>
+      <td>Stimulation Costs</td>
+      <td>MEUR</td>
+      <td>Costs related to enhancing the permeability of the reservoir, typically through hydraulic stimulation techniques.</td>
+    </tr>
+    <tr>
+      <td>Surface Power Plant Costs</td>
+      <td>MEUR</td>
+      <td>Capital costs for constructing the surface facilities required for energy conversion and distribution.</td>
+    </tr>
+    <tr>
+      <td>Field Gathering System Costs</td>
+      <td>MEUR</td>
+      <td>Expenses associated with the network of pipelines and equipment that transport geothermal fluids between wells and the surface plant.</td>
+    </tr>
+    <tr>
+      <td>Total Surface Equipment Costs</td>
+      <td>MEUR</td>
+      <td>Aggregate costs encompassing all surface installations, including the power plant and gathering systems.</td>
+    </tr>
+    <tr>
+      <td>Exploration Costs</td>
+      <td>MEUR</td>
+      <td>Investments made in geological surveys, drilling exploratory wells, and other activities to assess the geothermal resource.</td>
+    </tr>
+    <tr>
+      <td>Total Capital Costs</td>
+      <td>MEUR</td>
+      <td>The sum of all upfront investments required to develop the geothermal project, combining drilling, stimulation, surface equipment, and exploration costs.</td>
+    </tr>
+    <tr>
+      <td>Wellfield O&M Costs</td>
+      <td>MEUR/yr</td>
+      <td>Annual operation and maintenance expenses for the wellfield, including routine inspections, repairs, and monitoring.</td>
+    </tr>
+    <tr>
+      <td>Surface Plant O&M Costs</td>
+      <td>MEUR/yr</td>
+      <td>Yearly costs for operating and maintaining the surface power plant facilities.</td>
+    </tr>
+    <tr>
+      <td>Make-Up Water O&M Costs</td>
+      <td>MEUR/yr</td>
+      <td>Operational costs associated with sourcing and managing additional water required to compensate for losses in the system.</td>
+    </tr>
+    <tr>
+      <td>Average Annual Pumping Costs</td>
+      <td>MEUR/yr</td>
+      <td>Yearly expenses for the energy consumed by pumps to circulate geothermal fluids through the system.</td>
+    </tr>
+    <tr>
+      <td>Total Operating and Maintenance Costs</td>
+      <td>MEUR/yr</td>
+      <td>Combined annual O&M costs, providing a comprehensive view of the recurring expenses of the geothermal operation.</td>
+    </tr>
+    <tr>
+      <td>Bottom-Hole Temperature</td>
+      <td>°C</td>
+      <td>The temperature at the bottom of the production wells, indicating the quality of the thermal resource.</td>
+    </tr>
+    <tr>
+      <td>Average Production Well Temperature Drop</td>
+      <td>°C</td>
+      <td>The average decrease in temperature of the geothermal fluid as it travels from the reservoir to the surface, affecting energy conversion efficiency.</td>
+    </tr>
+    <tr>
+      <td>Average Pumping Power</td>
+      <td>MW_e</td>
+      <td>Mean electrical power required to operate the pumps, reflecting the energy input needed for fluid circulation.</td>
+    </tr>
+    <tr>
+      <td>Plant Outlet Pressure</td>
+      <td>kPa</td>
+      <td>The pressure of the geothermal fluid as it exits the surface plant, relevant for system design and safety considerations.</td>
+    </tr>
+    <tr>
+      <td>Production Wellhead Pressure</td>
+      <td>kPa</td>
+      <td>Pressure measured at the top of the production wells, important for monitoring well performance.</td>
+    </tr>
+    <tr>
+      <td>Average Injection Well Pump Pressure Drop</td>
+      <td>kPa</td>
+      <td>Average pressure loss encountered by the fluid as it is injected back into the reservoir, influencing pump sizing and energy requirements.</td>
+    </tr>
+    <tr>
+      <td>Average Production Well Pump Pressure Drop</td>
+      <td>kPa</td>
+      <td>Average pressure decrease experienced by the fluid as it is lifted from the reservoir to the surface, affecting pump performance and energy consumption.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **[Go To Top](#top)**
 
