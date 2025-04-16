@@ -52,9 +52,7 @@ The tool accepts either:
     - Units: MWh/ha (annual heat demand density)
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 Parameter | Unit | Description
 -- | -- | --
 Minimum heat demand in each hectare | MWh/ha/year | Threshold for heat demand per cell to be considered for DH area
@@ -65,9 +63,6 @@ Heat density map | – | Raster layer containing heat demand values
 • Coordinate Reference System (CRS) | – | EPSG:3035
 • Units | – | MWh/ha
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 ## Output
 
 Upon running the module, users receive both visual and numerical results detailing DH suitability within the selected region.
