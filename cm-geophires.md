@@ -2,25 +2,26 @@
 title: "CM: SAPHEA Geophires"
 ---
 
-The SAPHEA GEOPHIRES calculation module (CM) is a component of the SAPHEA decision support toolbox, designed to facilitate the planning and implementation of geothermal district heating and cooling (geoHC) networks across Europe. It integrates the GEOPHIRES (GEOthermal energy for Production of Heat and electricity Economically Simulated) techno-economic simulation tool into the SAPHEA platform, enabling comprehensive assessments of geothermal energy projects.
+## Introduction 
+
+The SAPHEA GEOPHIRES Calculation Module (CM) is an integral part of the SAPHEA decision support toolbox, developed to support the planning and evaluation of geothermal district heating and cooling (geoHC) networks across Europe. It incorporates the GEOPHIRES (GEOthermal energy for Production of Heat and electricity Economically Simulated) techno-economic simulation model into the SAPHEA platform, enabling comprehensive assessments of geothermal energy systems.
+
+Originally developed as a standalone simulation tool, GEOPHIRES estimates key project parameters such as capital and operational costs, energy production, and the levelized cost of energy (LCOE). Within the SAPHEA toolbox, it has been enhanced and tailored to:
+
+- Simulate the **direct use of hydro-geothermal** resources for district heating applications
+- Seamlessly integrate with the Hotmaps platform, allowing users to populate input parameters via a user-friendly interface
+- Generate results in various formats—indicators, diagrams, and GIS layers—to support informed decision-making
+- Enable scenario analysis, allowing users to modify input parameters and explore alternative geoHC development strategies
+
+This module is designed to make geothermal project assessment more accessible, transparent, and adaptable to different regional contexts.
 
 **[Go To Top](#top)**
 
-## Overview
+## Input
 
-GEOPHIRES is a simulation tool that models geothermal systems, estimating parameters such as capital and operational costs, energy production, and levelized cost of energy. Within the SAPHEA toolbox, GEOPHIRES has been adapted to:​
+This section describes the input parameters and layers of the CM. 
 
-[//]: # (- Integrate with the Hotmaps platform, allowing users to select geographic areas and automatically populate input parameters based on spatial data.​)
-- Simulate the **direct use of hydro-geothermal** for District heating.
-- Integrate with the Hotmaps platform, allowing users to populate input parameters easily through a user interface.​
-- Provide outputs in various formats, including indicators, diagrams, and GIS layers, to support decision-making processes.​
-- Facilitate scenario analyses by enabling users to adjust parameters and assess different development options for geoHC networks.
-
-**[Go To Top](#top)**
-
-## Inputs of the CM
-
-### Inputs
+### Input parameters
 
 <a id="table-inputs"></a>
 
@@ -260,7 +261,7 @@ GEOPHIRES is a simulation tool that models geothermal systems, estimating parame
 
 **[Go To Top](#top)**
 
-## Outputs of the CM
+## Output
 Upon completion of a simulation, the SAPHEA GEOPHIRES module generates a comprehensive set of outputs that provide insights into the technical and economic performance of the geothermal system. These outputs are accessible through the SAPHEA platform and are also available for download in various formats.
 
 ### Platform Indicators
