@@ -130,15 +130,15 @@ Country - Construction cost constant and coefficient | - | DE: (349, 4273)
 First year of investment | - | 2025
 Last year of investment | - | 2045
 Current DH market share in DH areas | % | 30
-Expected DH market share in DH areas at the end of the investment period | % | 60
-Min. heat demand to be supplied to DH areas by DH system at the end of the investment period | GWh | 3
-Min. heat demand in each hectare of DH areas at the target year. Change if it's absolutely necessary. | MWh | 20
-DH grid cost ceiling - Avg. DH grid cost in a DH area may not exceed this value | - | 45
+Expected DH market share in DH areas at the end of the invest<br>ment period | % | 60
+Min. heat demand to be supplied to DH areas by DH system at <br>the end of the investment period | GWh | 3
+Min. heat demand in each hectare of DH areas at the target year. <br>Change if it's absolutely necessary. | MWh | 20
+DH grid cost ceiling - Avg. DH grid cost in a DH area may not <br>exceed this value | - | 45
 Depreciation time | years | 30
 Discount rate | % | 4
 Max. allowed   trench length constructed additionally per year | km | 100000000
-Existing trench length. Accurate value is required if annual additional trench length should be limited. | km | 100000000
-Use country-specific construction cost values? If not, provide them separately under the   BASIC INPUTS. | - | Yes
+Existing trench length. Accurate value is required if annual <br>additional trench length should be limited. | km | 100000000
+Use country-specific construction cost values? If not, provide <br>them separately under the   BASIC INPUTS. | - | Yes
 
 
 Run the calculation module and wait until the calculation is over. Below you find the list of the indicators and identified DH areas. See [figure below](#fig-results) for the visualization of results in the SAPHEA Tool.
