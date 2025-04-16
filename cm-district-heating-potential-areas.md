@@ -2,6 +2,27 @@
 title: "CM: District Heating Potential Areas: User-Defined Thresholds"
 ---
 
+This calculation module is designed to identify areas suitable for district heating (DH) based on user-specified heat demand thresholds. It offers a flexible and data-driven approach to estimating DH potential within a selected region.
+
+The module operates by applying two key threshold values:
+
+- Minimum heat demand per hectare, and
+- Minimum total heat demand within a DH area.
+
+Only the zones meeting both conditions are identified as potential DH areas. These zones are then analysed to calculate the total heat demand they contain, which is presented as the DH potential.
+
+Accurate assessment of DH feasibility requires more than just identifying areas with high heat demand density. For instance, a high average density might result from a small number of large consumers, while low density could mask pockets of viable demand. This module addresses such challenges by balancing localized demand levels with overall area characteristics.
+
+Heat demand data is sourced from a GIS input layer. Users can choose to work with the default Hotmaps heat density map—provided in raster format at a resolution of 1 hectare (MWh/ha) with CRS ETRS89 / LAEA Europe – EPSG 3035—or upload their own custom data layers.
+
+The tool outputs:
+
+- A GIS layer highlighting potential DH areas,
+- Three numerical indicators, and
+- Two visual diagrams.
+
+These results are accessible in the RESULTS section of the toolbox, where users can interact with the map to explore DH potential at different spatial scales.
+
 ## In A Glance
 This calculation module calculates district heating potential within the selected region using 2 threshold values: 1) Minimum heat demand in each hectare, 2) Minimum heat demand in a DH area. Areas within the selected region, which fulfill these conditions are returned as DH areas. Furthermore, the heat demand in these regions are return in form of indicators as DH potential.
 
@@ -105,7 +126,7 @@ Mostafa Fallahnejad, in citiwatts-Wiki, CM-District-heating-potential-areas: use
 
 ## Authors And Reviewers
 This page was written by Mostafa Fallahnejad ([e-think](https://www.e-think.ac.at/mostafa-fallahnejad)).
-
+This page is reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
 ## License
 Copyright © 2024-2025: Mostafa Fallahnejad
