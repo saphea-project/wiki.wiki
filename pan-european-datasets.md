@@ -33,10 +33,7 @@ The SAPHEA project has evaluated and refined a selection of pan-European geospat
 * **Land Use**: Maps of protected sites and mining areas from the European Environment Agency and PANGAEA.
 * **Thermodynamic Data**: Heat flow density and subsurface temperature information published on Zenodo.
 
-Pan-European available and accessible dataset table: 
-
-
-***Figure Available Pan-European datasets catalogue***
+*** Available Pan-European datasets catalogue:***
 
 <a name="Available Pan-European datasets catalogue"></a> 
 
