@@ -1,18 +1,11 @@
 ---
-title: "Pan‐European dataset accessible for Geothermal Energy planning"
+title: "Pan‐European dataset for Geothermal Energy planning"
 ---
 
 ## Overview
 
 Geothermal energy presents a sustainable solution for heating and cooling (H&C) across Europe. To facilitate its integration, comprehensive and harmonised geoscientific datasets are essential. The SAPHEA project has been reviewing, gathering and disseminating such datasets, aiming to support stakeholders in strategic planning and investment decisions.
 
-**Please just replace the link and figure titles**
-
-***Figure ADD_NAME***
-
-<a name="fig-ADD_NAME"></a> 
-
-<img src="ADD LINK HERE">
 
 **[Go To Top](#top)**
 
@@ -41,6 +34,13 @@ The SAPHEA project has evaluated and refined a selection of pan-European geospat
 * **Thermodynamic Data**: Heat flow density and subsurface temperature information published on Zenodo.
 
 Pan-European available and accessible dataset table: 
+
+
+***Figure ADD_NAME***
+
+<a name="Available Pan-European datasets catalogue"></a> 
+
+<img src="C:\Users\brijac\Documents\SAPHEA\Deliverable 2.3\dataset_table.png">
 
 ## Contributions from Previous Projects 
 
