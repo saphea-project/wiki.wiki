@@ -460,7 +460,7 @@ After further scrolling down in the inputs section, the user will find the "ADVA
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/fig-cm_geophires_advanced_input.png">
 
 ### Step 5: Run the CM and retrieve the results
-Users can start the calculation by scrolling down to the bottom of the inputs section and clicking on the "RUN CM" button. The calculation should take only a few seconds. Then, a results tab will appear on the right-hand side of the screen. In this tab, the main indicators are displayed to offer a quick overview of the simulation results. The full list of indicators alongside their units and descriptions are available in [Table: Platform Indicators](#table-outputs).
+Users can start the calculation by scrolling down to the bottom of the inputs section and clicking on the "RUN CM" button. The calculation should take only a few seconds. Then, a results tab will appear on the right-hand side of the screen. In this tab, the main indicators are displayed to offer a quick overview of the simulation results. The full list of indicators, alongside their units and descriptions, is available in [Table: Platform Indicators](#table-outputs).
 
 ***Figure CM - SAPHEA GEOPHIRES: Indicators displayed on the platform***
 
