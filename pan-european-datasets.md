@@ -36,11 +36,11 @@ The SAPHEA project has evaluated and refined a selection of pan-European geospat
 Pan-European available and accessible dataset table: 
 
 
-***Figure ADD_NAME***
+***Figure Available Pan-European datasets catalogue***
 
 <a name="Available Pan-European datasets catalogue"></a> 
 
-<img src="C:\Users\brijac\Documents\SAPHEA\Deliverable 2.3\dataset_table.png">
+<img src="">
 
 ## Contributions from Previous Projects 
 
