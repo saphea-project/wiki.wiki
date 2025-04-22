@@ -4,7 +4,7 @@ title: "Gamebook"
 
 ## Introduction
 
-Write your content here
+The gamebook was designed as a tool to make an interactive guide to the tools produced by SAPHEA. The player will be thrown into an adventure in which they can choose to be either the mayor of a city or the CEO of an energy company. 
 
 **[Go To Top](#top)**
 
