@@ -18,7 +18,8 @@ The book is peppered with a glossary. There is no need to consult all the expert
 
 ## How To Cite
 
-Write your content here
+Marta Fatiga, in SAPHEA-Wiki, Gamebook
+Alessandro Sciullo, in SAPHEA-Wiki, Gamebook
 
 **[Go To Top](#top)**
 
