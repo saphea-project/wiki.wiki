@@ -52,9 +52,9 @@ The GeoDH (Geothermal District Heating) project, concluded in 2014, aimed to pro
 
 **Atlas of Geothermal Resources in Europe**
 
-The Atlas, funded by the European Commission, offers detailed maps and assessments of geothermal potential across Europe. SAPHEA has digitized and published two pan-European datasets from the Atlas, available on Zenodo:​
+The Atlas, funded by the European Commission, offers detailed maps and assessments of geothermal potential across Europe. SAPHEA has digitised and published two pan-European datasets from the Atlas, available on Zenodo:​
 
-* Temperature isolines at 1000 meters and 2000 meters depth.
+* Temperature isolines at 1000 meters and 2000 meters depth - [Publication link.](https://doi.org/10.5281/zenodo.13799306)
 
 ## Access and Further Information
 
