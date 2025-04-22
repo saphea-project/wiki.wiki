@@ -37,7 +37,7 @@ The SAPHEA project has evaluated and refined a selection of pan-European geospat
 
 <a name="Available Pan-European datasets catalogue"></a> 
 
-<img src="https://github.com/brijac/figures/blob/main/dataset_table.png">
+<img src="https://github.com/user-attachments/assets/dataset_table.png">
 
 ## Contributions from Previous Projects 
 
