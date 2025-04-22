@@ -10,7 +10,9 @@ The gamebook was designed as a tool to make an interactive guide to the tools pr
 
 ## Sections
 
-Write your content here
+The story will be similar for both paths, involving an introduction to the context of a city council or company board, followed by advice from various experts. Specifically, you will interact with experts in business, financial, societal and environmental, political, and technical (related to geothermal).
+
+The book is peppered with a glossary. There is no need to consult all the experts to finish the game, although it is recommended.
 
 **[Go To Top](#top)**
 
