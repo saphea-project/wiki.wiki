@@ -45,7 +45,7 @@ The SAPHEA project has evaluated and refined a selection of pan-European geospat
 
 The GeoDH (Geothermal District Heating) project, concluded in 2014, aimed to promote geothermal district heating systems in Europe. SAPHEA has collected and published nine pan-European datasets from GeoDH, now publicly accessible on Zenodo. These include:​
 
-* Locations of cities using geothermal and/or conventional district heating.
+* Locations of cities using geothermal and/or conventional district heating. ([Publication link]( https://doi.org/10.5281/zenodo.14044090))
 * Geological areas of interest for geothermal district heating.
 * Heat flow density contours.
 * Temperature distribution at depth.
