@@ -39,7 +39,7 @@ The dataset table can be downloaded [here.](https://doi.org/10.5281/zenodo.15262
 
 <a name="Available Pan-European datasets catalogue"></a>
 
-![image](https://github.com/saphea-project/wiki/blob/main/assets/dataset_table.png)
+![image](https://github.com/saphea-project/wiki/raw/main/assets/dataset_table.png)
 
 ## Contributions from Previous Projects 
 
