@@ -35,7 +35,7 @@ The SAPHEA project has evaluated and refined a selection of pan-European geospat
 
 The dataset table can be downloaded [here.](https://doi.org/10.5281/zenodo.15262168)
 
-***Figure Available Pan-European datasets catalogue:***
+***Table Available Pan-European datasets catalogue:***
 
 <div style="font-size: 12px; overflow-x: auto;">
   <table>
