@@ -44,9 +44,9 @@ The dataset table can be downloaded [here.](https://doi.org/10.5281/zenodo.15262
         <th>Classification</th>
         <th>Content</th>
         <th>Database</th>
-        <th style="width: 300px;">Description</th>
+        <th style="width: 400px;">Description</th>
         <th>Data license type</th>
-        <th style="width: 250px;">Geothermal scenario usage</th>
+        <th style="width: 350px;">Geothermal scenario usage</th>
         <th>Depth of usage</th>
         <th>Type of assessment</th>
       </tr>
