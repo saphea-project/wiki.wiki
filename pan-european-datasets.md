@@ -63,6 +63,7 @@ The dataset table can be downloaded [here.](https://doi.org/10.5281/zenodo.15262
 | Thermodynamic    | Temperature isolines at depth       | [Zenodo](https://zenodo.org/)                                                                          | Pan-European dataset of subsurface temperature isolines at 1000 m and 2000 m depth                                                       | CC BY 4.0              | Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal                                                                                              | Middle deep to very deep | Qualitative and Quantitative |
 | Thermodynamic    | Temperature distribution at depth   | [Zenodo](https://zenodo.org/)                                                                          | Temperature distribution at depth in Europe, specifically areas with temperatures exceeding 50°C at 1000m depth and 90°C at 2000m depth | CC BY 4.0              | Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal                                                                                              | Deep to very deep        | Qualitative and Quantitative |
 
+</div>
 
 **[Go To Top](#top)**
 
