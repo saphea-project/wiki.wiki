@@ -37,42 +37,43 @@ The dataset table can be downloaded [here.](https://doi.org/10.5281/zenodo.15262
 
 ***Figure Available Pan-European datasets catalogue:***
 
-<div style="font-size: 8px; overflow-x: auto;">
-<table>
-<thead>
-<tr>
-<th>Classification</th>
-<th>Content</th>
-<th>Database</th>
-<th>Description</th>
-<th>Data license type</th>
-<th>Geothermal scenario usage</th>
-<th>Depth of usage</th>
-<th>Type of assesment</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>Geodesy</td><td>Elevation</td><td><a href="https://earthdata.nasa.gov/">NASA Earthdata</a></td><td>Topographic data (30-m resolution digital elevation models)</td><td>CC BY 4.0</td><td>Borehole heat exchanger</td><td>Middle deep</td><td>Quantitative</td></tr>
-<tr><td>GeoHazards</td><td>Landslide risk</td><td><a href="https://esdac.jrc.ec.europa.eu/">ESDAC</a></td><td>European Landslide Susceptibility Map version 2 (ELSUS v2)</td><td>Unknown</td><td>Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>GeoHazards</td><td>Earthquake risk</td><td><a href="https://www.efehr.org/en/home/">EFEHR</a></td><td>Web platform of the European Facilities for Earthquake Hazard and Risk (EFEHR)</td><td>CC BY 4.0</td><td>Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Geology</td><td>Depth of aquifer</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td>Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td>Groundwater open loop system</td><td>Shallow</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Geology</td><td>Aquifer types</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td>Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td>Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Geology</td><td>Groundwater storage</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td>Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td>Groundwater open loop system<br>HT-ATES</td><td>Shallow to deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Geology</td><td>Hot sedimentary aquifer and neogene basins location</td><td><a href="https://zenodo.org/">Zenodo</a></td><td>Location data of  hot sedimentary aquifers and Neogene basins in EU</td><td>CC BY 4.0</td><td>Hydro-geothermal<br>HT-ATES + deep geothermal</td><td>Middle deep to deep</td><td>Qualitative</td></tr>
-<tr><td>Groundwater</td><td>Thickness of saturated layer</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td>Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td>Groundwater open loop system</td><td>Shallow</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Groundwater</td><td>Transmissivity</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td>Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td>Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Groundwater</td><td>Surface water</td><td><a href="https://global-surface-water.appspot.com/">GSWE</a></td><td>Global Surface Water map</td><td>Copernicus Regulation</td><td>Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>HydroGeology</td><td>Aquifer location</td><td><a href="https://www.bgr.bund.de/EN/Themen/Wasser/Projekte/laufend/IHME1500/ihme1500_en.html">BGR/IHME</a></td><td>International Hydrogeological Map of Europe, scale 1:1 500 000 (IHME1500)</td><td>Unknown</td><td>Groundwater open loop system</td><td>Shallow</td><td>Qualitative</td></tr>
-<tr><td>HydroGeology</td><td>Permeability and porosity</td><td><a href="https://dataverse.scholarsportal.info/dataset.xhtml?persistentId=doi:10.5683/SP2/7T4E9G">GLHYMPS 2.0</a></td><td>Shallow and deep permeability and porosity values for various types of consolidated and unconsolidated sediments</td><td>CC BY 4.0</td><td>Groundwater open loop system<br>Borehole Heat Exchanger<br>Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Shallow to very deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Land Use</td><td>European protected sites</td><td><a href="https://www.eea.europa.eu/">European Environment Agency</a></td><td>Maps of protected sites in Europe: Natura 2000, Emerald sites and Nationally designated areas (CDDA)</td><td>CC BY 4.0</td><td>Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Land Use</td><td>Mining sites</td><td><a href="https://www.pangaea.de/">PANGAEA</a></td><td>Polygons covering the extents of active mining sites worldwide</td><td>CC BY 4.0</td><td>Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Thermodynamic</td><td>Heat flow density</td><td><a href="https://zenodo.org/">Zenodo</a></td><td>Areas in Europe where the Heat Flow Density is greater than 90 mW/m²</td><td>CC BY 4.0</td><td>Borehole Heat Exchanger<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Middle deep to very deep</td><td>Qualitative</td></tr>
-<tr><td>Thermodynamic</td><td>Subsurface temperature</td><td><a href="https://eage.org/">EAGE</a></td><td>3D temperature model of the European crust and sedimentary basins</td><td>Unknown</td><td>Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Middle deep to very deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Thermodynamic</td><td>Temperature isolines at depth</td><td><a href="https://zenodo.org/">Zenodo</a></td><td>Pan-European dataset of subsurface temperature isolines at 1000 m and 2000 m depth</td><td>CC BY 4.0</td><td>Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Middle deep to very deep</td><td>Qualitative and Quantitative</td></tr>
-<tr><td>Thermodynamic</td><td>Temperature distribution at depth</td><td><a href="https://zenodo.org/">Zenodo</a></td><td>Temperature distribution at depth in Europe, specifically areas with temperatures exceeding 50°C at 1000m depth and 90°C at 2000m depth</td><td>CC BY 4.0</td><td>Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Deep to very deep</td><td>Qualitative and Quantitative</td></tr>
-</tbody>
-</table>
+<div style="font-size: 12px; overflow-x: auto;">
+  <table>
+    <thead>
+      <tr>
+        <th>Classification</th>
+        <th>Content</th>
+        <th>Database</th>
+        <th style="width: 300px;">Description</th>
+        <th>Data license type</th>
+        <th style="width: 250px;">Geothermal scenario usage</th>
+        <th>Depth of usage</th>
+        <th>Type of assessment</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Geodesy</td><td>Elevation</td><td><a href="https://earthdata.nasa.gov/">NASA Earthdata</a></td><td style="width: 300px;">Topographic data (30-m resolution digital elevation models)</td><td>CC BY 4.0</td><td style="width: 250px;">Borehole heat exchanger</td><td>Middle deep</td><td>Quantitative</td></tr>
+      <tr><td>GeoHazards</td><td>Landslide risk</td><td><a href="https://esdac.jrc.ec.europa.eu/">ESDAC</a></td><td style="width: 300px;">European Landslide Susceptibility Map version 2 (ELSUS v2)</td><td>Unknown</td><td style="width: 250px;">Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>GeoHazards</td><td>Earthquake risk</td><td><a href="https://www.efehr.org/en/home/">EFEHR</a></td><td style="width: 300px;">Web platform of the European Facilities for Earthquake Hazard and Risk (EFEHR)</td><td>CC BY 4.0</td><td style="width: 250px;">Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Geology</td><td>Depth of aquifer</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td style="width: 300px;">Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td style="width: 250px;">Groundwater open loop system</td><td>Shallow</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Geology</td><td>Aquifer types</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td style="width: 300px;">Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td style="width: 250px;">Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Geology</td><td>Groundwater storage</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td style="width: 300px;">Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td style="width: 250px;">Groundwater open loop system<br>HT-ATES</td><td>Shallow to deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Geology</td><td>Hot sedimentary aquifer and neogene basins location</td><td><a href="https://zenodo.org/">Zenodo</a></td><td style="width: 300px;">Location data of  hot sedimentary aquifers and Neogene basins in EU</td><td>CC BY 4.0</td><td style="width: 250px;">Hydro-geothermal<br>HT-ATES + deep geothermal</td><td>Middle deep to deep</td><td>Qualitative</td></tr>
+      <tr><td>Groundwater</td><td>Thickness of saturated layer</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td style="width: 300px;">Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td style="width: 250px;">Groundwater open loop system</td><td>Shallow</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Groundwater</td><td>Transmissivity</td><td><a href="https://egdi.geology.cz/">EGDI</a></td><td style="width: 300px;">Link to EGDI map-viewer provides pan-European data on groundwater resources</td><td>CC BY 4.0</td><td style="width: 250px;">Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Groundwater</td><td>Surface water</td><td><a href="https://global-surface-water.appspot.com/">GSWE</a></td><td style="width: 300px;">Global Surface Water map</td><td>Copernicus Regulation</td><td style="width: 250px;">Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>HydroGeology</td><td>Aquifer location</td><td><a href="https://www.bgr.bund.de/EN/Themen/Wasser/Projekte/laufend/IHME1500/ihme1500_en.html">BGR/IHME</a></td><td style="width: 300px;">International Hydrogeological Map of Europe, scale 1:1 500 000 (IHME1500)</td><td>Unknown</td><td style="width: 250px;">Groundwater open loop system</td><td>Shallow</td><td>Qualitative</td></tr>
+      <tr><td>HydroGeology</td><td>Permeability and porosity</td><td><a href="https://dataverse.scholarsportal.info/dataset.xhtml?persistentId=doi:10.5683/SP2/7T4E9G">GLHYMPS 2.0</a></td><td style="width: 300px;">Shallow and deep permeability and porosity values for various types of consolidated and unconsolidated sediments</td><td>CC BY 4.0</td><td style="width: 250px;">Groundwater open loop system<br>Borehole Heat Exchanger<br>Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Shallow to very deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Land Use</td><td>European protected sites</td><td><a href="https://www.eea.europa.eu/">European Environment Agency</a></td><td style="width: 300px;">Maps of protected sites in Europe: Natura 2000, Emerald sites and Nationally designated areas (CDDA)</td><td>CC BY 4.0</td><td style="width: 250px;">Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Land Use</td><td>Mining sites</td><td><a href="https://www.pangaea.de/">PANGAEA</a></td><td style="width: 300px;">Polygons covering the extents of active mining sites worldwide</td><td>CC BY 4.0</td><td style="width: 250px;">Groundwater open loop system<br>Borehole heat exchanger</td><td>Shallow to middle deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Thermodynamic</td><td>Heat flow density</td><td><a href="https://zenodo.org/">Zenodo</a></td><td style="width: 300px;">Areas in Europe where the Heat Flow Density is greater than 90 mW/m²</td><td>CC BY 4.0</td><td style="width: 250px;">Borehole Heat Exchanger<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Middle deep to very deep</td><td>Qualitative</td></tr>
+      <tr><td>Thermodynamic</td><td>Subsurface temperature</td><td><a href="https://eage.org/">EAGE</a></td><td style="width: 300px;">3D temperature model of the European crust and sedimentary basins</td><td>Unknown</td><td style="width: 250px;">Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Middle deep to very deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Thermodynamic</td><td>Temperature isolines at depth</td><td><a href="https://zenodo.org/">Zenodo</a></td><td style="width: 300px;">Pan-European dataset of subsurface temperature isolines at 1000 m and 2000 m depth</td><td>CC BY 4.0</td><td style="width: 250px;">Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Middle deep to very deep</td><td>Qualitative and Quantitative</td></tr>
+      <tr><td>Thermodynamic</td><td>Temperature distribution at depth</td><td><a href="https://zenodo.org/">Zenodo</a></td><td style="width: 300px;">Temperature distribution at depth in Europe, specifically areas with temperatures exceeding 50°C at 1000m depth and 90°C at 2000m depth</td><td>CC BY 4.0</td><td style="width: 250px;">Hydro-geothermal<br>HT-ATES + deep geothermal<br>Petro-geothermal</td><td>Deep to very deep</td><td>Qualitative and Quantitative</td></tr>
+    </tbody>
+  </table>
 </div>
+
 
 
 **[Go To Top](#top)**
