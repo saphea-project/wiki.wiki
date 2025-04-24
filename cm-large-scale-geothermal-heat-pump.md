@@ -9,6 +9,8 @@ Write your content here
 **[Go To Top](#top)**
 ## Start the calculation module 
 
+**Launch the tool in your browser**: [Click here](https://rawcdn.githack.com/saphea-project/wiki/425bc16b684a42e8d923cec4d1182a78489fedf5/assets/Saphea_LSGEOHP-tool.html)
+
 ## Sections
 
 Write your content here
