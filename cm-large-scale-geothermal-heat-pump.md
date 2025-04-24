@@ -11,6 +11,10 @@ Write your content here
 
 **Launch the tool in your browser**: [Click here](https://rawcdn.githack.com/saphea-project/wiki/425bc16b684a42e8d923cec4d1182a78489fedf5/assets/Saphea_LSGEOHP-tool.html)
 
+
+<strong>Launch the tool in your browser</strong>: 
+<a href="https://rawcdn.githack.com/saphea-project/wiki/425bc16b684a42e8d923cec4d1182a78489fedf5/assets/Saphea_LSGEOHP-tool.html" target="_blank">Click here</a>
+
 ## Sections
 
 Write your content here
