@@ -186,41 +186,41 @@ Users can use these outputs for detailed plots, custom analysis, and integration
 The module is implemented as a linear program and can be used on the one hand as a pure dispatch model and on the other hand for investment planning to cover a load profile.
 The objective function aims to minimise the difference between heat generation costs and electricity production revenues.
 
-### Equation fragments of the linear program:
+**Equation fragments of the linear program:**
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/lp_fragment.png">
 
-#### The total costs <code>c<sub>total</sub></code> yield from the sum of:
+**The total costs <code>c<sub>total</sub></code> yield from the sum of**:
  
-##### investment costs <code>IC</code> (installed capacities multiplied by the annuities of the specific investment costs) 
+**investment costs <code>IC</code> (installed capacities multiplied by the annuities of the specific investment costs)** 
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/ic.png">
 
-##### captial costs <code>CC</code> :
+**capital costs <code>CC</code>:**
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/cc.png">
 
-##### the variable costs <code>OPEX</code> :
+**the variable costs <code>OPEX</code>:**
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/opex.png">
-    
-##### ramp costs of CHP and waste incineration plants (rough Estimation) :
+
+**ramp costs of CHP and waste incineration plants (rough Estimation):**
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/ramp.png">
 
-##### assumed costs for the peak electrical load in the winter time (rough Estimation):
+**assumed costs for the peak electrical load in the wintertime (rough estimation):**
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/peak.png">
 
-#### The total revenues <code>rev<sub>total</sub></code> yield from::
+**The total revenues <code>rev<sub>total</sub></code> yield from:**
 
-##### the sale of electricity (for example from CHP plants and waste incineration plants).:
+**the sale of electricity (for example, from CHP plants and waste incineration plants).**:
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/rev.png">
 
 [**`To Top`**](#table-of-contents)
 
-#### Legend
+**Legend**
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/legend.png">
 
