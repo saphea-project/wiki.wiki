@@ -39,6 +39,9 @@ The LSGEOHP tool can be used in two ways: Either by using it directly on the SAP
 Below, you see how to access the CM within the SAPHEA decision support tool by selecting "Calculation modules" and then "CM-LSGEOHP" and the landing page of the stand-alone calculation tool. 
 ![LSGEOHP_Tool_landing_page](https://github.com/user-attachments/assets/f35e966e-d66e-48f9-bfc5-92af4db0345f)
 
+The following steps are explained using the stand-alone calculation tool for better clarity. Once the desired calculation module is selected, the necessary input fields appear. 
+![Example supply input](https://github.com/user-attachments/assets/cc37b21d-8768-40d6-ab91-2a0807444f88)
+
 ## Sections
 
 Write your content here
