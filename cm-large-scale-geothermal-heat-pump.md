@@ -42,7 +42,7 @@ Below, you see how to access the CM within the SAPHEA decision support tool by s
 The following steps are explained using the stand-alone calculation tool for better clarity. Once the desired calculation module is selected, the necessary input fields appear. 
 ![Example supply input](https://github.com/user-attachments/assets/cc37b21d-8768-40d6-ab91-2a0807444f88)
 
-## Sections
+## Explanation of the input and output parameter
 
 Write your content here
 
