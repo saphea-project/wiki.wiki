@@ -55,8 +55,8 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 * Background information regarding high-temperature heat pumps: [Arpagaus et al. (2018): High temperature heat pumps: Market overview, state of the art, research status, refrigerants, and application potentials](https://doi.org/10.1016/j.energy.2018.03.166) 
 * Background information regarding performance and cost functions of large-scale compression heat pumps: [Jesper et al. (2021): Large-scale heat pumps: Uptake and performance modelling of market-available devices](https://doi.org/10.1016/j.energy.2018.03.166) 
 * Background information regarding large-scale compression heat pumps to maximize the capacity of geothermal projects: [Jeßberger et al. (2024): Maximising the potential of deep geothermal energy: Thermal output increase by large-scale heat pumps](https://doi.org/10.1016/j.applthermaleng.2024.124240) 
-* Background information regarding large-scale compression heat pumps to utilize medium-deep geothermal sources with insufficient temperatures:[Jeßberger et al. (2025): Medium-deep geothermal resources in the Molasse Basin: A geological, techno-economic, and ecological study of large-scale heat pump integration](https://doi.org/10.1016/j.renene.2025.123147) 
-* Background information regarding absorption heat pumps in the context of geothermal applications:[Irrgang et al. (2023): Absorptionstechnologien im
+* Background information regarding large-scale compression heat pumps to utilize medium-deep geothermal sources with insufficient temperatures: [Jeßberger et al. (2025): Medium-deep geothermal resources in the Molasse Basin: A geological, techno-economic, and ecological study of large-scale heat pump integration](https://doi.org/10.1016/j.renene.2025.123147) 
+* Background information regarding absorption heat pumps in the context of geothermal applications: [Irrgang et al. (2023): Absorptionstechnologien im
  Überblick (in German)](https://www.researchgate.net/publication/376650564_Kalteerzeugung_aus_Tiefengeothermie_-_Absorptionstechnologien_im_Uberblick) 
 
 ## Acknowledgement
