@@ -46,10 +46,127 @@ Once all necessary data are filled in with plausible values (otherwise red warni
 ![Results_section_example](https://github.com/user-attachments/assets/597432af-e68f-47c7-89c5-affe9a54abab)
 
 ## Explanation of the input and output parameters
+<a id="table-template"></a>
+**Direct use calculation module**: 
+<table>
+  <thead>
+    <tr>
+      <th><strong>Input Name</strong></th>
+      <th><strong>Unit</strong></th>
+      <th><strong>Description</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Input 1</td>
+      <td>Unit</td>
+      <td>Short description of Input 1.</td>
+    </tr>
+    <tr>
+      <td>Input 2</td>
+      <td>Unit</td>
+      <td>Short description of Input 2.</td>
+    </tr>
+    <tr>
+      <td>Input 3</td>
+      <td>Unit</td>
+      <td>Short description of Input 3.</td>
+    </tr>
+    <tr>
+      <td>Input 4</td>
+      <td>Unit</td>
+      <td>Short description of Input 4.</td>
+    </tr>
+    <tr>
+      <td>Input 5</td>
+      <td>Unit</td>
+      <td>Short description of Input 5.</td>
+    </tr>
+  </tbody>
+</table>
 
-Write your content here
+**Capacity increase calculation module**: 
 
-**[Go To Top](#top)**
+<table>
+  <thead>
+    <tr>
+      <th><strong>Input Name</strong></th>
+      <th><strong>Unit</strong></th>
+      <th><strong>Description</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Input 1</td>
+      <td>Unit</td>
+      <td>Short description of Input 1.</td>
+    </tr>
+    <tr>
+      <td>Input 2</td>
+      <td>Unit</td>
+      <td>Short description of Input 2.</td>
+    </tr>
+    <tr>
+      <td>Input 3</td>
+      <td>Unit</td>
+      <td>Short description of Input 3.</td>
+    </tr>
+    <tr>
+      <td>Input 4</td>
+      <td>Unit</td>
+      <td>Short description of Input 4.</td>
+    </tr>
+    <tr>
+      <td>Input 5</td>
+      <td>Unit</td>
+      <td>Short description of Input 5.</td>
+    </tr>
+    <tr>
+      <td>Input 6</td>
+      <td>Unit</td>
+      <td>Short description of Input 6.</td>
+    </tr>
+  </tbody>
+</table>
+
+**Temperature Increase calculation module**: 
+<table>
+  <thead>
+    <tr>
+      <th><strong>Input Name</strong></th>
+      <th><strong>Unit</strong></th>
+      <th><strong>Description</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Input 1</td>
+      <td>Unit</td>
+      <td>Short description of Input 1.</td>
+    </tr>
+    <tr>
+      <td>Input 2</td>
+      <td>Unit</td>
+      <td>Short description of Input 2.</td>
+    </tr>
+    <tr>
+      <td>Input 3</td>
+      <td>Unit</td>
+      <td>Short description of Input 3.</td>
+    </tr>
+    <tr>
+      <td>Input 4</td>
+      <td>Unit</td>
+      <td>Short description of Input 4.</td>
+    </tr>
+    <tr>
+      <td>Input 5</td>
+      <td>Unit</td>
+      <td>Short description of Input 5.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## How To Cite
 
