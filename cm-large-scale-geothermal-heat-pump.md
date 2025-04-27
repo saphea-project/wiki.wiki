@@ -15,11 +15,14 @@ The performance of a compression heat pump is characterised by the coefficient o
 ![Working_principle_heat_pump](https://github.com/user-attachments/assets/ef2ff2ef-0445-47d0-bca5-23d84b492239)
 ![COP_Heat_pump](https://github.com/user-attachments/assets/f5cfe954-d238-4d87-97df-d13b92f55e2f)
 
-_*Next to compression heat pumps, also absorption heat pumps and absorption heat transformers are a promising technological concept. Those absorption systems use heat to drive the system, resulting in a significantly lower power demand. Nevertheless, due to the industry's strong focus on compression heat pumps, this section only addresses those systems. _
+_*Next to compression heat pumps, also absorption heat pumps and absorption heat transformers are a promising technological concept. Those absorption systems use heat to drive the system, resulting in a significantly lower power demand. Nevertheless, due to the industry's strong focus on compression heat pumps, this section only addresses those systems._
 
 ## Large-scale heat pumps in the context of geothermal projects 
 
 Write your content here
+
+![Geothermal scenarios](https://github.com/user-attachments/assets/975d4141-5617-4757-b8d1-55f7adc46cfd)
+
 
 ## Start the calculation module 
 The LSGEOHP tool can be used in two ways: Either by using it directly on the SAPHEA page (similar to Geophires, etc.) or as a stand-alone HTML file, which can be directly executed in your browser. 
