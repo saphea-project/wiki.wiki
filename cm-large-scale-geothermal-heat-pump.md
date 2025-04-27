@@ -39,10 +39,13 @@ The LSGEOHP tool can be used in two ways: Either by using it directly on the SAP
 Below, you see how to access the CM within the SAPHEA decision support tool by selecting "Calculation modules" and then "CM-LSGEOHP" and the landing page of the stand-alone calculation tool. 
 ![LSGEOHP_Tool_landing_page](https://github.com/user-attachments/assets/f35e966e-d66e-48f9-bfc5-92af4db0345f)
 
-The following steps are explained using the stand-alone calculation tool for better clarity. Once the desired calculation module is selected, the necessary input fields appear. 
+For better clarity, the following steps are explained using the stand-alone calculation tool. Once the desired calculation module is selected, the necessary input fields appear. 
 ![Example supply input](https://github.com/user-attachments/assets/cc37b21d-8768-40d6-ab91-2a0807444f88)
 
-## Explanation of the input and output parameter
+Once all necessary data are filled in with plausible values (otherwise red warnings will appear), the calculation button get's enabled and the user can start the calculation. The results will be displayed in a short section at the end of the page, summarizing the key results, such as heat output from the large-scale heat pump, its COP or the necessary investment costs. 
+![Results_section_example](https://github.com/user-attachments/assets/597432af-e68f-47c7-89c5-affe9a54abab)
+
+## Explanation of the input and output parameters
 
 Write your content here
 
