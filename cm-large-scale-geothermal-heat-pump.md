@@ -133,6 +133,8 @@ Once all necessary data are filled in with plausible values (otherwise red warni
 </table>
 
 **Temperature Increase calculation module**: 
+<a id="table-temperature-increase"></a>
+
 <table>
   <thead>
     <tr>
@@ -143,29 +145,29 @@ Once all necessary data are filled in with plausible values (otherwise red warni
   </thead>
   <tbody>
     <tr>
-      <td>Input 1</td>
-      <td>Unit</td>
-      <td>Short description of Input 1.</td>
+      <td>Geothermal brine mass flow rate</td>
+      <td>kg/s</td>
+      <td>Mass flow rate of the geothermal brine.</td>
     </tr>
     <tr>
-      <td>Input 2</td>
-      <td>Unit</td>
-      <td>Short description of Input 2.</td>
+      <td>Geothermal production temperature</td>
+      <td>°C</td>
+      <td>Temperature of the geothermal fluid at the production wellhead.</td>
     </tr>
     <tr>
-      <td>Input 3</td>
-      <td>Unit</td>
-      <td>Short description of Input 3.</td>
+      <td>Geothermal injection temperature</td>
+      <td>°C</td>
+      <td>Temperature of the geothermal fluid when reinjected into the reservoir after heat extraction.</td>
     </tr>
     <tr>
-      <td>Input 4</td>
-      <td>Unit</td>
-      <td>Short description of Input 4.</td>
+      <td>DHN supply temperature</td>
+      <td>°C</td>
+      <td>Required supply temperature for the district heating network.</td>
     </tr>
     <tr>
-      <td>Input 5</td>
-      <td>Unit</td>
-      <td>Short description of Input 5.</td>
+      <td>DHN return temperature</td>
+      <td>°C</td>
+      <td>Return temperature of the district heating network. Mainly determined by the DHN's customer structure.</td>
     </tr>
   </tbody>
 </table>
