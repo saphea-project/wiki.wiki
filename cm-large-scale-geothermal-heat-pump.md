@@ -42,10 +42,10 @@ Write your content here
 
 ## How To Cite
 
-Ludwig Irrgang, Christopher Schifflechner, Ali Kök, in SAPHEA-Wiki, CM Large-scale geothermal heat pump.
+Ludwig Irrgang, Amedeo Ceruti, Christopher Schifflechner, Ali Kök in SAPHEA-Wiki, CM Large-scale geothermal heat pump.
 
 ## Authors And Reviewers
-This page is written by Ludwig Irrgang and Christopher Schifflechner [Technical University of Munich](https://www.epe.ed.tum.de/es/startseite/).
+This page is written by Ludwig Irrgang, Amedeo Ceruti and Christopher Schifflechner [Technical University of Munich](https://www.epe.ed.tum.de/es/startseite/).
 
 This page is reviewed by Ali Kök [EEG-TU Wien](https://eeg.tuwien.ac.at/).
 
@@ -71,6 +71,6 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
 ## Acknowledgement
 
-We would like to convey our deepest appreciation to the HORIZON Europe Actions [SAPHEA Project](https://www.saphea.eu/) (Grant Agreement number 101075510), which co-funded the present investigation.
+We want to convey our deepest appreciation to the HORIZON Europe Actions [SAPHEA Project](https://www.saphea.eu/) (Grant Agreement number 101075510), which co-funded the present investigation.
 
 **[Go To Top](#top)**
