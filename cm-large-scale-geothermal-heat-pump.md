@@ -19,8 +19,16 @@ _*Next to compression heat pumps, also absorption heat pumps and absorption heat
 
 ## Large-scale heat pumps in the context of geothermal projects 
 
-Write your content here
+#Direct use without heat pump
 
+In the first scenario, the geothermal brine is produced at a sufficiently high temperature (around 110 °C) to directly supply the district heating network (DHN) at the required temperature (e.g., 105 °C). After transferring heat to the DHN, the cooled brine is reinjected into the reservoir. This setup is highly efficient and straightforward, as it does not require any additional boosting technologies. However, it is only feasible when the geothermal source consistently delivers high production temperatures.
+
+#Capacity increase with the heat pump
+
+In the second scenario, the geothermal production temperature remains high, but a high-temperature heat pump (HTHP) is added to increase the total heat extraction from the geothermal source. After direct heat transfer to the DHN, the cooled brine, which still contains usable thermal energy, is further cooled by the heat pump. The heat pump upgrades this remaining lower-temperature heat, thus increasing the overall capacity of the system without needing to drill additional wells or increase flow rates.
+
+#Utilization of low production temperatures with the heat pump
+In the third scenario, the geothermal production temperature is too low (e.g., 85–90 °C) to directly supply the DHN at the required temperature. Therefore, a high-temperature heat pump is essential to upgrade the geothermal heat to DHN supply conditions. The heat pump extracts energy from the moderately warm geothermal brine and boosts it to meet the DHN supply temperature requirements. Without the heat pump, the geothermal resource would not be usable for the DHN in this case.
 ![Geothermal scenarios](https://github.com/user-attachments/assets/975d4141-5617-4757-b8d1-55f7adc46cfd)
 
 
