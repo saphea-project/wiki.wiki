@@ -45,7 +45,9 @@ For better clarity, the following steps are explained using the stand-alone calc
 Once all necessary data are filled in with plausible values (otherwise red warnings will appear), the calculation button get's enabled and the user can start the calculation. The results will be displayed in a short section at the end of the page, summarizing the key results, such as heat output from the large-scale heat pump, its COP or the necessary investment costs. 
 ![Results_section_example](https://github.com/user-attachments/assets/597432af-e68f-47c7-89c5-affe9a54abab)
 
-## Explanation of the input and output parameters
+## Explanation of the input parameters
+**Direct-use calculation module**: 
+
 <a id="table-direct-use"></a>
 
 <table>
@@ -86,6 +88,7 @@ Once all necessary data are filled in with plausible values (otherwise red warni
 </table>
 
 **Capacity increase calculation module**: 
+<a id="table-capacity-increase"></a>
 
 <table>
   <thead>
@@ -97,34 +100,34 @@ Once all necessary data are filled in with plausible values (otherwise red warni
   </thead>
   <tbody>
     <tr>
-      <td>Input 1</td>
-      <td>Unit</td>
-      <td>Short description of Input 1.</td>
+      <td>Geothermal brine mass flow rate</td>
+      <td>kg/s</td>
+      <td>Mass flow rate of the geothermal brine.</td>
     </tr>
     <tr>
-      <td>Input 2</td>
-      <td>Unit</td>
-      <td>Short description of Input 2.</td>
+      <td>Geothermal production temperature</td>
+      <td>°C</td>
+      <td>Temperature of the geothermal fluid at the production wellhead.</td>
     </tr>
     <tr>
-      <td>Input 3</td>
-      <td>Unit</td>
-      <td>Short description of Input 3.</td>
+      <td>Geothermal injection temperature without a heat pump (optional)</td>
+      <td>°C</td>
+      <td>Temperature of the geothermal fluid when reinjected into the reservoir without installing a heat pump. Used to estimate additional heat extraction potential.</td>
     </tr>
     <tr>
-      <td>Input 4</td>
-      <td>Unit</td>
-      <td>Short description of Input 4.</td>
+      <td>Minimal feasible geothermal injection temperature</td>
+      <td>°C</td>
+      <td>Lowest achievable injection temperature considering operational or reservoir constraints.</td>
     </tr>
     <tr>
-      <td>Input 5</td>
-      <td>Unit</td>
-      <td>Short description of Input 5.</td>
+      <td>DHN supply temperature</td>
+      <td>°C</td>
+      <td>Required supply temperature for the district heating network.</td>
     </tr>
     <tr>
-      <td>Input 6</td>
-      <td>Unit</td>
-      <td>Short description of Input 6.</td>
+      <td>DHN return temperature</td>
+      <td>°C</td>
+      <td>Return temperature of the district heating network. Mainly determined by the DHN's customer structure.</td>
     </tr>
   </tbody>
 </table>
