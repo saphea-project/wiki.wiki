@@ -39,9 +39,8 @@ This page is written by Ludwig Irrgang and Christopher Schifflechner [Technical 
 
 This page is reviewed by Ali Kök [EEG-TU Wien](https://eeg.tuwien.ac.at/).
 
+In case of any questions, please reach out to Ludwig Irrgang: ludwig.irrgang(at)tum.de 
 ## License
-
-Copyright © 2025: Ardak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
@@ -51,8 +50,6 @@ SPDX-License-Identifier: CC-BY-4.0
 
 License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
-**[Go To Top](#top)**
-
 ## References and further literature
 * Background information on various scenarios regarding the integration of geothermal energy into district heating networks: [Zosseder et al. (2024): SAPHEA Scenario Catalogue](https://www.cee.ed.tum.de/fileadmin/w00cbe/hydro/Pictures/pic_projects/SAPHEA/SAPHEA_Scenario_Catalogue.pdf)
 * Background information regarding high-temperature heat pumps: [Arpagaus et al. (2018): High temperature heat pumps: Market overview, state of the art, research status, refrigerants, and application potentials](https://doi.org/10.1016/j.energy.2018.03.166) 
@@ -60,7 +57,7 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 * Background information regarding large-scale compression heat pumps to maximize the capacity of geothermal projects: [Jeßberger et al. (2024): Maximising the potential of deep geothermal energy: Thermal output increase by large-scale heat pumps](https://doi.org/10.1016/j.applthermaleng.2024.124240) 
 * Background information regarding large-scale compression heat pumps to utilize medium-deep geothermal sources with insufficient temperatures:[Jeßberger et al. (2025): Medium-deep geothermal resources in the Molasse Basin: A geological, techno-economic, and ecological study of large-scale heat pump integration](https://doi.org/10.1016/j.renene.2025.123147) 
 * Background information regarding absorption heat pumps in the context of geothermal applications:[Irrgang et al. (2023): Absorptionstechnologien im
-* Überblick (in German)](https://www.researchgate.net/publication/376650564_Kalteerzeugung_aus_Tiefengeothermie_-_Absorptionstechnologien_im_Uberblick) 
+ Überblick (in German)](https://www.researchgate.net/publication/376650564_Kalteerzeugung_aus_Tiefengeothermie_-_Absorptionstechnologien_im_Uberblick) 
 
 ## Acknowledgement
 
