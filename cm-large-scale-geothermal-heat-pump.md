@@ -8,10 +8,11 @@ The integration of large-scale heat pumps in geothermal projects has gained incr
 The CM-LSGEOHP calculation module is designed as an early-stage evaluation tool to estimate the expected thermal output, coefficient of performance (COP), and investment costs of large-scale geothermal heat pumps. The results provide a first rough guidance and must be critically assessed, as they are based on simplified assumptions and are not intended to replace detailed project-specific analyses.
 
 ## Working principle of heat pumps
+Heat pumps transfer heat from a low-temperature source to a higher-temperature sink by using external energy, normally electricity. The basic components of a compression heat pump* include an evaporator, compressor, condenser, and expansion valve, as shown in the process flow diagram. In the evaporator, heat is absorbed from the geothermal brine, causing the refrigerant to evaporate. The vapor is then compressed, which increases both temperature and pressure. In the condenser, the heat is transferred to the heat sink, for example, a district heating network (DHN), before the refrigerant is expanded and the cycle repeats. The simplified T-s diagram illustrates the thermodynamic processes of evaporation, compression, condensation, and expansion. The Sankey diagram further highlights the energy flows, demonstrating that only a relatively small amount of electrical energy is needed to transfer a much larger amount of thermal energy.
 
 ![Working_principle_heat_pump](https://github.com/user-attachments/assets/ef2ff2ef-0445-47d0-bca5-23d84b492239)
 
-
+* Next to compression heat pumps, also absorption heat pumps and absorption heat transformers are a promising technological concept. Those absorption systems use heat to drive the system, resulting in a significantly lower power demand. Nevertheless, due to the industry's strong focus on compression heat pumps, this section only addresses those systems. 
 ## Large-scale heat pumps in the context of geothermal projects 
 
 Write your content here
