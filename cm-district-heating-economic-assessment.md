@@ -121,7 +121,7 @@ To run the calculation module, select the city of **Offenbach am Main** in Germa
 
 <a name="fig-select-region"></a>
 
-![image](https://github.com/user-attachments/assets/4f991c10-4499-4cc9-8a04-01289a9d543a)
+![image](https://github.com/saphea-project/wiki/raw/main/assets/saphea_cm_dh_econ_assessment_offenbach.png)
 
 Go the to calculation module tab and select the CM "district heating potential economic assessment with temperature levels". Below you find the list of the input parameters that you can enter. As input layers, we use the default layers. However, it is possible to use your own layers from the user account if you have such layers. Furthermore, it is possible to use CM "Scale heat and cool density maps" or CM "Demand projection" to calculate future heat demand densities. 
 
@@ -166,7 +166,7 @@ Total number of coherent areas | 1 |  
 
 <a name="fig-results"></a>
 
-![image](https://github.com/user-attachments/assets/f754c0da-be54-4712-8229-81a1beb1471f)
+![image](https://github.com/saphea-project/wiki/raw/main/assets/saphea_cm_dh_econ_assessment_results.png)
 
 
 **[Go To Top](#top)**
