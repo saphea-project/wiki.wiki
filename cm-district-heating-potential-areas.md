@@ -132,7 +132,7 @@ Two diagrams are generated. The first shows the DH potential in each DH area. Th
 
 <a name="fig-set-input"></a>
 
-![image](https://github.com/saphea-project/wiki/blob/main/assets/saphea_cm_dh_potential_areas_input2_results.png)
+![image](https://github.com/saphea-project/wiki/raw/main/assets/saphea_cm_dh_potential_areas_input2_results.png)
 
 ***Figure - Show the Results - Charts***
 
