@@ -4,32 +4,13 @@ title: "CM: Shallow Geothermal Potential"
 
 ## Introduction
 
-## Table of Contents
-* [In a glance](#in-a-glance)
-* [Introduction](#introduction)
-* [Inputs and outputs](#inputs-and-outputs)
-* [Method](#method)
-* [GitHub repository of this calculation module](#github-repository-of-this-calculation-module)
-* [Sample run](#sample-run)
-* [How to cite](#how-to-cite)
-* [Authors and reviewers](#authors-and-reviewers)
-* [License](#license)
-* [Acknowledgement](#acknowledgement)
-
-
-## In a glance
 This module calculates the potential of shallow geothermal energy to be used in ground source heat pumps for selected regions in the form of a raster file. The inputs are raster files with initial ground temperatures, depth-averaged ground thermal conductivity and depth-averaged ground thermal capacity.
-
-
-[**`To Top`**](#table-of-contents)
-
-## Introduction
 
 The calculation module aims to compute the shallow geothermal potential based on [r.green.gshp.theoretical](https://grass.osgeo.org/grass76/manuals/addons/r.green.gshp.theoretical.html) according to the [G.pot methodology](https://www.sciencedirect.com/science/article/pii/S0360544216303358). 
 In this module, the output is the theoretical maximum energy that can be converted in the ideal case without considering the financial and spatial constraints. 
 
 
-[**`To Top`**](#table-of-contents)
+**[Go To Top](#top)**
 
 
 ## Inputs and outputs
@@ -63,7 +44,7 @@ A deeper explanation of the default input raster is available in the [Hotmaps re
 
 It is also worth-mentioning that due to the fact that implementation of geothermal system is not always possible, specially in the a very dense city areas, the input raster file does not provide information for several large cities. This is also visible in the output files and is NOT a mistake in the calculation.
 
-[**`To Top`**](#table-of-contents)
+**[Go To Top](#top)**
 
 
 ## Method
@@ -71,15 +52,14 @@ The method to define the energy potential is based on the [G.pot](https://www.sc
 
 The methodology produce a map with the power and the energy that can be extracted considering the main characteristics of the terrain (e.g. ground temperature/capacity/conductivity) and of the Borehole (e.g. length, diameter, etc).
 
-[**`To Top`**](#table-of-contents)
-
+**[Go To Top](#top)**
 
 ## GitHub repository of this calculation module
 
 [Here](https://github.com/HotMaps/gchp_potential/tree/develop) you get the bleeding-edge development for this calculation module.
 
 
-[**`To Top`**](#table-of-contents)
+**[Go To Top](#top)**
 
 ## Sample Run
 
@@ -89,7 +69,7 @@ As previously mentioned, a raster layer is generated as output. This layer shows
 
 <img src="/en/CM-Shallow-geothermal-potential/shallow_geothermal_out_raster.png"/>
 
-[**`To Top`**](#table-of-contents)
+**[Go To Top](#top)**
 
 ## How to cite
 
@@ -102,8 +82,7 @@ This page was written by Giulia Garegnani and Pietro Zambelli (**[EURAC](http://
 
 &#9745; This page was reviewed by Mostafa Fallahnejad (**[EEG - TU Wien](https://eeg.tuwien.ac.at/)**).
 
-
-[**`To Top`**](#table-of-contents)
+**[Go To Top](#top)**
 
 ## License
 
