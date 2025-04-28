@@ -13,9 +13,9 @@ In this module, the output is the theoretical maximum energy that can be convert
 **[Go To Top](#top)**
 
 
-## Inputs and outputs
+## Input
 
-The input parameters and layers, as well as output layers and parameters, are as follows.
+The input parameters and layers are as follows.
 
 
 **Input layers and parameters are:**
@@ -35,7 +35,9 @@ The advance input parameters are:
 * Minimum or maximum fluid temperature [°C]
 * Simulated lifetime of the plant [years]
 
-**Output layers and parameters are:**
+## Output
+
+Output layers and parameters are:
 
 * a raster map with the geothermal energy potential [MWh/(ha*yr)]
 * an indicator on average energy that can be extracted per GCHP system [MWh/yr]
