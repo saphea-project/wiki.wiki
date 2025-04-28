@@ -107,7 +107,7 @@ Assign a name to the run session. Optional: here, we chose "Test Run" (see [Figu
 
 <a name="fig-name-session"></a>
 
-![image](https://github.com/user-attachments/assets/85285ee4-954a-4392-94a7-3ed7e60883e5)
+![image](https://github.com/saphea-project/wiki/raw/main/assets/saphea_cm_dh_potential_areas_input1.png)
 
 ### Step 4: Set the input parameters 
 
@@ -117,7 +117,7 @@ Here, default values were used (see [Figure - Run the CM](#fig-set-input)).
 
 <a name="fig-set-input"></a>
 
-![image](https://github.com/user-attachments/assets/1e25aed7-29a4-4c32-87f2-f221e27279f7)
+![image](https://github.com/saphea-project/wiki/raw/main/assets/saphea_cm_dh_potential_areas_input2.png)
 
 ### Step 5: Run the CM
 
@@ -128,11 +128,17 @@ Here, default values were used (see [Figure - Run the CM](#fig-set-input)).
 
 Two diagrams are generated. The first shows the DH potential in each DH area. The corresponding labels can be found on the map, too. The second diagram illustrates the total DH potential in comparison with the total heat demand in the selected area (see [Figure - Show the Results](#fig-show-results)).
 
-***Figure - Show the Results***
+***Figure - Show the Results - Indicators***
+
+<a name="fig-set-input"></a>
+
+![image](https://github.com/saphea-project/wiki/blob/main/assets/saphea_cm_dh_potential_areas_input2_results.png)
+
+***Figure - Show the Results - Charts***
 
 <a name="fig-show-results"></a>
 
-![image](https://github.com/user-attachments/assets/f1b03271-ab82-440c-8abf-34014c2023f7)
+![image](https://github.com/saphea-project/wiki/raw/main/assets/saphea_cm_results_indicators_charts.png)
 
 
 **[Go To Top](#top)**
