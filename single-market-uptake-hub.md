@@ -23,7 +23,7 @@ Anna Katharina Brüstle, in SAPHEA-Wiki, SAPHEA Market Uptake Hub
 
 ## Authors And Reviewers
 
-Write your content here
+This page is written by Anna Katharina Brüstle [GeoSphere Austria](https://www.geosphere.at).
 
 **[Go To Top](#top)**
 
