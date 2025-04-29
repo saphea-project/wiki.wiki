@@ -9,11 +9,20 @@ The CM-LSGEOHP calculation module is designed as an early-stage evaluation tool 
 
 ## Working principle of heat pumps
 
-Heat pumps transfer heat from a low-temperature source to a higher-temperature sink by using external energy, normally electricity. The basic components of a compression heat pump* include an evaporator, compressor, condenser, and expansion valve, as shown in the process flow diagram. In the evaporator, heat is absorbed from the geothermal brine, causing the refrigerant to evaporate. The vapor is then compressed, which increases both temperature and pressure. In the condenser, the heat is transferred to the heat sink, for example, a district heating network (DHN), before the refrigerant is expanded and the cycle repeats. The simplified T-s diagram illustrates the thermodynamic processes of evaporation, compression, condensation, and expansion. The Sankey diagram further highlights the energy flows, demonstrating that only a relatively small amount of electrical energy is needed to transfer a much larger amount of thermal energy.
+Heat pumps transfer heat from a low-temperature source to a higher-temperature sink by using external energy, normally electricity. The basic components of a compression heat pump* include an evaporator, compressor, condenser, and expansion valve, as shown in the process flow diagram in [Figure - Working Principle Heat Pump](#hp-working-principle). In the evaporator, heat is absorbed from the geothermal brine, causing the refrigerant to evaporate. The vapor is then compressed, which increases both temperature and pressure. In the condenser, the heat is transferred to the heat sink, for example, a district heating network (DHN), before the refrigerant is expanded and the cycle repeats. The simplified T-s diagram illustrates the thermodynamic processes of evaporation, compression, condensation, and expansion. The Sankey diagram further highlights the energy flows, demonstrating that only a relatively small amount of electrical energy is needed to transfer a much larger amount of thermal energy.
+
+***Figure - Working Principle Heat Pump***
+
+<a name="hp-working-principle"></a>
+
+![Working_principle_heat_pump](https://github.com/user-attachments/assets/ef2ff2ef-0445-47d0-bca5-23d84b492239)
 
 The performance of a compression heat pump is characterised by the coefficient of performance (COP), which is the ratio between the useful heat output, thus, the heat supplied to the DHN, and the required input to drive the heat pump, which is the electricity demand of the compressor. Therefore, a COP of e.g. 4 means that by using 1 kWh of electricity, 4 kWh of useful heat at a sufficiently high temperature level can be supplied. Consequently, the higher the COP is, the lower your operational costs (caused by the electricity consumption). However, due to the laws of thermodynamics, the theoretically achievable COP depends on the temperature lift of the heat pump; thus, the difference between the cold temperature source, which is used as an energy source for driving the heat pump and the temperature sink (e.g. the DHN). The higher the temperature lift, the lower the theoretical achievable COP, as shown in the figure below. In theory, the so-called Carnot COP represents the theoretical upper limit of the COP; however, in reality, actual heat pumps can achieve a COP of e.g 0.4 to 0.5 of the Carnot COP. 
 
-![Working_principle_heat_pump](https://github.com/user-attachments/assets/ef2ff2ef-0445-47d0-bca5-23d84b492239)
+***Figure - Heat pump Coefficient of Performance (COP)***
+
+<a name="COP_heat_pump"></a>
+
 ![COP_Heat_pump](https://github.com/user-attachments/assets/f5cfe954-d238-4d87-97df-d13b92f55e2f)
 
 Next to compression heat pumps, also absorption heat pumps and absorption heat transformers are a promising technological concept. Those absorption systems use heat to drive the system, resulting in a significantly lower power demand. Nevertheless, due to the industry's strong focus on compression heat pumps, this section only addresses those systems.
