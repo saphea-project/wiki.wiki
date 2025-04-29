@@ -14,7 +14,7 @@ Through its integrated Calculation Modules, the SAPHEA Tool empowers users to co
 
 The key capabilities of the SAPHEA Tool include:
 
-1. Identification of District Heating Potential Areas
+1. **Identification of District Heating Potential Areas**
 
 - District Heating Potential Areas: User-Defined Thresholds
     - Selects viable zones for district heating networks by applying minimum heat demand thresholds at both hectare and area levels.
@@ -25,7 +25,7 @@ The key capabilities of the SAPHEA Tool include:
     - Takes into account construction costs, depreciation periods, market shares, and discount rates.
     - Helps stakeholders identify where district heating can be deployed cost-effectively under user-defined assumptions.
 
-2. Estimation of Geothermal Energy Potential
+2. **Estimation of Geothermal Energy Potential**
 
 - Large-Scale Geothermal Heat Pump (LSGEOHP) Potential (upcoming)
     - Will estimate potential for large-scale applications of shallow geothermal heat pumps.
@@ -38,7 +38,8 @@ The key capabilities of the SAPHEA Tool include:
     - Will enable evaluation of shallow geothermal resources (e.g., borehole heat exchangers and open-loop systems).
     - Aims to simplify planning for shallow geothermal applications integrated into local energy systems.
 
-3. Scenario Development and Custom Area Analysis
+3. **Scenario Development and Custom Area Analysis**
+
 - Flexible Region Selection
     - Allows users to select predefined territorial units (NUTS 0–3, LAU2) or define custom analysis zones (square, circle, polygon, or uploaded GeoJSON).
     - Facilitates tailored scenario development at both large and fine spatial scales.
@@ -46,7 +47,8 @@ The key capabilities of the SAPHEA Tool include:
     - Supports the use of default data layers or user-uploaded custom datasets for heat demand, gross floor area, and other critical inputs.
     - Increases flexibility and enables more precise adaptation to local or project-specific conditions.
 
-4. Visualization and Reporting
+4. **Visualization and Reporting**
+
 - Interactive GIS Interface
     - Displays spatial outputs as interactive layers with legends, metadata, and download options.
     - Offers clear visualisation of key indicators such as heat density, cooling demand, geothermal resource availability, and infrastructure layouts.
@@ -54,7 +56,8 @@ The key capabilities of the SAPHEA Tool include:
     - Provides results in multiple formats: direct indicators, detailed Excel and text reports, shapefiles, and raster layers.
     - Facilitates integration of SAPHEA outputs into further analysis, stakeholder reports, and strategic planning documents.
 
-5. Support for Strategic Planning and Early-Stage Investment Decisions
+5. **Support for Strategic Planning and Early-Stage Investment Decisions**
+
 - Helps municipalities, energy companies, and developers make informed early-stage investment decisions by:
     - Evaluating technical feasibility.
     - Estimating financial viability.
