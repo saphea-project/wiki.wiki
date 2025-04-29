@@ -1,5 +1,5 @@
 ---
-title: "Heat CM: District Heating Supply"
+title: "CM: District Heating Supply"
 ---
 
 ## In A Glance
