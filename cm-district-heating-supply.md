@@ -8,10 +8,12 @@ The District Heating Supply Calculation Module (CM) is a web-based optimisation 
 This module enables users to assess how best to meet a region’s DH demand through a mix of supply technologies, including combined heat and power (CHP) plants, boilers, heat pumps, waste-to-energy units, solar thermal collectors, and sources of excess heat.
 Depending on user needs, the module offers two modes of operation:
 
-- Dispatch Only: Optimises the hourly operation of existing supply capacities to minimise operating costs, considering fuel, electricity, and CO₂ expenses, as well as technical constraints like network temperature limits.
-- Investment + Dispatch: Simultaneously optimises capacity expansions and dispatch operations, identifying new investments needed to meet demand at the lowest total cost over a given planning horizon.
+- **Dispatch Only**: Optimises the hourly operation of existing supply capacities to minimise operating costs, considering fuel, electricity, and CO₂ expenses, as well as technical constraints like network temperature limits.
+- **Investment + Dispatch**: Simultaneously optimises capacity expansions and dispatch operations, identifying new investments needed to meet demand at the lowest total cost over a given planning horizon.
 
 The District Heating Supply CM supports flexible user inputs, allowing customisation of parameters such as capital expenditures (CAPEX), operational expenditures (OPEX), system efficiencies, component lifetimes, CO₂ pricing, electricity market prices, and interest rates. It produces a range of primary outputs, including optimal dispatch schedules, capacity investment recommendations, the levelized cost of heat (LCOH), full annual cost breakdowns, energy generation volumes, CO₂ emissions, and technology shares in both investment and dispatch.
+
+**Figure - Dispatch** 
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/concept.png">
 
