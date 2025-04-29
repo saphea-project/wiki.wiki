@@ -4,35 +4,20 @@ title: "CM: District Heating Supply"
 
 ## In A Glance
 
-The District Heating Supply Calculation Module (CM) is a web‑based optimisation tool developed within the Citiwatts project and embedded in the SAPHEA platform. It helps planners design and operate district heating systems at hourly resolution by balancing technical constraints, operational costs, and investment decisions.
+The District Heating Supply Calculation Module (CM) is a web-based optimisation tool developed within the Citiwatts project and integrated into the SAPHEA platform. It supports planners in designing and operating district heating (DH) systems with a high degree of technical and economic detail by optimising both dispatch schedules and investment decisions at an hourly resolution.
+This module enables users to assess how best to meet a region’s DH demand through a mix of supply technologies, including combined heat and power (CHP) plants, boilers, heat pumps, waste-to-energy units, solar thermal collectors, and sources of excess heat.
+Depending on user needs, the module offers two modes of operation:
 
-Key Features:
-- Two operating modes:
-1. Dispatch only: finds the least‑cost hourly operation of existing capacities
-2. Investment + dispatch: simultaneously selects new capacity additions and their dispatch
-- Hourly resolution for detailed insights into load matching, temperature constraints, and electricity‑price interactions
-- Multi‑technology support (CHP, boilers, heat pumps, waste‑to‑energy, solar thermal, excess heat)
-- Customisable parameters covering CAPEX/OPEX, efficiencies, lifetimes, CO₂ price, interest rate, and grid temperature limits
+- Dispatch Only: Optimises the hourly operation of existing supply capacities to minimise operating costs, considering fuel, electricity, and CO₂ expenses, as well as technical constraints like network temperature limits.
+- Investment + Dispatch: Simultaneously optimises capacity expansions and dispatch operations, identifying new investments needed to meet demand at the lowest total cost over a given planning horizon.
 
-Primary Outputs:
-* Optimal dispatch schedules and (if enabled) capacity expansions
-* Levelized Cost of Heat (LCOH) and full annual cost breakdown (investment annuity, O&M, fuel, CO₂, ramping)
-* Annual generation volumes (thermal and electrical) and CO₂ emissions
-* Technology share in both investment and dispatch
-
-
-**[Go To Top](#top)**
-
-## Introduction
-The District Heating Supply calculation module (CM) evaluates how best to meet a region’s district heating (DH) needs using a portfolio of supply technologies, ranging from boilers and heat pumps to CHP, waste‑to‑energy, solar thermal, and excess heat.
-
-In dispatch mode, the module takes pre‑installed capacities and solves an hourly linear optimisation to minimise operating costs (including fuel, electricity, and CO₂ costs) while respecting network temperature constraints.
-
-In investment + dispatch mode, the model simultaneously determines optimal capacity expansions and dispatch schedules to cover the annual load at lowest total cost. Users specify economic assumptions (investment cost, lifetimes, interest rate, CO₂ price) alongside demand and price profiles.
+The District Heating Supply CM supports flexible user inputs, allowing customisation of parameters such as capital expenditures (CAPEX), operational expenditures (OPEX), system efficiencies, component lifetimes, CO₂ pricing, electricity market prices, and interest rates. It produces a range of primary outputs, including optimal dispatch schedules, capacity investment recommendations, the levelized cost of heat (LCOH), full annual cost breakdowns, energy generation volumes, CO₂ emissions, and technology shares in both investment and dispatch.
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/concept.png">
 
-The method described here is to be understood as a first concept and can deviate from the actual implementation (model complexity, inputs and outputs, etc., must be seen from this point of view). This wiki page explains the version of the calculation module that is integrated into the toolbox. A **stand-alone version** of the calculation module is much more comprehensive and can be downloaded from **[here](https://github.com/tuw-eeg/hotmapsDispatch)**. This version requires, however, basic knowledge of Python programming. The **documentation** of the stand-alone version can be found **[here](https://hotmapsdispatch.readthedocs.io/en/latest/)**.
+Please note that the version embedded in the SAPHEA platform represents a simplified concept compared to the more comprehensive stand-alone version of the module. This wiki page explains the version of the calculation module that is integrated into the toolbox. 
+
+While the SAPHEA-integrated module is accessible via the web interface and suitable for general planning tasks, the full stand-alone version can be downloaded from **[here](https://github.com/tuw-eeg/hotmapsDispatch)**. This version requires, however, basic knowledge of Python programming. The **documentation** of the stand-alone version can be found **[here](https://hotmapsdispatch.readthedocs.io/en/latest/)**.
 
 **[Go To Top](#top)**
 
