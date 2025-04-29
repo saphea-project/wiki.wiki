@@ -80,7 +80,7 @@ Pietro Zambelli and Giulia Garegnani, in Hotmaps Wiki, CM Shallow geothermal pot
 
 ## Authors and reviewers
 
-This page was written by Mostafa Fallahnejad (**[e-think](https://e-think.ac.at/)**).
+This page was written by Giulia Garegnani and Pietro Zambelli (**[EURAC](http://www.eurac.edu)**).
 
 This page was reviewed by Ardak Akhatova (**[e-think](https://e-think.ac.at/)**).
 
