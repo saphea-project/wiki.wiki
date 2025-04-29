@@ -4,25 +4,69 @@ title: "Training Material"
 
 ## Introduction
 
-Write your content here
+This section provides an overview of the training materials and events developed to support the capacity-building goals of the SAPHEA project. It presents a structured approach to learning how to use the SAPHEA Market Uptake Hub and associated decision-support tools, particularly focusing on financing instruments and regional geothermal heating and cooling (geoHC) planning. The materials and events aim to enhance the capacity of energy utilities, local authorities, researchers, and community service providers.
 
 **[Go To Top](#top)**
 
-## Sections
+## SAPHEA Wiki
+This Wiki serves as an online resource offering detailed guidance on using the SAPHEA Market Uptake Hub and associated tools. It is structured to provide information on data methodologies, tool functionalities, financing mapping instruments, and application guidelines for different user groups and regional contexts.
 
-Write your content here
+SAPHEA User Manual
+The SAPHEA User Manual offers step-by-step instructions for interacting with the Market Uptake Hub, using the mapping tools (Deliverables D4.1 and D4.2), and applying decision-support resources for geoHC project development.
+The User Manual is available [here](https://github.com/saphea-project/wiki/wiki/training-material/_edit#) (link to be added).
+
+## SAPHEA Tutorials and Training Materials
+A series of tutorials and training sessions introduce users to the core functionalities of the SAPHEA Market Uptake Hub, financial mapping modules, and data resources. These training activities are complemented by presentations and recordings, which serve as accessible references for future users and stakeholders.
+
+## Training Events
+SAPHEA training events were tailored to different audiences and engagement levels:
+
+- **Short Workshops (60–90 minutes)**: Focused sessions demonstrating the use of financial mapping tools and funding identification strategies.
+- **Conference Presentations**: High-level overviews aimed at policymakers, industry stakeholders, and researchers.
+- **Train-the-Trainer Workshops**: Deep-dive sessions targeting regional multipliers and capacity-building agents, ensuring sustained dissemination and adoption of the SAPHEA tools.
+
+<html>
+<body>
+<!--StartFragment-->
+Event Name | Date | Location | Online | Type | Participants
+-- | -- | -- | -- | -- | --
+DHC+ Summer School | August 2024 | Linz, Austria | No | Training | 36
+Geothermal DHC Days 2024 | September 2024 | Paris, France | No | Congress / Summit | 200
+Act!onHeat Workshop on Financing DHC | September 2024 | Online | Yes | Training | 34
+EHP Workshop on Financing DHC | October 2024 | Online | Yes | Training | 19
+Data Science Conference | November 2024 | Belgrade, Serbia | Hybrid | Training | 13
+RePower the Regions: Train-the-Trainer | November 2024 | Romania, Latvia, Lithuania, Bulgaria | Yes | Training | 12
+
+<!--EndFragment-->
+</body>
+</html>
+
+## Training Content and Format
+SAPHEA’s training activities focused on:
+
+- Introducing the SAPHEA toolbox and decision-support resources.
+- Hands-on demonstration of the financial mapping tool (Deliverable D4.2).
+- Using spatial and techno-economic data to assess geothermal potential.
+- Developing scenarios for regional geoHC project planning.
+- Discussing data integration, practical application strategies, and stakeholder engagement.
+
+Each session combined presentations, live tool demonstrations, scenario exercises, and Q&A discussions to maximise participant engagement and learning outcomes.
+
+
 
 **[Go To Top](#top)**
 
 ## How To Cite
 
-Write your content here
+Ardak Akhatova in SAPHEA-Wiki, Training Material.
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-Write your content here
+This page was written by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
+
+This page was reviewed by Giulia Conforto [e-think](https://www.e-think.ac.at/).
 
 **[Go To Top](#top)**
 
