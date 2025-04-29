@@ -14,55 +14,61 @@ Through its integrated Calculation Modules, the SAPHEA Tool empowers users to co
 
 The key capabilities of the SAPHEA Tool include:
 
-1. **Identification of District Heating Potential Areas**
+1. Identification of Potential District Heating Areas
+CM: District Heating Potential Areas – User-Defined Thresholds
 
-- District Heating Potential Areas: User-Defined Thresholds
-    - Selects viable zones for district heating networks by applying minimum heat demand thresholds at both hectare and area levels.
-    - Supports localised screening to pinpoint clusters with sufficient heat demand density.
-    - Provides GIS-based output layers and summary indicators to visualise potential DH areas.
-- District Heating Potential: Economic Assessment
-    - Assesses the economic feasibility of district heating networks by calculating average heat distribution costs per MWh.
-    - Takes into account construction costs, depreciation periods, market shares, and discount rates.
-    - Helps stakeholders identify where district heating can be deployed cost-effectively under user-defined assumptions.
+Identifies zones suitable for district heating networks based on user-defined minimum heat demand thresholds per hectare and total area.
 
-2. **Estimation of Geothermal Energy Potential**
+Outputs GIS layers showing coherent areas meeting the criteria, along with key indicators such as total DH potential and potential DH share of the area's heat demand.
 
-- Large-Scale Geothermal Heat Pump (LSGEOHP) Potential (upcoming)
-    - Will estimate potential for large-scale applications of shallow geothermal heat pumps.
-    - Supports strategic planning for decentralised heating and cooling networks based on low-temperature resources.
-- SAPHEA GEOPHIRES
-    - Simulates techno-economic performance of deep geothermal systems using the enhanced GEOPHIRES model.
-    - Estimates key outputs such as Levelized Cost of Heat (LCOH), total CAPEX and OPEX, drilling costs, plant lifetime performance, and bottom-hole temperatures.
-    - Enables users to explore different development strategies through input scenario variation.
-- Shallow Geothermal Potential Assessment (upcoming)
-    - Will enable evaluation of shallow geothermal resources (e.g., borehole heat exchangers and open-loop systems).
-    - Aims to simplify planning for shallow geothermal applications integrated into local energy systems.
+2. Economic Assessment of District Heating Feasibility
+CM: District Heating Potential – Economic Assessment
 
-3. **Scenario Development and Custom Area Analysis**
+Evaluates the economic viability of implementing district heating networks by estimating heat distribution costs.
 
-- Flexible Region Selection
-    - Allows users to select predefined territorial units (NUTS 0–3, LAU2) or define custom analysis zones (square, circle, polygon, or uploaded GeoJSON).
-    - Facilitates tailored scenario development at both large and fine spatial scales.
-- Custom Data Integration
-    - Supports the use of default data layers or user-uploaded custom datasets for heat demand, gross floor area, and other critical inputs.
-    - Increases flexibility and enables more precise adaptation to local or project-specific conditions.
+Considers factors such as construction costs, depreciation time, market share evolution, and maximum allowable trench length.
 
-4. **Visualization and Reporting**
+Provides detailed indicators including grid costs per MWh, trench lengths, total CAPEX, and number of viable DH areas.
 
-- Interactive GIS Interface
-    - Displays spatial outputs as interactive layers with legends, metadata, and download options.
-    - Offers clear visualisation of key indicators such as heat density, cooling demand, geothermal resource availability, and infrastructure layouts.
-- Comprehensive Export Options
-    - Provides results in multiple formats: direct indicators, detailed Excel and text reports, shapefiles, and raster layers.
-    - Facilitates integration of SAPHEA outputs into further analysis, stakeholder reports, and strategic planning documents.
+3. Supply Analysis for District Heating Systems
+CM: District Heating Supply (upcoming)
 
-5. **Support for Strategic Planning and Early-Stage Investment Decisions**
+Will support the assessment of heat supply availability for district heating networks.
 
-- Helps municipalities, energy companies, and developers make informed early-stage investment decisions by:
-    - Evaluating technical feasibility.
-    - Estimating financial viability.
-    - Exploring different policy, technological, and market scenarios.
-- Contributes to de-risking projects and accelerating the adoption of sustainable heating and cooling solutions.
+Aims to complement demand-side analysis with supply-side feasibility evaluations.
+
+4. Estimation of Shallow Geothermal Energy Potential
+CM: Shallow Geothermal Potential (upcoming)
+
+Will assess the potential for shallow geothermal systems (e.g., borehole heat exchangers, open-loop systems).
+
+Supports planning for decentralised, low-temperature geothermal applications.
+
+5. Techno-Economic Simulation of Deep Geothermal Systems
+CM: SAPHEA Geophires
+
+Simulates the economic and technical performance of hydrothermal-based district heating and cooling systems using the adapted GEOPHIRES model.
+
+Estimates indicators such as Levelized Cost of Heat (LCOH), drilling and surface equipment costs, O&M costs, bottom-hole temperatures, and production profiles.
+
+Enables scenario-based analysis through the adjustment of geological, technical, and financial parameters.
+
+6. Large-Scale Geothermal Heat Pump Assessment
+CM: Large-Scale Geothermal Heat Pumps (LSGEOHP) (upcoming)
+
+Will estimate the potential for implementing large-scale geothermal heat pump solutions.
+
+Supports planning for energy-efficient district heating and cooling based on shallow geothermal resources.
+
+Additional Features Supporting All Modules
+Custom Area Selection: Users can define their working regions flexibly (NUTS regions, LAU2, custom hectare grids).
+
+User Data Integration: Ability to upload custom datasets (e.g., heat density maps, floor area density maps).
+
+Interactive GIS Visualization: Map-based results exploration with layer management, symbology, and download options.
+
+Results Export: Download outputs in various formats, including raster data, shapefiles, Excel reports, and text summaries.
+
 
 **[Go To Top](#top)**
 
