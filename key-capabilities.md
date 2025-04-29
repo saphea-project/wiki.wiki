@@ -10,7 +10,7 @@ The SAPHEA Tool offers a suite of key capabilities designed to assist stakeholde
 
 Through its integrated Calculation Modules, the SAPHEA Tool empowers users to conduct techno-economic and socio-economic evaluations, identify suitable areas for district heating networks, estimate geothermal energy potential, and simulate the financial feasibility of geothermal projects.
 
-## Main capabilities of the SAPHEA Tool
+## Core capabilities of the SAPHEA Tool
 
 The key capabilities of the SAPHEA Tool include:
 
