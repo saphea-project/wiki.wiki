@@ -8,6 +8,7 @@ The integration of large-scale heat pumps in geothermal projects has gained incr
 The CM-LSGEOHP calculation module is designed as an early-stage evaluation tool to estimate the expected thermal output, coefficient of performance (COP), and investment costs of large-scale geothermal heat pumps. The results provide a first rough guidance and must be critically assessed, as they are based on simplified assumptions and are not intended to replace detailed project-specific analyses.
 
 ## Working principle of heat pumps
+
 Heat pumps transfer heat from a low-temperature source to a higher-temperature sink by using external energy, normally electricity. The basic components of a compression heat pump* include an evaporator, compressor, condenser, and expansion valve, as shown in the process flow diagram. In the evaporator, heat is absorbed from the geothermal brine, causing the refrigerant to evaporate. The vapor is then compressed, which increases both temperature and pressure. In the condenser, the heat is transferred to the heat sink, for example, a district heating network (DHN), before the refrigerant is expanded and the cycle repeats. The simplified T-s diagram illustrates the thermodynamic processes of evaporation, compression, condensation, and expansion. The Sankey diagram further highlights the energy flows, demonstrating that only a relatively small amount of electrical energy is needed to transfer a much larger amount of thermal energy.
 
 The performance of a compression heat pump is characterised by the coefficient of performance (COP), which is the ratio between the useful heat output, thus, the heat supplied to the DHN, and the required input to drive the heat pump, which is the electricity demand of the compressor. Therefore, a COP of e.g. 4 means that by using 1 kWh of electricity, 4 kWh of useful heat at a sufficiently high temperature level can be supplied. Consequently, the higher the COP is, the lower your operational costs (caused by the electricity consumption). However, due to the laws of thermodynamics, the theoretically achievable COP depends on the temperature lift of the heat pump; thus, the difference between the cold temperature source, which is used as an energy source for driving the heat pump and the temperature sink (e.g. the DHN). The higher the temperature lift, the lower the theoretical achievable COP, as shown in the figure below. In theory, the so-called Carnot COP represents the theoretical upper limit of the COP; however, in reality, actual heat pumps can achieve a COP of e.g 0.4 to 0.5 of the Carnot COP. 
@@ -15,9 +16,10 @@ The performance of a compression heat pump is characterised by the coefficient o
 ![Working_principle_heat_pump](https://github.com/user-attachments/assets/ef2ff2ef-0445-47d0-bca5-23d84b492239)
 ![COP_Heat_pump](https://github.com/user-attachments/assets/f5cfe954-d238-4d87-97df-d13b92f55e2f)
 
-_*Next to compression heat pumps, also absorption heat pumps and absorption heat transformers are a promising technological concept. Those absorption systems use heat to drive the system, resulting in a significantly lower power demand. Nevertheless, due to the industry's strong focus on compression heat pumps, this section only addresses those systems._
+Next to compression heat pumps, also absorption heat pumps and absorption heat transformers are a promising technological concept. Those absorption systems use heat to drive the system, resulting in a significantly lower power demand. Nevertheless, due to the industry's strong focus on compression heat pumps, this section only addresses those systems.
 
 ## Large-scale heat pumps in the context of geothermal projects 
+
 As shown in the figure below, large-scale heat pumps can be applied for two purposes: Either increasing the thermal capacity of a geothermal heating project or enabling the utilisation of insufficient low geothermal production temperatures. 
 
 **Direct use without heat pump:** In the first scenario, the geothermal brine is produced at a sufficiently high temperature (around 110 °C) to directly supply the district heating network (DHN) at the required temperature (e.g., 105 °C). After transferring heat to the DHN, the cooled brine is reinjected into the reservoir. This setup is highly efficient and straightforward, as it does not require any additional boosting technologies. However, it is only feasible when the geothermal source consistently delivers high production temperatures.
@@ -28,24 +30,7 @@ As shown in the figure below, large-scale heat pumps can be applied for two purp
 
 ![Geothermal scenarios](https://github.com/user-attachments/assets/975d4141-5617-4757-b8d1-55f7adc46cfd)
 
-
-## Start the calculation module 
-The LSGEOHP tool can be used in two ways: Either by using it directly on the SAPHEA page (similar to Geophires, etc.) or as a stand-alone HTML file, which can be directly executed in your browser. 
-
-**Access the tool in the SAPHEA decision support toolbox**: [Click here](https://saphea.hevs.ch/map)
-
-**Access the tool in your browser**: [Click here](https://rawcdn.githack.com/saphea-project/wiki/425bc16b684a42e8d923cec4d1182a78489fedf5/assets/Saphea_LSGEOHP-tool.html)
-
-Below, you see how to access the CM within the SAPHEA decision support tool by selecting "Calculation modules" and then "CM-LSGEOHP" and the landing page of the stand-alone calculation tool. 
-![LSGEOHP_Tool_landing_page](https://github.com/user-attachments/assets/f35e966e-d66e-48f9-bfc5-92af4db0345f)
-
-For better clarity, the following steps are explained using the stand-alone calculation tool. Once the desired calculation module is selected, the necessary input fields appear. 
-![Example supply input](https://github.com/user-attachments/assets/cc37b21d-8768-40d6-ab91-2a0807444f88)
-
-Once all necessary data are filled in with plausible values (otherwise red warnings will appear), the calculation button get's enabled and the user can start the calculation. The results will be displayed in a short section at the end of the page, summarizing the key results, such as heat output from the large-scale heat pump, its COP or the necessary investment costs. 
-![Results_section_example](https://github.com/user-attachments/assets/597432af-e68f-47c7-89c5-affe9a54abab)
-
-## Explanation of the input parameters
+## Input parameters
 **Direct-use calculation module**: 
 
 <a id="table-direct-use"></a>
@@ -171,6 +156,24 @@ Once all necessary data are filled in with plausible values (otherwise red warni
     </tr>
   </tbody>
 </table>
+
+
+## Sample Run
+
+The LSGEOHP tool can be used in two ways: Either by using it directly on the SAPHEA page (similar to Geophires, etc.) or as a stand-alone HTML file, which can be directly executed in your browser. 
+
+**Access the tool in the SAPHEA decision support toolbox**: [Click here](https://saphea.hevs.ch/map)
+
+**Access the tool in your browser**: [Click here](https://rawcdn.githack.com/saphea-project/wiki/425bc16b684a42e8d923cec4d1182a78489fedf5/assets/Saphea_LSGEOHP-tool.html)
+
+Below, you see how to access the CM within the SAPHEA decision support tool by selecting "Calculation modules" and then "CM-LSGEOHP" and the landing page of the stand-alone calculation tool. 
+![LSGEOHP_Tool_landing_page](https://github.com/user-attachments/assets/f35e966e-d66e-48f9-bfc5-92af4db0345f)
+
+For better clarity, the following steps are explained using the stand-alone calculation tool. Once the desired calculation module is selected, the necessary input fields appear. 
+![Example supply input](https://github.com/user-attachments/assets/cc37b21d-8768-40d6-ab91-2a0807444f88)
+
+Once all necessary data are filled in with plausible values (otherwise red warnings will appear), the calculation button get's enabled and the user can start the calculation. The results will be displayed in a short section at the end of the page, summarizing the key results, such as heat output from the large-scale heat pump, its COP or the necessary investment costs. 
+![Results_section_example](https://github.com/user-attachments/assets/597432af-e68f-47c7-89c5-affe9a54abab)
 
 
 ## How To Cite
