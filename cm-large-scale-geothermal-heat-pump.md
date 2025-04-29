@@ -182,13 +182,29 @@ The LSGEOHP tool can be used in two ways: Either by using it directly on the SAP
 
 **Access the tool in your browser**: [Click here](https://rawcdn.githack.com/saphea-project/wiki/425bc16b684a42e8d923cec4d1182a78489fedf5/assets/Saphea_LSGEOHP-tool.html)
 
-Below, you see how to access the CM within the SAPHEA decision support tool by selecting "Calculation modules" and then "CM-LSGEOHP" and the landing page of the stand-alone calculation tool. 
+
+In [Figure - Landing Page](#fig-landing-page) you see how to access the CM within the SAPHEA decision support tool by selecting "Calculation modules" and then "CM-LSGEOHP" and the landing page of the stand-alone calculation tool. 
+
+***Figure - Landing page of the stand-alone calculation tool***
+
+<a name="fig-landing-page"></a>
+
 ![LSGEOHP_Tool_landing_page](https://github.com/user-attachments/assets/f35e966e-d66e-48f9-bfc5-92af4db0345f)
 
-For better clarity, the following steps are explained using the stand-alone calculation tool. Once the desired calculation module is selected, the necessary input fields appear. 
+For better clarity, the following steps are explained using the stand-alone calculation tool. Once the desired calculation module is selected, the necessary input fields appear ([Figure - Input](#fig-cm-large-input)). 
+
+***Figure CM Large-scale HP - Input***
+
+<a name="fig-cm-large-input"></a>
+
 ![Example supply input](https://github.com/user-attachments/assets/cc37b21d-8768-40d6-ab91-2a0807444f88)
 
-Once all necessary data are filled in with plausible values (otherwise red warnings will appear), the calculation button get's enabled and the user can start the calculation. The results will be displayed in a short section at the end of the page, summarizing the key results, such as heat output from the large-scale heat pump, its COP or the necessary investment costs. 
+Once all necessary data are filled in with plausible values (otherwise red warnings will appear), the calculation button gets enabled and the user can start the calculation. The results will be displayed in a short section at the end of the page, summarizing the key results, such as heat output from the large-scale heat pump, its COP or the necessary investment costs (see [Figure - Results](#fig-cm-large-results)). 
+
+***Figure CM Large-scale HP - Results***
+
+<a name="fig-cm-large-results"></a>
+
 ![Results_section_example](https://github.com/user-attachments/assets/597432af-e68f-47c7-89c5-affe9a54abab)
 
 
