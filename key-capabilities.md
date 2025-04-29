@@ -15,26 +15,18 @@ Through its integrated Calculation Modules, the SAPHEA Tool empowers users to co
 The key capabilities of the SAPHEA Tool include:
 
 1. **Identification of Potential District Heating Areas**
-
-*CM: District Heating Potential Areas – User-Defined Thresholds*
-
+- *CM: District Heating Potential Areas – User-Defined Thresholds*
     - Identifies zones suitable for district heating networks based on user-defined minimum heat demand thresholds per hectare and total area.
     - Outputs GIS layers showing coherent areas meeting the criteria, along with key indicators such as total DH potential and potential DH share of the area's heat demand.
-
 2. **Economic Assessment of District Heating Feasibility**
-
-*CM: District Heating Potential – Economic Assessment*
-
+- *CM: District Heating Potential – Economic Assessment*
     - Evaluates the economic viability of implementing district heating networks by estimating heat distribution costs.
     - Considers factors such as construction costs, depreciation time, market share evolution, and maximum allowable trench length.
     - Provides detailed indicators including grid costs per MWh, trench lengths, total CAPEX, and number of viable DH areas.
-
 3. **Supply Analysis for District Heating Systems**
-
-*CM: District Heating Supply (upcoming)*
-
-- Will support the assessment of heat supply availability for district heating networks.
-- Aims to complement demand-side analysis with supply-side feasibility evaluations.
+- *CM: District Heating Supply (upcoming)*
+    - Will support the assessment of heat supply availability for district heating networks.
+    - Aims to complement demand-side analysis with supply-side feasibility evaluations.
 
 4. **Estimation of Shallow Geothermal Energy Potential**
 
