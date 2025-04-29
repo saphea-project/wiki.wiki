@@ -29,7 +29,10 @@ Next to compression heat pumps, also absorption heat pumps and absorption heat t
 
 ## Large-scale heat pumps in the context of geothermal projects 
 
-As shown in the figure below, large-scale heat pumps can be applied for two purposes: Either increasing the thermal capacity of a geothermal heating project or enabling the utilisation of insufficient low geothermal production temperatures. 
+As shown in [Figure - Geothermal Scenarios](#fig-geothermal-scenarios) , large-scale heat pumps can be applied for **two purposes**: 
+
+- Either increasing the thermal capacity of a geothermal heating project 
+- or enabling the utilisation of insufficient low geothermal production temperatures. 
 
 **Direct use without heat pump:** In the first scenario, the geothermal brine is produced at a sufficiently high temperature (around 110 °C) to directly supply the district heating network (DHN) at the required temperature (e.g., 105 °C). After transferring heat to the DHN, the cooled brine is reinjected into the reservoir. This setup is highly efficient and straightforward, as it does not require any additional boosting technologies. However, it is only feasible when the geothermal source consistently delivers high production temperatures.
 
@@ -37,9 +40,14 @@ As shown in the figure below, large-scale heat pumps can be applied for two purp
 
 **Utilization of low production temperatures with the heat pump:** In the third scenario, the geothermal production temperature is too low (e.g., 85–90 °C) to directly supply the DHN at the required temperature. Therefore, a high-temperature heat pump is essential to upgrade the geothermal heat to DHN supply conditions. The heat pump extracts energy from the moderately warm geothermal brine and boosts it to meet the DHN supply temperature requirements. Without the heat pump, the geothermal resource would not be usable for the DHN in this case.
 
+***Figure - Geothermal Scenarios***
+
+<a name="fig-geothermal-scenarios"></a>
+
 ![Geothermal scenarios](https://github.com/user-attachments/assets/975d4141-5617-4757-b8d1-55f7adc46cfd)
 
 ## Input parameters
+
 **Direct-use calculation module**: 
 
 <a id="table-direct-use"></a>
@@ -165,7 +173,6 @@ As shown in the figure below, large-scale heat pumps can be applied for two purp
     </tr>
   </tbody>
 </table>
-
 
 ## Sample Run
 
