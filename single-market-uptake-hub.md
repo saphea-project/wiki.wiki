@@ -17,7 +17,7 @@ Write your content here
 
 ## How To Cite
 
-Write your content here
+Anna Katharina Brüstle, in SAPHEA-Wiki, SAPHEA Market Uptake Hub
 
 **[Go To Top](#top)**
 
