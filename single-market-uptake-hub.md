@@ -4,7 +4,7 @@ title: "Single Market Uptake Hub"
 
 ## Introduction
 
-The SAPHEA Market Uptake Hub is a central online platform developed under the Horizon Europe SAPHEA project to accelerate the large-scale adoption of geothermal district heating and cooling (GeoDHC) across Europe. It serves as a practical, user-friendly entry point for stakeholders seeking to understand the potential of geothermal energy in their region, plan and implement projects, and navigate the often-complex landscape of financing, regulation, and technical deployment. The Hub integrates scientific data, tools, and policy insights into a cohesive support system tailored for real-world application.
+The SAPHEA Market Uptake Hub, developed under the Horizon Europe project SAPHEA, is a central online platform designed to accelerate the deployment of geothermal district heating and cooling (GeoDHC) in Europe. It offers easy access to data, tools, financing and policy guidance, real-world case studies, and tailored scenarios. This practical, user-friendly entry point was designed to support decision-makers, project developers, and public authorities in understanding the potential of geothermal energy in their region, planning and implementing projects, and navigating the often-complex landscape of financing, regulation, and technical deployment.
 
 
 **[Go To Top](#top)**
