@@ -27,28 +27,19 @@ The key capabilities of the SAPHEA Tool include:
 - *CM: District Heating Supply (upcoming)*
     - Will support the assessment of heat supply availability for district heating networks.
     - Aims to complement demand-side analysis with supply-side feasibility evaluations.
-
 4. **Estimation of Shallow Geothermal Energy Potential**
-
-*CM: Shallow Geothermal Potential*
-
-- Will assess the potential for shallow geothermal systems (e.g., borehole heat exchangers, open-loop systems).
-- Supports planning for decentralised, low-temperature geothermal applications.
-
+- *CM: Shallow Geothermal Potential*
+    - Will assess the potential for shallow geothermal systems (e.g., borehole heat exchangers, open-loop systems).
+    - Supports planning for decentralised, low-temperature geothermal applications.
 5. **Techno-Economic Simulation of Deep Geothermal Systems**
-
-*CM: SAPHEA Geophires*
-
-- Simulates the economic and technical performance of hydrothermal-based district heating and cooling systems using the adapted GEOPHIRES model.
-- Estimates indicators such as Levelized Cost of Heat (LCOH), drilling and surface equipment costs, O&M costs, bottom-hole temperatures, and production profiles.
-- Enables scenario-based analysis through the adjustment of geological, technical, and financial parameters.
-
+- *CM: SAPHEA Geophires*
+    - Simulates the economic and technical performance of hydrothermal-based district heating and cooling systems using the adapted GEOPHIRES model.
+    - Estimates indicators such as Levelized Cost of Heat (LCOH), drilling and surface equipment costs, O&M costs, bottom-hole temperatures, and production profiles.
+    - Enables scenario-based analysis through the adjustment of geological, technical, and financial parameters.
 6. **Large-Scale Geothermal Heat Pump Assessment**
-
-*CM: Large-Scale Geothermal Heat Pumps (LSGEOHP)*
-
-- Will estimate the potential for implementing large-scale geothermal heat pump solutions.
-- Supports planning for energy-efficient district heating and cooling based on shallow geothermal resources.
+- *CM: Large-Scale Geothermal Heat Pumps (LSGEOHP)*
+    - Will estimate the potential for implementing large-scale geothermal heat pump solutions.
+    - Supports planning for energy-efficient district heating and cooling based on shallow geothermal resources.
 
 ## Additional Features Supporting All Modules
 
