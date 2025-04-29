@@ -10,65 +10,60 @@ The SAPHEA Tool offers a suite of key capabilities designed to assist stakeholde
 
 Through its integrated Calculation Modules, the SAPHEA Tool empowers users to conduct techno-economic and socio-economic evaluations, identify suitable areas for district heating networks, estimate geothermal energy potential, and simulate the financial feasibility of geothermal projects.
 
-## Capabilities of the SAPHEA Tool
+## Main capabilities of the SAPHEA Tool
 
 The key capabilities of the SAPHEA Tool include:
 
-1. Identification of Potential District Heating Areas
-CM: District Heating Potential Areas – User-Defined Thresholds
+1. **Identification of Potential District Heating Areas**
 
-Identifies zones suitable for district heating networks based on user-defined minimum heat demand thresholds per hectare and total area.
+*CM: District Heating Potential Areas – User-Defined Thresholds*
 
-Outputs GIS layers showing coherent areas meeting the criteria, along with key indicators such as total DH potential and potential DH share of the area's heat demand.
+- Identifies zones suitable for district heating networks based on user-defined minimum heat demand thresholds per hectare and total area.
+- Outputs GIS layers showing coherent areas meeting the criteria, along with key indicators such as total DH potential and potential DH share of the area's heat demand.
 
-2. Economic Assessment of District Heating Feasibility
-CM: District Heating Potential – Economic Assessment
+2. **Economic Assessment of District Heating Feasibility**
 
-Evaluates the economic viability of implementing district heating networks by estimating heat distribution costs.
+*CM: District Heating Potential – Economic Assessment*
 
-Considers factors such as construction costs, depreciation time, market share evolution, and maximum allowable trench length.
+- Evaluates the economic viability of implementing district heating networks by estimating heat distribution costs.
+- Considers factors such as construction costs, depreciation time, market share evolution, and maximum allowable trench length.
+- Provides detailed indicators including grid costs per MWh, trench lengths, total CAPEX, and number of viable DH areas.
 
-Provides detailed indicators including grid costs per MWh, trench lengths, total CAPEX, and number of viable DH areas.
+3. **Supply Analysis for District Heating Systems**
 
-3. Supply Analysis for District Heating Systems
-CM: District Heating Supply (upcoming)
+*CM: District Heating Supply (upcoming)*
 
-Will support the assessment of heat supply availability for district heating networks.
+- Will support the assessment of heat supply availability for district heating networks.
+- Aims to complement demand-side analysis with supply-side feasibility evaluations.
 
-Aims to complement demand-side analysis with supply-side feasibility evaluations.
+4. **Estimation of Shallow Geothermal Energy Potential**
 
-4. Estimation of Shallow Geothermal Energy Potential
-CM: Shallow Geothermal Potential (upcoming)
+*CM: Shallow Geothermal Potential*
 
-Will assess the potential for shallow geothermal systems (e.g., borehole heat exchangers, open-loop systems).
+- Will assess the potential for shallow geothermal systems (e.g., borehole heat exchangers, open-loop systems).
+- Supports planning for decentralised, low-temperature geothermal applications.
 
-Supports planning for decentralised, low-temperature geothermal applications.
+5. **Techno-Economic Simulation of Deep Geothermal Systems**
 
-5. Techno-Economic Simulation of Deep Geothermal Systems
-CM: SAPHEA Geophires
+*CM: SAPHEA Geophires*
 
-Simulates the economic and technical performance of hydrothermal-based district heating and cooling systems using the adapted GEOPHIRES model.
+- Simulates the economic and technical performance of hydrothermal-based district heating and cooling systems using the adapted GEOPHIRES model.
+- Estimates indicators such as Levelized Cost of Heat (LCOH), drilling and surface equipment costs, O&M costs, bottom-hole temperatures, and production profiles.
+- Enables scenario-based analysis through the adjustment of geological, technical, and financial parameters.
 
-Estimates indicators such as Levelized Cost of Heat (LCOH), drilling and surface equipment costs, O&M costs, bottom-hole temperatures, and production profiles.
+6. **Large-Scale Geothermal Heat Pump Assessment**
 
-Enables scenario-based analysis through the adjustment of geological, technical, and financial parameters.
+*CM: Large-Scale Geothermal Heat Pumps (LSGEOHP)*
 
-6. Large-Scale Geothermal Heat Pump Assessment
-CM: Large-Scale Geothermal Heat Pumps (LSGEOHP) (upcoming)
+- Will estimate the potential for implementing large-scale geothermal heat pump solutions.
+- Supports planning for energy-efficient district heating and cooling based on shallow geothermal resources.
 
-Will estimate the potential for implementing large-scale geothermal heat pump solutions.
+## Additional Features Supporting All Modules
 
-Supports planning for energy-efficient district heating and cooling based on shallow geothermal resources.
-
-Additional Features Supporting All Modules
-Custom Area Selection: Users can define their working regions flexibly (NUTS regions, LAU2, custom hectare grids).
-
-User Data Integration: Ability to upload custom datasets (e.g., heat density maps, floor area density maps).
-
-Interactive GIS Visualization: Map-based results exploration with layer management, symbology, and download options.
-
-Results Export: Download outputs in various formats, including raster data, shapefiles, Excel reports, and text summaries.
-
+- **Custom Area Selection**: Users can define their working regions flexibly (NUTS regions, LAU2, custom hectare grids).
+- **User Data Integration**: Ability to upload custom datasets (e.g., heat density maps, floor area density maps).
+- **Interactive GIS Visualization**: Map-based results exploration with layer management, symbology, and download options.
+- **Results Export**: Download outputs in various formats, including raster data, shapefiles, Excel reports, and text summaries.
 
 **[Go To Top](#top)**
 
