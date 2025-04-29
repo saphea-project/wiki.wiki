@@ -25,21 +25,15 @@ SAPHEA training events were tailored to different audiences and engagement level
 - **Conference Presentations**: High-level overviews aimed at policymakers, industry stakeholders, and researchers.
 - **Train-the-Trainer Workshops**: Deep-dive sessions targeting regional multipliers and capacity-building agents, ensuring sustained dissemination and adoption of the SAPHEA tools.
 
-<html>
-<body>
-<!--StartFragment-->
-Event Name | Date | Location | Online | Type | Participants
--- | -- | -- | -- | -- | --
-DHC+ Summer School | August 2024 | Linz, Austria | No | Training | 36
-Geothermal DHC Days 2024 | September 2024 | Paris, France | No | Congress / Summit | 200
-Act!onHeat Workshop on Financing DHC | September 2024 | Online | Yes | Training | 34
-EHP Workshop on Financing DHC | October 2024 | Online | Yes | Training | 19
-Data Science Conference | November 2024 | Belgrade, Serbia | Hybrid | Training | 13
-RePower the Regions: Train-the-Trainer | November 2024 | Romania, Latvia, Lithuania, Bulgaria | Yes | Training | 12
+| Event Name                                 | Date           | Location                          | Online | Type              | Participants |
+|--------------------------------------------|----------------|-----------------------------------|--------|-------------------|--------------|
+| DHC+ Summer School                         | August 2024    | Linz, Austria                     | No     | Training          | 36           |
+| Geothermal DHC Days 2024                   | September 2024 | Paris, France                     | No     | Congress/Summit   | 200          |
+| Act!onHeat Workshop on Financing DHC       | September 2024 | Online                            | Yes    | Training          | 34           |
+| EHP Workshop on Financing DHC              | October 2024   | Online                            | Yes    | Training          | 19           |
+| Data Science Conference                    | November 2024  | Belgrade, Serbia                  | Hybrid | Training          | 13           |
+| RePower the Regions: Train-the-Trainer     | November 2024  | Romania, Latvia, Lithuania, Bulgaria | Yes | Training      | 12           |
 
-<!--EndFragment-->
-</body>
-</html>
 
 ## Training Content and Format
 SAPHEA’s training activities focused on:
