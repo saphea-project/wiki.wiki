@@ -11,7 +11,8 @@ This section provides an overview of the training materials and events developed
 ## SAPHEA Wiki
 This Wiki serves as an online resource offering detailed guidance on using the SAPHEA Market Uptake Hub and associated tools. It is structured to provide information on data methodologies, tool functionalities, financing mapping instruments, and application guidelines for different user groups and regional contexts.
 
-SAPHEA User Manual
+## SAPHEA User Manual
+
 The SAPHEA User Manual offers step-by-step instructions for interacting with the Market Uptake Hub, using the mapping tools (Deliverables D4.1 and D4.2), and applying decision-support resources for geoHC project development.
 The User Manual is available [here](https://github.com/saphea-project/wiki/wiki/training-material/_edit#) (link to be added).
 
