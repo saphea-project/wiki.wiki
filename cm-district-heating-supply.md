@@ -13,7 +13,7 @@ Depending on user needs, the module offers two modes of operation:
 
 The District Heating Supply CM supports flexible user inputs, allowing customisation of parameters such as capital expenditures (CAPEX), operational expenditures (OPEX), system efficiencies, component lifetimes, CO₂ pricing, electricity market prices, and interest rates. It produces a range of primary outputs, including optimal dispatch schedules, capacity investment recommendations, the levelized cost of heat (LCOH), full annual cost breakdowns, energy generation volumes, CO₂ emissions, and technology shares in both investment and dispatch.
 
-**Figure - Dispatch** 
+**Figure - The Concept of DH Suppy Module** 
 
 <img src="https://github.com/saphea-project/wiki/raw/main/assets/concept.png">
 
