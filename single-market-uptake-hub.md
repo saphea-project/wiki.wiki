@@ -1,5 +1,5 @@
 ---
-title: "Single Market Uptake Hub"
+title: "SAPHEA Market Uptake Hub"
 ---
 
 ## Introduction
@@ -9,7 +9,7 @@ The SAPHEA Market Uptake Hub, developed under the [Horizon Europe](https://resea
 
 **[Go To Top](#top)**
 
-## Sections
+## SAPHEA Market Uptake Hub
 
 The SAPHEA Market Uptake Hub is designed to support stakeholders in accelerating the deployment of geothermal district heating and cooling (GeoDHC) by providing practical, science-based resources. The website is structured into six key sections:
 
