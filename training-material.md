@@ -37,6 +37,7 @@ SAPHEA training events were tailored to different audiences and engagement level
 | April 29, 2025 | DE WS integrate geothermal in KWP                | Munich, Germany                      |              |                                          |                                      |
 | April 29, 2025 | GU General Assembly 2025                         | Vienna, Austria                       |              |                                          |                                      |
 | May 20, 2025   | 3rd SAPHEA Cross-Thematic Workshop               | Vienna, Austria                       |              |                                          |                                      |
+| May 21, 2025   | EHPA Online Workshop – Let’s make the East of Europe heat the Best! (online)  |                         |                                          |                                      |
 | June 6, 2025   | Italian Event GSE, UGI, AIRU                     | Turin, Italy                          |              |                                          |                                      |
 | June 23, 2025  | Wiener Erdwärme Tage, Wien                       | Vienna, Austria                       |              |                                          |                                      |
 
