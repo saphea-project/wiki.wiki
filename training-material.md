@@ -33,12 +33,12 @@ SAPHEA training events were tailored to different audiences and engagement level
 | October 2024   | EHP Workshop on Financing DHC                    | Online                                | 19           |                                          |                                      |
 | November 2024  | Data Science Conference                          | Belgrade, Serbia                      | 13           |                                          |                                      |
 | November 2024  | RePower the Regions: Train-the-Trainer           | Romania, Latvia, Lithuania, Bulgaria | 12           |                                          |                                      |
-| April 29, 2025 | Spring lesson on geothermal TUW                  |                                       |              |                                          |                                      |
-| April 29, 2025 | DE WS integrate geothermal in KWP                |                                       |              |                                          |                                      |
-| April 29, 2025 | EGU                                              |                                       |              |                                          |                                      |
-| May 20, 2025   | 3rd SAPHEA Cross-Thematic Workshop               |                                       |              |                                          |                                      |
-| June 6, 2025   | Italian Event GSE, UGI, AIRU                     |                                       |              |                                          |                                      |
-| June 23, 2025  | Wiener Erdwärme Tage, Wien                       |                                       |              |                                          |                                      |
+| April 29, 2025 | Spring lesson on geothermal TUW                  | Vienna, Austria                      |              |                                          |                                      |
+| April 29, 2025 | DE WS integrate geothermal in KWP                | Munich, Germany                      |              |                                          |                                      |
+| April 29, 2025 | GU General Assembly 2025                         | Vienna, Austria                       |              |                                          |                                      |
+| May 20, 2025   | 3rd SAPHEA Cross-Thematic Workshop               | Vienna, Austria                       |              |                                          |                                      |
+| June 6, 2025   | Italian Event GSE, UGI, AIRU                     | Turin, Italy                          |              |                                          |                                      |
+| June 23, 2025  | Wiener Erdwärme Tage, Wien                       | Vienna, Austria                       |              |                                          |                                      |
 
 
 ## Training Content and Format
