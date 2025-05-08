@@ -26,14 +26,19 @@ SAPHEA training events were tailored to different audiences and engagement level
 - **Conference Presentations**: High-level overviews aimed at policymakers, industry stakeholders, and researchers.
 - **Train-the-Trainer Workshops**: Deep-dive sessions targeting regional multipliers and capacity-building agents, ensuring sustained dissemination and adoption of the SAPHEA tools.
 
-| Event Name                                 | Date           | Location                          | Online | Type              | Participants |
-|--------------------------------------------|----------------|-----------------------------------|--------|-------------------|--------------|
-| DHC+ Summer School                         | August 2024    | Linz, Austria                     | No     | Training          | 36           |
-| Geothermal DHC Days 2024                   | September 2024 | Paris, France                     | No     | Congress/Summit   | 200          |
-| Act!onHeat Workshop on Financing DHC       | September 2024 | Online                            | Yes    | Training          | 34           |
-| EHP Workshop on Financing DHC              | October 2024   | Online                            | Yes    | Training          | 19           |
-| Data Science Conference                    | November 2024  | Belgrade, Serbia                  | Hybrid | Training          | 13           |
-| RePower the Regions: Train-the-Trainer     | November 2024  | Romania, Latvia, Lithuania, Bulgaria | Yes | Training      | 12           |
+| Event Name                             | Date           | Location                              | Online | Participants | Link to the presentation (if available) | Link to the recording (if available) |
+|----------------------------------------|----------------|---------------------------------------|--------|--------------|------------------------------------------|--------------------------------------|
+| DHC+ Summer School                     | August 2024    | Linz, Austria                         | No     | 36           |                                          |                                      |
+| Act!onHeat Workshop on Financing DHC   | September 2024 | Online                                | Yes    | 34           |                                          |                                      |
+| EHP Workshop on Financing DHC          | October 2024   | Online                                | Yes    | 19           |                                          |                                      |
+| Data Science Conference                | November 2024  | Belgrade, Serbia                      | Hybrid | 13           |                                          |                                      |
+| RePower the Regions: Train-the-Trainer | November 2024  | Romania, Latvia, Lithuania, Bulgaria | Yes    | 12           |                                          |                                      |
+| Spring lesson on geothermal TUW        | April 29, 2025 |                                       |        |              |                                          |                                      |
+| DE WS integrate geothermal in KWP      | April 29, 2025 |                                       |        |              |                                          |                                      |
+| EGU                                    | April 29, 2025 |                                       |        |              |                                          |                                      |
+| 3rd SAPHEA Cross-Thematic Workshop     | May 20, 2025   |                                       |        |              |                                          |                                      |
+| Italian Event GSE, UGI, AIRU           | June 6, 2025   |                                       |        |              |                                          |                                      |
+| Wiener Erdwärme Tage, Wien             | June 23, 2025  |                                       |        |              |                                          |                                      |
 
 
 ## Training Content and Format
