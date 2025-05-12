@@ -14,7 +14,7 @@ The SAPHEA Market Uptake Hub, developed under the [Horizon Europe](https://resea
 The SAPHEA Market Uptake Hub is designed to support stakeholders in accelerating the deployment of geothermal district heating and cooling (GeoDHC) by providing practical, science-based resources. The website is structured into six key sections:
 
 🧠 [Knowledge Base](https://www.saphea.eu/knowledge-base/)
-This section offers fundamental information, including the Status Report on Environmental Conditions and the Scenario Catalogue. Within the various reports you can find background information on geothermal resources, market context, and legal frameworks across Europe. It supports users in understanding the current state of GeoDHC and the environmental and policy landscape in which they operate. Additionally the Zotero Library is provided, where you can find all literature used within the verious reports.
+This section offers fundamental information, including the Status Report on Environmental Conditions and the Scenario Catalogue. Within the various reports you can find background information on geothermal resources, market context, and legal frameworks across Europe. It supports users in understanding the current state of GeoDHC and the environmental and policy landscape in which they operate. Additionally the Zotero Library is provided, where you can find all literature used within the various reports.
 
 🧭 Strategies and Guidelines
 Here, users will find strategic recommendations and policy roadmaps to guide the market uptake of geothermal energy. This includes guidance on regulatory alignment, stakeholder engagement, and planning procedures tailored to national and local contexts.
