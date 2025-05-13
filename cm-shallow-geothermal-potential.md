@@ -25,7 +25,7 @@ The input parameters and layers are as follows.
 * Raster with the initial ground temperature T0 [°C]
 * Value with depth-averaged ground thermal capacity [MJ m<sup>-3</sup> K<sup>-1</sup>]
 
-The advance input parameters are:
+The advanced input parameters are:
 * Borehole radius [m]
 * Borehole thermal resistance [m K W<sup>-1</sup>]
 * Borehole length [m]
@@ -40,19 +40,19 @@ The advance input parameters are:
 Output layers and parameters are:
 
 * a raster map with the geothermal energy potential [MWh/(ha*yr)]
-* an indicator on average energy that can be extracted per GCHP system [MWh/yr]
+* an indicator of average energy that can be extracted per GCHP system [MWh/yr]
 
 A deeper explanation of the default input raster is available in the [Hotmaps repository](https://gitlab.com/hotmaps/potential/potential_geothermal_raster)
 
-It is also worth-mentioning that due to the fact that implementation of geothermal system is not always possible, specially in the a very dense city areas, the input raster file does not provide information for several large cities. This is also visible in the output files and is NOT a mistake in the calculation.
+It is also worth mentioning that, due to the fact that implementation of geothermal systems is not always possible, especially in very dense city areas, the input raster file does not provide information for several large cities. This is also visible in the output files and is NOT a mistake in the calculation.
 
 **[Go To Top](#top)**
 
 
 ## Method
-The method to define the energy potential is based on the [G.pot](https://www.sciencedirect.com/science/article/pii/S0360544216303358). The potential of shallow geothermal energy is computed by means of and empirical relationship proposed by [Casasso et al. (2016)](https://www.sciencedirect.com/science/article/pii/S0360544216303358).
+The method to define the energy potential is based on the [G.pot](https://www.sciencedirect.com/science/article/pii/S0360544216303358). The potential of shallow geothermal energy is computed by means of an empirical relationship proposed by [Casasso et al. (2016)](https://www.sciencedirect.com/science/article/pii/S0360544216303358).
 
-The methodology produce a map with the power and the energy that can be extracted considering the main characteristics of the terrain (e.g. ground temperature/capacity/conductivity) and of the Borehole (e.g. length, diameter, etc).
+The methodology produces a map with the power and the energy that can be extracted, considering the main characteristics of the terrain (e.g. ground temperature/capacity/conductivity) and of the Borehole (e.g. length, diameter, etc).
 
 **[Go To Top](#top)**
 
@@ -65,7 +65,18 @@ The methodology produce a map with the power and the energy that can be extracte
 
 ## Sample Run
 
-Users can give different ground characteristics (e.g. ground temperature, ground conductivity and capacity), if available. It is also possible to define the different characteristics of the geothermal system like the Borehole geometry.
+### Step 1: Select the region
+The first step is choosing the area for the calculation.
+Please note that CMs will be deactivated and displayed in red if no region is selected.
+
+### Step 2: Enter the input parameters
+After selecting the region, users should click on the "Calculation Modules" tab located in the left pane. Next, click on "CM - Shallow geothermal potential" to display the input options.
+
+The inputs are organised into several levels, ranging from the most basic to the most advanced. The first level of input parameters is referred to as "INPUTS," which is the heating season given in number of days. The basic inputs consist of technical parameters characterising the borehole. Users can give different ground characteristics (e.g. ground temperature, ground conductivity and capacity), if available. It is also possible to define the different characteristics of the geothermal system, like the Borehole geometry. Finally, within the advanced input parameters, users can also define the thermal conductivity of the borehole filling.
+
+### Step 4: Run the CM and retrieve the results
+Users can start the calculation by scrolling down to the bottom of the inputs section and clicking on the "RUN CM" button. A results tab will appear on the right-hand side of the screen once the run is completed. In this tab, the main indicators are displayed to offer a quick overview of the simulation results.
+
 
 As previously mentioned, a raster layer is generated as output. This layer shows the potential in different areas. As it is difficult to estimate the potential in dense urban areas, the input raster layer does not provide information for such regions. As a result, these regions are also empty in the output layer.
 
