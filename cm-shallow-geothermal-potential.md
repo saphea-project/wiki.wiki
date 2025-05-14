@@ -69,38 +69,40 @@ The methodology produces a map with the power and the energy that can be extract
 The first step is choosing the area for the calculation.
 Please note that CMs will be deactivated and displayed in red if no region is selected.
 
+<img src="https://github.com/saphea-project/wiki/raw/main/assets/shallow-geothermal-area.png">
+
 ### Step 2: Enter the input parameters
 After selecting the region, users should click on the "Calculation Modules" tab located in the left pane. Next, click on "CM - Shallow geothermal potential" to display the input options.
 
 The inputs are organised into several levels, ranging from the most basic to the most advanced. The first level of input parameters is referred to as "INPUTS," which is the heating season given in number of days. The basic inputs consist of technical parameters characterising the borehole. Users can give different ground characteristics (e.g. ground temperature, ground conductivity and capacity), if available. It is also possible to define the different characteristics of the geothermal system, like the Borehole geometry. Finally, within the advanced input parameters, users can also define the thermal conductivity of the borehole filling.
 
-### Step 4: Run the CM and retrieve the results
+<img src="https://github.com/saphea-project/wiki/raw/main/assets/shallow-geothermal-inputs.png">
+
+### Step 3: Run the CM and retrieve the results
 Users can start the calculation by scrolling down to the bottom of the inputs section and clicking on the "RUN CM" button. A results tab will appear on the right-hand side of the screen once the run is completed. In this tab, the main indicators are displayed to offer a quick overview of the simulation results.
 
 
 As previously mentioned, a raster layer is generated as output. This layer shows the potential in different areas. As it is difficult to estimate the potential in dense urban areas, the input raster layer does not provide information for such regions. As a result, these regions are also empty in the output layer.
 
-<img src="/en/CM-Shallow-geothermal-potential/shallow_geothermal_out_raster.png"/>
+<img src="https://github.com/saphea-project/wiki/raw/main/assets/shallow-geothermal-out_raster.png">
 
 **[Go To Top](#top)**
 
 ## How to cite
 
-Pietro Zambelli and Giulia Garegnani, in Hotmaps Wiki, CM Shallow geothermal potential (September 2020)
-
+Ali Kök, in SAPHEA-Wiki, CM SAPHEA GEOPHRIES.
 
 ## Authors and reviewers
 
-This page was written by Giulia Garegnani and Pietro Zambelli (**[EURAC](http://www.eurac.edu)**).
+This page is written by Ali Kök [EEG-TU Wien](https://eeg.tuwien.ac.at/).
 
-This page was reviewed by Ardak Akhatova (**[e-think](https://e-think.ac.at/)**).
-
+This page is reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
 **[Go To Top](#top)**
 
 ## License
 
-Copyright © 2025: Ardak Akhatova
+Copyright © 2025: Ali Kök
 
 Creative Commons Attribution 4.0 International License
 
