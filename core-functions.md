@@ -150,17 +150,19 @@ The CMs that are currently available for use are listed below (See [Figure Calcu
     - [District Heating Potential: Economic Assessment](cm-district-heating-economic-assessment.md)
     - [District Heating Supply](cm-district-heating-supply.md)
 
-2. Geothermal Potential
+2. Supply
 
-    - [Large-Scale Geothermal Heat Pump (LSGEOHP](cm-shallow-geothermal-potential.md)
+    - [Shallow Geothermal Potential](cm-shallow-geothermal-potential.md)
+
+3. Demand
     - [SAPHEA Geophires](cm-geophires.md)
-    - [Shallow Geothermal Potential](cm-large-scale-geothermal-heat-pump.md)
+    - [Large-Scale Geothermal Heat Pump (LSGEOHP)](cm-large-scale-geothermal-heat-pump.md)
 
 ***Figure Calculation Modules***
 
 <a name="fig-calc-modules"></a>
 
-![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_calculation_modules.png)
+![selection_tool]()
 
 
 **[Go To Top](#top)**
