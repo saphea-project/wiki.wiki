@@ -162,7 +162,7 @@ The CMs that are currently available for use are listed below (See [Figure Calcu
 
 <a name="fig-calc-modules"></a>
 
-![selection_tool]()
+![selection_tool](https://github.com/saphea-project/wiki/raw/main/assets/saphea_calculation_modules.png)
 
 
 **[Go To Top](#top)**
