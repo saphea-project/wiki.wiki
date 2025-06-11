@@ -12,6 +12,8 @@ The gamebook was designed as a tool to make an interactive guide to the tools pr
 
 Here you can see how the back office of the gamebook appears: 
 
+![Screenshot](images/Screenshot 2025-06-11 alle 15.28.09.png)
+
 ADD IMAGE 1-2
 
 As it’s shown, the story appears quite linear at the beginning, differentiating between the CEO's and the Mayor's profiles. After those two parallel parts, the possible scenarios are the same. Both Mayors and CEOs will have the opportunity to explore the Advisor Square and interact with the four experts. 
