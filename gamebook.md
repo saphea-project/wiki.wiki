@@ -12,28 +12,27 @@ The gamebook was designed as a tool to make an interactive guide to the tools pr
 
 Here you can see how the back office of the gamebook appears: 
 
-<a name="fig-saphea-disclaimer"></a> 
-
 <img src="https://github.com/saphea-project/wiki/blob/Mfatiga94-images/Screenshot%202025-06-11%20alle%2015.28.09.png">
-
+<img src="https://github.com/saphea-project/wiki/blob/Mfatiga94-images/Screenshot%202025-06-11%20alle%2015.28.23.png">
 
 As it’s shown, the story appears quite linear at the beginning, differentiating between the CEO's and the Mayor's profiles. After those two parallel parts, the possible scenarios are the same. Both Mayors and CEOs will have the opportunity to explore the Advisor Square and interact with the four experts. 
 
 However, going into details, the gamebook will have some simple, clear rules explained at the beginning in the second slide: 
 
-ADD IMAGE 3
+<img src="https://github.com/saphea-project/wiki/blob/Mfatiga94-images/Screenshot%202025-06-11%20alle%2015.38.29.png">
 
 After this introduction, you will be asked to choose between the CEO and the Mayor.
 
-ADD IMAGE 4
+<img src="https://github.com/saphea-project/wiki/blob/Mfatiga94-images/Screenshot%202025-06-11%20alle%2015.39.12.png">
 
 As I have already mentioned, and from that point on, the story will develop around the basic plot: after choosing to invest in renewable energy, the player will be directed to the geoDHC and discover its advantages. In addition to the benefits, we will also list, explain and deepen aspects that are not taken into account independently, but which in our opinion are of fundamental importance for the implementation of a geoDHC network. Hereinafter, some examples of how it will appear: 
 
-ADD IMAGE 5-6
+<img src="https://github.com/saphea-project/wiki/blob/Mfatiga94-images/Screenshot%202025-06-11%20alle%2015.40.01.png">
+<img src="https://github.com/saphea-project/wiki/blob/Mfatiga94-images/Screenshot%202025-06-11%20alle%2015.40.12.png">
 
 Eventually, you will see a message of greetings and some last advice:
 
-ADD IMAGE 7-8
+<img src="https://github.com/saphea-project/wiki/blob/Mfatiga94-images/Screenshot%202025-06-11%20alle%2015.41.09.png">
 
 **[Go To Top](#top)**
 
