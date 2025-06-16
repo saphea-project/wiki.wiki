@@ -192,7 +192,7 @@ This section describes the inputs, including basic and advanced input parameters
   </thead>
   <tbody>
     <tr>
-      <td>Reservoir Stimulation CapEx Cost Adjustment Factor</td>
+      <td>Reservoir Stimulation CapEx Adjustment Factor</td>
       <td></td>
       <td>1</td>
       <td>0.0</td>
@@ -200,7 +200,7 @@ This section describes the inputs, including basic and advanced input parameters
       <td>Multiplier for reservoir stimulation capital cost correlation.</td>
     </tr>
     <tr>
-      <td>Surface Plant CapEx Cost Adjustment Factor</td>
+      <td>Surface Plant CapEx Adjustment Factor</td>
       <td></td>
       <td>1</td>
       <td>0.0</td>
@@ -208,7 +208,7 @@ This section describes the inputs, including basic and advanced input parameters
       <td>Multiplier for surface plant capital cost correlation.</td>
     </tr>
     <tr>
-      <td>Field Gathering System CapEx Cost Adjustment Factor</td>
+      <td>Field Gathering System CapEx Adjustment Factor</td>
       <td></td>
       <td>1</td>
       <td>0.0</td>
@@ -216,7 +216,7 @@ This section describes the inputs, including basic and advanced input parameters
       <td>Multiplier for field gathering system capital cost correlation.</td>
     </tr>
     <tr>
-      <td>Exploration CapEx Cost Adjustment Factor</td>
+      <td>Exploration CapEx Adjustment Factor</td>
       <td></td>
       <td>1</td>
       <td>0.0</td>
