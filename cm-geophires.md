@@ -4,7 +4,7 @@ title: "CM: SAPHEA Geophires"
 
 ## Introduction 
 
-👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=44Igq02Eoos&list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l&index=3&ab_channel=e-thinkenergyresearch)
+👉 [Click here to access the online tutorial for this module](https://youtu.be/zRbRWoJFJ9M?si=Zgs7o6H5ttiH7EMH)
 
 
 The SAPHEA GEOPHIRES Calculation Module (CM) is an integral part of the SAPHEA decision support toolbox, developed to support the planning and evaluation of geothermal district heating and cooling (geoHC) networks across Europe. It incorporates the GEOPHIRES (GEOthermal energy for Production of Heat and electricity Economically Simulated) techno-economic simulation model into the SAPHEA platform, enabling comprehensive assessments of geothermal energy systems.
