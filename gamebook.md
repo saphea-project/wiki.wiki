@@ -19,6 +19,7 @@ As it’s shown, the story appears quite linear at the beginning, differentiatin
 
 However, going into details, the gamebook will have some simple, clear rules explained at the beginning in the second slide: 
 
+![Alt text](https://github.com/saphea-project/wiki/blob/Mfatiga94-images/Screenshot%202025-06-11%20alle%2015.38.29.png?raw=true)
 <img src="https://github.com/saphea-project/wiki/blob/Mfatiga94-images/Screenshot%202025-06-11%20alle%2015.38.29.png">
 
 After this introduction, you will be asked to choose between the CEO and the Mayor.
