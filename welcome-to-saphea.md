@@ -49,22 +49,15 @@ Users will also benefit from training materials and hands-on guidance, helping t
 
 ## SAPHEA Wiki
 
-The SAPHEA Wiki hosts the documentation, guidance and manual of the SAPHEAtoolbox. It consists of the following main parts:
+The SAPHEA Wiki hosts the documentation, guidance and manual of the SAPHEA toolbox. It consists of the following main parts:
 
-[SAPHEA Tool Overview and User Guide]()
-[Calculation Modules of the SAPHEA Tool]()
-[How to Apply the SAPHEA Tool]()
-[Learning Center]()
+- [Datasets](pan-european-datasets.md) section presents the catalogue of spatial datasets created during the SAPHEA project. These pan-european datasets help the characterisation of geothermal resource and planning for underground thermal energy storage. 
+- [Single Market Uptake Hub](single-market-uptake-hub.md) section describes the online platform for easy access to data, tools, financing and policy guidance, real-world case studies, and tailored scenarios to support the stakeholders interested in geothermal energy planning and deployment. This section also contains the description of the [Gamebook](gamebook.md) which provides an interactive guide to the tools produced by SAPHEA.
+- [SAPHEA Tool Overview and User Guide](key-capabilities.md) demonstrates the key capabilities, user interface and navigation, core functionelities and general workflow of the SAPHEA Tool. 
+- [Calculation Modules of the SAPHEA Tool](cm-district-heating-potential-areas.md) explains in detail the Calculation Modules of the SAPHEA Tool. 
+- [Learning Center](training-material.md) introduces the user the full training material of the project.
 
 These sections are accessible in all Wiki pages in the sidebar.
-
-[SAPHEA Tool Overview and User Guide]() 
-
-[Calculation Modules of the SAPHEA Tool]() 
-
-[How to Apply the SAPHEA Tool]() 
-
-[Learning Centre]() introduces the user the full training material of the project.
 
 **[Go To Top](#top)**
 
