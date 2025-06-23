@@ -4,6 +4,8 @@ title: "Core Functions"
 
 ## Introduction
 
+👉 [Click here to access the online tutorial on general functionalities of the SAPHEATool](https://youtu.be/4uT-coityzY?si=fq7H-NuC4kGUrUH8)
+
 This page introduces the core tools and functionalities of the SAPHEA Tool for region selection, layer management, calculation and data visualization. It explains how to select territories at different scales, upload custom regions, and manage spatial data through raster and vector layers. Additionally, it covers the tools for downloading datasets, viewing symbology, and accessing detailed information about each data layer.
 
 **[Go To Top](#top)**
