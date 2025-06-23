@@ -47,7 +47,7 @@ This page is written by Anna Katharina Brüstle [GeoSphere Austria](https://www.
 
 ## License
 
-Copyright © 2025: Ardak Akhatova
+Copyright © 2025: Anna Katharina Brüstle
 
 Creative Commons Attribution 4.0 International License
 
