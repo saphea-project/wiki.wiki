@@ -4,6 +4,8 @@ title: "Welcome to SAPHEA!"
 
 ## SAPHEA Project
 
+👉 [Check out the video about the project here](https://youtu.be/xqWZqFxzUFM?si=ngPXzanXFdRwkg37)
+
 Heating and cooling account for half of the EU’s total energy consumption, making them the largest end-use sector—surpassing even transport and electricity. Despite this, around 75% of heating and cooling is still produced from fossil fuels, with only 22% coming from renewable sources. District heating and cooling networks powered by renewables present a sustainable and efficient alternative, and geothermal energy, in particular, offers a stable, zero-emission solution for both heat supply and underground storage.
 
 However, geothermal-based heating and cooling networks (geoHC networks) remain a niche, covering just about 1% of the European market—primarily due to non-technological barriers.
