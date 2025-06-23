@@ -3,6 +3,9 @@ title: "CM: Large-Scale Geothermal Heat Pump (LSGEOHP)"
 ---
 
 ## Introduction
+
+👉 [Click here to access the online tutorial for this module](https://youtu.be/-N0budcybeQ?si=R-f-HI6c94nsMImn)
+
 The integration of large-scale heat pumps in geothermal projects has gained increasing interest over the last years. Here, we provide a brief overview on the working principle of heat pumps and their role in geothermal energy systems. The page explains how heat pumps can be integrated with deep and medium-deep geothermal sources. In addition, it serves as a guide for using the corresponding calculation module (CM-LSGEOHP). 
 
 The CM-LSGEOHP calculation module is designed as an early-stage evaluation tool to estimate the expected thermal output, coefficient of performance (COP), and investment costs of large-scale geothermal heat pumps. The results provide a first rough guidance and must be critically assessed, as they are based on simplified assumptions and are not intended to replace detailed project-specific analyses.
