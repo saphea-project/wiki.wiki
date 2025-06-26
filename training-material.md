@@ -25,7 +25,7 @@ The SAPHEA Wiki is the central knowledge base of the project and offers continuo
 
 The SAPHEA User Manual offers step-by-step instructions for learning how to use the SAPHEA Tool, interacting with the Market Uptake Hub, using the mapping tools (Deliverables D4.1 and D4.2), and applying decision-support resources for geoHC project development.
 
-👉  [Access the SAPHEA User Manual here](https://github.com/saphea-project/wiki/releases/download/training-materials/SAPHEA_User_Manual_FINAL.docx)
+👉  [Access the SAPHEA User Manual here](https://github.com/saphea-project/wiki/releases/download/training-materials/SAPHEA_User_Manual_FINAL.pdf)
 
 **[Go To Top](#top)**
 
@@ -53,7 +53,7 @@ Each training event combined:
 - Hands-on use-case exercises,
 - Q&A and participant feedback collection.
 
-👉 [Access the SAPHEA Training Presentation here](https://github.com/saphea-project/wiki/releases/download/training-materials/SAPHEA_Training_Presentation_General.pptx)
+👉 [Access the SAPHEA Training Presentation here](https://github.com/saphea-project/wiki/releases/download/training-materials/SAPHEA_Training_Presentation_General.pdf)
 
 
 **[Go To Top](#top)**
