@@ -12,7 +12,7 @@ This page explains how to access the SAPHEA Tool and presents its GIS-based inte
 
 ## Accessing the Tool
 
-You can access the SAPHEA Tool at the following link: 👉 [https://saphea.hevs.ch/map](https://saphea.hevs.ch/map)
+You can access the SAPHEA Tool at the following link: 👉 [https://toolbox-saphea.eu/](https://toolbox-saphea.eu/)
 
 ​The SAPHEA Tool's homepage provides access to a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, users encounter a disclaimer page that includes:​
 
